@@ -1,7 +1,60 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-08T19:15:35.918Z",
+  "generated": "2026-12-08T19:29:47.454Z",
   "repos": [
+    {
+      "name": "drm16-android",
+      "description": "",
+      "url": "https://github.com/janintibo-art/drm16-android",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-08T19:23:25Z",
+      "zip": "https://github.com/janintibo-art/drm16-android/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.08-ae51b52",
+        "url": "https://github.com/janintibo-art/drm16-android/releases/tag/v2026.12.08-ae51b52",
+        "date": "2026-12-08T19:23:25Z",
+        "assets": [
+          {
+            "name": "DRM16-installeur-windows.zip",
+            "url": "https://github.com/janintibo-art/drm16-android/releases/download/v2026.12.08-ae51b52/DRM16-installeur-windows.zip",
+            "size": 7088964
+          }
+        ]
+      }
+    },
+    {
+      "name": "tibrecord",
+      "description": "",
+      "url": "https://github.com/janintibo-art/tibrecord",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-08T19:15:54Z",
+      "zip": "https://github.com/janintibo-art/tibrecord/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.08-a02bdbb",
+        "url": "https://github.com/janintibo-art/tibrecord/releases/tag/v2026.12.08-a02bdbb",
+        "date": "2026-12-08T19:15:54Z",
+        "assets": [
+          {
+            "name": "tibrecord-0.1.0-arm64-v8a-debug.apk",
+            "url": "https://github.com/janintibo-art/tibrecord/releases/download/v2026.12.08-a02bdbb/tibrecord-0.1.0-arm64-v8a-debug.apk",
+            "size": 19884780
+          },
+          {
+            "name": "Tibrecord-windows.zip",
+            "url": "https://github.com/janintibo-art/tibrecord/releases/download/v2026.12.08-a02bdbb/Tibrecord-windows.zip",
+            "size": 22258473
+          }
+        ]
+      }
+    },
     {
       "name": "music-organizer",
       "description": "",
@@ -685,19 +738,6 @@
       }
     },
     {
-      "name": "tibrecord",
-      "description": "",
-      "url": "https://github.com/janintibo-art/tibrecord",
-      "homepage": null,
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-08T19:03:09Z",
-      "zip": "https://github.com/janintibo-art/tibrecord/archive/refs/heads/main.zip",
-      "release": null
-    },
-    {
       "name": "terra",
       "description": "",
       "url": "https://github.com/janintibo-art/terra",
@@ -1094,19 +1134,6 @@
       "stars": 0,
       "updated": "2026-12-08T19:00:46Z",
       "zip": "https://github.com/janintibo-art/fabkorg/archive/refs/heads/main.zip",
-      "release": null
-    },
-    {
-      "name": "drm16-android",
-      "description": "",
-      "url": "https://github.com/janintibo-art/drm16-android",
-      "homepage": null,
-      "language": "HTML",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-08T19:00:37Z",
-      "zip": "https://github.com/janintibo-art/drm16-android/archive/refs/heads/main.zip",
       "release": null
     },
     {
