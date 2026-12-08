@@ -30,10 +30,15 @@ img{display:block;max-width:100%}
 .top{position:sticky;top:0;z-index:20;background:rgba(11,11,13,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:14px;height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img{width:40px;height:40px}
+.brand img{width:40px;height:40px;flex:none}
+.brand{min-width:0}
+.brand b{white-space:nowrap}
 .brand b{font-family:var(--display);font-weight:400;font-size:1.35rem;letter-spacing:.02em}
 .brand b span{color:var(--red)}
-.top nav{margin-left:auto;display:flex;gap:6px}
+.top nav{margin-left:auto;display:flex;gap:6px;align-items:center;flex:none}
+.top nav a.sp{color:#fff;background:var(--red)}
+.top nav a.sp:hover{background:var(--red2);color:#fff}
+.top nav a.sp svg{width:15px;height:15px;vertical-align:-2px;margin-right:5px}
 .top nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.92rem;padding:8px 12px;border-radius:10px}
 .top nav a:hover{color:var(--ink);background:var(--bg2)}
 
@@ -57,7 +62,7 @@ img{display:block;max-width:100%}
 .stats div{min-width:90px}
 .stats b{display:block;font-family:var(--display);font-weight:400;font-size:2.2rem;line-height:1;color:var(--ink)}
 .stats span{color:var(--muted);font-size:.85rem}
-.hero .logo{justify-self:center;width:min(420px,80vw);filter:drop-shadow(0 20px 60px rgba(227,23,30,.35));animation:float 7s ease-in-out infinite}
+.hero .logo{justify-self:center;width:min(420px,80vw);height:auto;aspect-ratio:1;filter:drop-shadow(0 20px 60px rgba(227,23,30,.35));animation:float 7s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-10px) rotate(-1deg)}}
 @media (prefers-reduced-motion:reduce){.hero .logo{animation:none}}
 
@@ -160,8 +165,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 @media (max-width:820px){
   .hero .wrap{grid-template-columns:1fr;padding-top:36px;padding-bottom:44px;text-align:left}
   .hero .logo{order:-1;width:140px;justify-self:start}
-  .brand b{font-size:1.1rem;white-space:nowrap}
+  .brand b{font-size:1.1rem}
+}
+@media (max-width:560px){
+  .brand b{display:none}
+  .top nav a.gh{display:none}
+  .hero .wrap{padding-top:28px}
+  .kicker{font-size:.7rem;letter-spacing:.1em}
   .top nav a.hide{display:none}
+  .top nav a{padding:8px 9px}
   .about .wrap{grid-template-columns:1fr}
   .about img{width:110px}
   .sheet h2{font-size:1.8rem}
@@ -172,7 +184,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#"><img src="assets/logo.webp" alt="" width="40" height="40"><b>JANINTIBO <span>ART</span></b></a>
-  <nav><a href="#applis">Applications</a><a class="hide" href="#apropos">À propos</a><a href="https://github.com/janintibo-art" target="_blank" rel="noopener">GitHub</a></nav>
+  <nav><a href="#applis">Applications</a><a class="hide" href="#apropos">À propos</a><a class="gh" href="https://github.com/janintibo-art" target="_blank" rel="noopener">GitHub</a><a class="sp" href="https://github.com/sponsors/janintibo-art" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.4 5 7 5c2 0 3.5 1.1 5 3 1.5-1.9 3-3 5-3 3.6 0 5.8 3.6 4.5 6.8C19.5 16.4 12 21 12 21z"/></svg>Soutenir</a></nav>
 </div></header>
 
 <section class="hero"><div class="wrap">
@@ -182,7 +194,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <p class="lead">Musique, jeux, réalité virtuelle, outils du quotidien et de l'atelier. Toutes mes créations sont rangées par thème et se téléchargent gratuitement.</p>
     <div class="cta">
       <a class="btn y" href="#applis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>Voir les applications</a>
-      <a class="btn" href="https://github.com/janintibo-art" target="_blank" rel="noopener">Code source sur GitHub</a>
+      <a class="btn r" href="https://github.com/sponsors/janintibo-art" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.4 5 7 5c2 0 3.5 1.1 5 3 1.5-1.9 3-3 5-3 3.6 0 5.8 3.6 4.5 6.8C19.5 16.4 12 21 12 21z"/></svg>Soutenir mon travail</a>
     </div>
     <div class="stats"><div><b id="sApps">–</b><span>applications</span></div><div><b id="sDl">–</b><span>à télécharger</span></div><div><b id="sCats">–</b><span>catégories</span></div></div>
   </div>
@@ -206,7 +218,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <h2>À propos</h2>
     <p>Janintibo Art, c'est un atelier de création numérique fait main. J'y conçois des applications Android, des logiciels Windows, des jeux et des expériences en réalité virtuelle pour Meta Quest 3. Tout est gratuit et le code source est ouvert.</p>
     <p>Chaque appli se compile automatiquement sur GitHub, et cette page se met à jour toute seule dès qu'une nouvelle version sort.</p>
-    <a class="btn r" href="https://github.com/janintibo-art" target="_blank" rel="noopener">Suivre sur GitHub</a>
+    <p>Si mes applis vous servent, vous pouvez me soutenir sur GitHub Sponsors, même avec un petit montant. Ça m'aide à financer le matériel et le temps passé à créer de nouvelles applis.</p>
+    <div class="cta"><a class="btn r" href="https://github.com/sponsors/janintibo-art" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.4 5 7 5c2 0 3.5 1.1 5 3 1.5-1.9 3-3 5-3 3.6 0 5.8 3.6 4.5 6.8C19.5 16.4 12 21 12 21z"/></svg>Devenir sponsor</a><a class="btn" href="https://github.com/janintibo-art" target="_blank" rel="noopener">Suivre sur GitHub</a></div>
   </div>
 </div></section>
 <footer><div class="wrap"><span>© <span id="yr"></span> Janintibo Art</span><span id="gen"></span></div></footer>
@@ -303,7 +316,7 @@ function openSheet(a){
       <p class="desc">${esc(a.desc)}</p>
       ${a.feat.length?`<ul class="f">${a.feat.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:""}
       ${dl}
-      <div class="cta">${a.home?`<a class="btn r" href="${esc(a.home)}" target="_blank" rel="noopener">Ouvrir le site de l'appli</a>`:""}<a class="btn" href="${esc(a.url)}" target="_blank" rel="noopener">Code source</a></div>
+      <div class="cta">${a.home?`<a class="btn r" href="${esc(a.home)}" target="_blank" rel="noopener">Ouvrir le site de l'appli</a>`:""}<a class="btn" href="${esc(a.url)}" target="_blank" rel="noopener">Code source</a><a class="btn" href="https://github.com/sponsors/janintibo-art" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.4 5 7 5c2 0 3.5 1.1 5 3 1.5-1.9 3-3 5-3 3.6 0 5.8 3.6 4.5 6.8C19.5 16.4 12 21 12 21z"/></svg>Soutenir</a></div>
       <div class="meta"><span>${esc(a.cat)}</span>${a.plat.length?`<span>${esc(a.plat.join(" · "))}</span>`:""}${a.updated?`<span>Mis à jour le ${new Date(a.updated).toLocaleDateString("fr-FR")}</span>`:""}</div>
     </div></div>`;
   dlg.querySelector(".x").onclick=()=>dlg.close();
