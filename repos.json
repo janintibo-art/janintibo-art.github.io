@@ -1,0 +1,1857 @@
+{
+  "user": "janintibo-art",
+  "generated": "2026-12-08T18:26:22.226Z",
+  "repos": [
+    {
+      "name": "ile-manga",
+      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
+      "url": "https://github.com/janintibo-art/ile-manga",
+      "homepage": "https://janintibo-art.github.io/ile-manga/",
+      "language": "GDScript",
+      "topics": [
+        "aventure",
+        "godot",
+        "jeu",
+        "quest3",
+        "vr"
+      ],
+      "fork": false,
+      "stars": 1,
+      "updated": "2026-12-08T17:29:16Z",
+      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v258",
+        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v258",
+        "date": "2026-12-08T17:29:16Z",
+        "assets": [
+          {
+            "name": "Les_Mondes_de_Travers_Installation_v258.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v258/Les_Mondes_de_Travers_Installation_v258.exe",
+            "size": 1352162210
+          },
+          {
+            "name": "Les_Mondes_de_Travers_PC_v258.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v258/Les_Mondes_de_Travers_PC_v258.exe",
+            "size": 1935687320
+          },
+          {
+            "name": "Les_Mondes_de_Travers_VR_Installation_v258.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v258/Les_Mondes_de_Travers_VR_Installation_v258.exe",
+            "size": 1352162795
+          },
+          {
+            "name": "Les_Mondes_de_Travers_VR_v258.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v258/Les_Mondes_de_Travers_VR_v258.exe",
+            "size": 1935687368
+          }
+        ]
+      }
+    },
+    {
+      "name": "ar-sports",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ar-sports",
+      "homepage": "https://janintibo-art.github.io/ar-sports/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-08T15:38:16Z",
+      "zip": "https://github.com/janintibo-art/ar-sports/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "latest",
+        "url": "https://github.com/janintibo-art/ar-sports/releases/tag/latest",
+        "date": "2026-12-08T13:48:44Z",
+        "assets": [
+          {
+            "name": "ar_sports.apk",
+            "url": "https://github.com/janintibo-art/ar-sports/releases/download/latest/ar_sports.apk",
+            "size": 81962025
+          }
+        ]
+      }
+    },
+    {
+      "name": "jeu-vr-tir",
+      "description": "",
+      "url": "https://github.com/janintibo-art/jeu-vr-tir",
+      "homepage": "https://janintibo-art.github.io/jeu-vr-tir/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-08T13:44:34Z",
+      "zip": "https://github.com/janintibo-art/jeu-vr-tir/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/tag/derniere-version",
+        "date": "2026-12-07T17:58:03Z",
+        "assets": [
+          {
+            "name": "Installer_CHARNIER.exe",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/Installer_CHARNIER.exe",
+            "size": 53509106
+          },
+          {
+            "name": "jeu_vr_tir.exe",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir.exe",
+            "size": 148212904
+          },
+          {
+            "name": "jeu_vr_tir_quest3.apk",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir_quest3.apk",
+            "size": 116417179
+          }
+        ]
+      }
+    },
+    {
+      "name": "ile-farfelu",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ile-farfelu",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-28T14:39:11Z",
+      "zip": "https://github.com/janintibo-art/ile-farfelu/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/ile-farfelu/releases/tag/derniere-version",
+        "date": "2026-11-28T13:15:29Z",
+        "assets": [
+          {
+            "name": "IleFarfelue.apk",
+            "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue.apk",
+            "size": 75176640
+          },
+          {
+            "name": "IleFarfelue_PC.zip",
+            "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue_PC.zip",
+            "size": 32169169
+          },
+          {
+            "name": "IleFarfelue_Telephone.apk",
+            "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue_Telephone.apk",
+            "size": 70134448
+          }
+        ]
+      }
+    },
+    {
+      "name": "pliage-machine",
+      "description": "",
+      "url": "https://github.com/janintibo-art/pliage-machine",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-26T13:51:19Z",
+      "zip": "https://github.com/janintibo-art/pliage-machine/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Agenda-pratique-",
+      "description": "Agenda",
+      "url": "https://github.com/janintibo-art/Agenda-pratique-",
+      "homepage": "https://janintibo-art.github.io/Agenda-pratique-/",
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-24T16:29:43Z",
+      "zip": "https://github.com/janintibo-art/Agenda-pratique-/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "apk-45417748768",
+        "url": "https://github.com/janintibo-art/Agenda-pratique-/releases/tag/apk-45417748768",
+        "date": "2026-11-24T14:48:33Z",
+        "assets": [
+          {
+            "name": "mon-agenda.apk",
+            "url": "https://github.com/janintibo-art/Agenda-pratique-/releases/download/apk-45417748768/mon-agenda.apk",
+            "size": 21670521
+          },
+          {
+            "name": "mon-agenda.apk.sha256",
+            "url": "https://github.com/janintibo-art/Agenda-pratique-/releases/download/apk-45417748768/mon-agenda.apk.sha256",
+            "size": 81
+          }
+        ]
+      }
+    },
+    {
+      "name": "kp3-editor",
+      "description": "",
+      "url": "https://github.com/janintibo-art/kp3-editor",
+      "homepage": "https://janintibo-art.github.io/kp3-editor/",
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-23T17:02:45Z",
+      "zip": "https://github.com/janintibo-art/kp3-editor/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v18.0-45",
+        "url": "https://github.com/janintibo-art/kp3-editor/releases/tag/v18.0-45",
+        "date": "2026-11-23T16:57:25Z",
+        "assets": [
+          {
+            "name": "moktek-kaoss-studio.apk",
+            "url": "https://github.com/janintibo-art/kp3-editor/releases/download/v18.0-45/moktek-kaoss-studio.apk",
+            "size": 9643423
+          }
+        ]
+      }
+    },
+    {
+      "name": "audiosync-batch",
+      "description": "",
+      "url": "https://github.com/janintibo-art/audiosync-batch",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-17T20:07:07Z",
+      "zip": "https://github.com/janintibo-art/audiosync-batch/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "anarchy-os",
+      "description": "",
+      "url": "https://github.com/janintibo-art/anarchy-os",
+      "homepage": null,
+      "language": "Shell",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-16T11:43:44Z",
+      "zip": "https://github.com/janintibo-art/anarchy-os/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "mon-fil-mes-choix",
+      "description": "Filtre Web personnel Tampermonkey et répertoire documentaire - Mon fil, mes choix",
+      "url": "https://github.com/janintibo-art/mon-fil-mes-choix",
+      "homepage": "https://janintibo-art.github.io/mon-fil-mes-choix/",
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-15T12:51:11Z",
+      "zip": "https://github.com/janintibo-art/mon-fil-mes-choix/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "auto-17-1",
+        "url": "https://github.com/janintibo-art/mon-fil-mes-choix/releases/tag/auto-17-1",
+        "date": "2026-11-15T12:51:12Z",
+        "assets": [
+          {
+            "name": "MonFilMesChoix_DNS.apk",
+            "url": "https://github.com/janintibo-art/mon-fil-mes-choix/releases/download/auto-17-1/MonFilMesChoix_DNS.apk",
+            "size": 194430
+          },
+          {
+            "name": "MonFilMesChoix_DNS.exe",
+            "url": "https://github.com/janintibo-art/mon-fil-mes-choix/releases/download/auto-17-1/MonFilMesChoix_DNS.exe",
+            "size": 12281258
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/janintibo-art/mon-fil-mes-choix/releases/download/auto-17-1/SHA256SUMS.txt",
+            "size": 178
+          }
+        ]
+      }
+    },
+    {
+      "name": "pagaille",
+      "description": "",
+      "url": "https://github.com/janintibo-art/pagaille",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-14T17:53:28Z",
+      "zip": "https://github.com/janintibo-art/pagaille/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "lecteur-de-carte",
+      "description": "",
+      "url": "https://github.com/janintibo-art/lecteur-de-carte",
+      "homepage": null,
+      "language": "Dart",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-13T11:26:56Z",
+      "zip": "https://github.com/janintibo-art/lecteur-de-carte/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "anime-organizer",
+      "description": "",
+      "url": "https://github.com/janintibo-art/anime-organizer",
+      "homepage": "https://janintibo-art.github.io/anime-organizer/",
+      "language": "Dart",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-11T11:28:31Z",
+      "zip": "https://github.com/janintibo-art/anime-organizer/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v1.99.0",
+        "url": "https://github.com/janintibo-art/anime-organizer/releases/tag/v1.99.0",
+        "date": "2026-11-11T11:28:31Z",
+        "assets": [
+          {
+            "name": "AnimeOrganizer-Setup.exe",
+            "url": "https://github.com/janintibo-art/anime-organizer/releases/download/v1.99.0/AnimeOrganizer-Setup.exe",
+            "size": 72635428
+          },
+          {
+            "name": "AnimeOrganizer-Windows-portable.zip",
+            "url": "https://github.com/janintibo-art/anime-organizer/releases/download/v1.99.0/AnimeOrganizer-Windows-portable.zip",
+            "size": 93041477
+          },
+          {
+            "name": "AnimeOrganizer.apk",
+            "url": "https://github.com/janintibo-art/anime-organizer/releases/download/v1.99.0/AnimeOrganizer.apk",
+            "size": 102296323
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/janintibo-art/anime-organizer/releases/download/v1.99.0/SHA256SUMS.txt",
+            "size": 278
+          }
+        ]
+      }
+    },
+    {
+      "name": "controle-pc-distance",
+      "description": "",
+      "url": "https://github.com/janintibo-art/controle-pc-distance",
+      "homepage": null,
+      "language": "Dart",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-09T17:10:56Z",
+      "zip": "https://github.com/janintibo-art/controle-pc-distance/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "MonDialer",
+      "description": "",
+      "url": "https://github.com/janintibo-art/MonDialer",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-07T15:32:58Z",
+      "zip": "https://github.com/janintibo-art/MonDialer/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "capture-facile",
+      "description": "",
+      "url": "https://github.com/janintibo-art/capture-facile",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-11-06T19:56:29Z",
+      "zip": "https://github.com/janintibo-art/capture-facile/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v16",
+        "url": "https://github.com/janintibo-art/capture-facile/releases/tag/v16",
+        "date": "2026-11-06T19:58:05Z",
+        "assets": [
+          {
+            "name": "CaptureFacile.exe",
+            "url": "https://github.com/janintibo-art/capture-facile/releases/download/v16/CaptureFacile.exe",
+            "size": 64032936
+          }
+        ]
+      }
+    },
+    {
+      "name": "controle-conso",
+      "description": "",
+      "url": "https://github.com/janintibo-art/controle-conso",
+      "homepage": "https://janintibo-art.github.io/controle-conso/",
+      "language": "Java",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-10-30T17:35:27Z",
+      "zip": "https://github.com/janintibo-art/controle-conso/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "latest",
+        "url": "https://github.com/janintibo-art/controle-conso/releases/tag/latest",
+        "date": "2026-10-30T17:35:27Z",
+        "assets": [
+          {
+            "name": "controle-conso.apk",
+            "url": "https://github.com/janintibo-art/controle-conso/releases/download/latest/controle-conso.apk",
+            "size": 151883
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/janintibo-art/controle-conso/releases/download/latest/SHA256SUMS.txt",
+            "size": 85
+          }
+        ]
+      }
+    },
+    {
+      "name": "ilot-peinture",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ilot-peinture",
+      "homepage": "https://janintibo-art.github.io/ilot-peinture/",
+      "language": "Dart",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-10-18T08:45:43Z",
+      "zip": "https://github.com/janintibo-art/ilot-peinture/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "test-latest",
+        "url": "https://github.com/janintibo-art/ilot-peinture/releases/tag/test-latest",
+        "date": "2026-10-17T13:02:12Z",
+        "assets": [
+          {
+            "name": "ilot-peinture.apk",
+            "url": "https://github.com/janintibo-art/ilot-peinture/releases/download/test-latest/ilot-peinture.apk",
+            "size": 54958048
+          }
+        ]
+      }
+    },
+    {
+      "name": "hz-studio",
+      "description": "",
+      "url": "https://github.com/janintibo-art/hz-studio",
+      "homepage": null,
+      "language": "Dart",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-10-16T12:01:23Z",
+      "zip": "https://github.com/janintibo-art/hz-studio/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v12",
+        "url": "https://github.com/janintibo-art/hz-studio/releases/tag/v12",
+        "date": "2026-10-16T10:52:41Z",
+        "assets": [
+          {
+            "name": "hz_studio_android.apk",
+            "url": "https://github.com/janintibo-art/hz-studio/releases/download/v12/hz_studio_android.apk",
+            "size": 50171769
+          },
+          {
+            "name": "hz_studio_windows.zip",
+            "url": "https://github.com/janintibo-art/hz-studio/releases/download/v12/hz_studio_windows.zip",
+            "size": 80202444
+          }
+        ]
+      }
+    },
+    {
+      "name": "outil-pliage",
+      "description": "",
+      "url": "https://github.com/janintibo-art/outil-pliage",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-10-14T05:26:44Z",
+      "zip": "https://github.com/janintibo-art/outil-pliage/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Retrovault",
+      "description": "Emulateur consoles ",
+      "url": "https://github.com/janintibo-art/Retrovault",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-10-12T07:54:34Z",
+      "zip": "https://github.com/janintibo-art/Retrovault/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "ia-manager",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ia-manager",
+      "homepage": "https://janintibo-art.github.io/ia-manager/",
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-10-11T13:52:28Z",
+      "zip": "https://github.com/janintibo-art/ia-manager/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v1.0.189",
+        "url": "https://github.com/janintibo-art/ia-manager/releases/tag/v1.0.189",
+        "date": "2026-10-11T13:52:28Z",
+        "assets": [
+          {
+            "name": "ia_manager.exe",
+            "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.189/ia_manager.exe",
+            "size": 44157030
+          }
+        ]
+      }
+    },
+    {
+      "name": "mandala-vr",
+      "description": "",
+      "url": "https://github.com/janintibo-art/mandala-vr",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-10-08T16:04:10Z",
+      "zip": "https://github.com/janintibo-art/mandala-vr/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/mandala-vr/releases/tag/derniere-version",
+        "date": "2026-10-06T05:00:01Z",
+        "assets": [
+          {
+            "name": "mandala_vr.apk",
+            "url": "https://github.com/janintibo-art/mandala-vr/releases/download/derniere-version/mandala_vr.apk",
+            "size": 78979475
+          }
+        ]
+      }
+    },
+    {
+      "name": "jeux-societe-vr",
+      "description": "",
+      "url": "https://github.com/janintibo-art/jeux-societe-vr",
+      "homepage": "https://janintibo-art.github.io/jeux-societe-vr/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-10-08T15:11:50Z",
+      "zip": "https://github.com/janintibo-art/jeux-societe-vr/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere",
+        "url": "https://github.com/janintibo-art/jeux-societe-vr/releases/tag/derniere",
+        "date": "2026-10-08T15:11:51Z",
+        "assets": [
+          {
+            "name": "salon_des_jeux.apk",
+            "url": "https://github.com/janintibo-art/jeux-societe-vr/releases/download/derniere/salon_des_jeux.apk",
+            "size": 83676874
+          }
+        ]
+      }
+    },
+    {
+      "name": "bd-vr",
+      "description": "Lecteur immersif de bandes dessinees pour Meta Quest 3",
+      "url": "https://github.com/janintibo-art/bd-vr",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-10-07T18:16:16Z",
+      "zip": "https://github.com/janintibo-art/bd-vr/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "tibo-narvalo",
+      "description": "",
+      "url": "https://github.com/janintibo-art/tibo-narvalo",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-10-07T18:09:03Z",
+      "zip": "https://github.com/janintibo-art/tibo-narvalo/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "bataille-neige-vr",
+      "description": "",
+      "url": "https://github.com/janintibo-art/bataille-neige-vr",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-10-07T17:37:20Z",
+      "zip": "https://github.com/janintibo-art/bataille-neige-vr/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "emulateur-quest-3",
+      "description": "",
+      "url": "https://github.com/janintibo-art/emulateur-quest-3",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-10-06T05:17:01Z",
+      "zip": "https://github.com/janintibo-art/emulateur-quest-3/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "all-organizer",
+      "description": "",
+      "url": "https://github.com/janintibo-art/all-organizer",
+      "homepage": null,
+      "language": "Dart",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-27T17:44:56Z",
+      "zip": "https://github.com/janintibo-art/all-organizer/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "galleon-studio",
+      "description": "",
+      "url": "https://github.com/janintibo-art/galleon-studio",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-27T16:36:25Z",
+      "zip": "https://github.com/janintibo-art/galleon-studio/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v1.0.2",
+        "url": "https://github.com/janintibo-art/galleon-studio/releases/tag/v1.0.2",
+        "date": "2026-09-27T16:36:25Z",
+        "assets": [
+          {
+            "name": "GalleonStudio-1.0.0.exe",
+            "url": "https://github.com/janintibo-art/galleon-studio/releases/download/v1.0.2/GalleonStudio-1.0.0.exe",
+            "size": 77101593
+          }
+        ]
+      }
+    },
+    {
+      "name": "drm16-android",
+      "description": "",
+      "url": "https://github.com/janintibo-art/drm16-android",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-24T10:54:47Z",
+      "zip": "https://github.com/janintibo-art/drm16-android/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "beat-maker-teensy",
+      "description": "",
+      "url": "https://github.com/janintibo-art/beat-maker-teensy",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-24T10:20:33Z",
+      "zip": "https://github.com/janintibo-art/beat-maker-teensy/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "btc-miner-fun",
+      "description": "",
+      "url": "https://github.com/janintibo-art/btc-miner-fun",
+      "homepage": "https://janintibo-art.github.io/btc-miner-fun/",
+      "language": "Dart",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-22T04:37:46Z",
+      "zip": "https://github.com/janintibo-art/btc-miner-fun/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "smart-copy",
+      "description": "",
+      "url": "https://github.com/janintibo-art/smart-copy",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-21T16:12:27Z",
+      "zip": "https://github.com/janintibo-art/smart-copy/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "build-5",
+        "url": "https://github.com/janintibo-art/smart-copy/releases/tag/build-5",
+        "date": "2026-09-21T16:12:27Z",
+        "assets": [
+          {
+            "name": "SmartCopy-5.0.0-installation.exe",
+            "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-5/SmartCopy-5.0.0-installation.exe",
+            "size": 71487135
+          },
+          {
+            "name": "SmartCopy-5.0.0-portable.exe",
+            "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-5/SmartCopy-5.0.0-portable.exe",
+            "size": 71259328
+          },
+          {
+            "name": "SmartCopy-5.apk",
+            "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-5/SmartCopy-5.apk",
+            "size": 6574687
+          }
+        ]
+      }
+    },
+    {
+      "name": "music-organizer",
+      "description": "",
+      "url": "https://github.com/janintibo-art/music-organizer",
+      "homepage": null,
+      "language": "Dart",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-20T17:35:36Z",
+      "zip": "https://github.com/janintibo-art/music-organizer/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "media-organizer",
+      "description": "",
+      "url": "https://github.com/janintibo-art/media-organizer",
+      "homepage": null,
+      "language": "Dart",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-20T17:34:59Z",
+      "zip": "https://github.com/janintibo-art/media-organizer/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "usb-explorer",
+      "description": "",
+      "url": "https://github.com/janintibo-art/usb-explorer",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-12T10:29:47Z",
+      "zip": "https://github.com/janintibo-art/usb-explorer/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "sd-organizer",
+      "description": "",
+      "url": "https://github.com/janintibo-art/sd-organizer",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-12T09:41:15Z",
+      "zip": "https://github.com/janintibo-art/sd-organizer/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "image2svg",
+      "description": "",
+      "url": "https://github.com/janintibo-art/image2svg",
+      "homepage": "https://janintibo-art.github.io/image2svg/",
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 1,
+      "updated": "2026-09-10T11:17:11Z",
+      "zip": "https://github.com/janintibo-art/image2svg/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "build-12",
+        "url": "https://github.com/janintibo-art/image2svg/releases/tag/build-12",
+        "date": "2026-09-10T11:17:11Z",
+        "assets": [
+          {
+            "name": "Image2SVG.exe",
+            "url": "https://github.com/janintibo-art/image2svg/releases/download/build-12/Image2SVG.exe",
+            "size": 251169331
+          }
+        ]
+      }
+    },
+    {
+      "name": "serveur-organizer",
+      "description": "",
+      "url": "https://github.com/janintibo-art/serveur-organizer",
+      "homepage": null,
+      "language": "Dart",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-08T19:27:03Z",
+      "zip": "https://github.com/janintibo-art/serveur-organizer/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "iptv-player",
+      "description": "",
+      "url": "https://github.com/janintibo-art/iptv-player",
+      "homepage": null,
+      "language": "Dart",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-07T06:17:13Z",
+      "zip": "https://github.com/janintibo-art/iptv-player/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v3.0.0",
+        "url": "https://github.com/janintibo-art/iptv-player/releases/tag/v3.0.0",
+        "date": "2026-09-06T20:01:45Z",
+        "assets": [
+          {
+            "name": "app-arm64-v8a-release.apk",
+            "url": "https://github.com/janintibo-art/iptv-player/releases/download/v3.0.0/app-arm64-v8a-release.apk",
+            "size": 33402406
+          },
+          {
+            "name": "app-armeabi-v7a-release.apk",
+            "url": "https://github.com/janintibo-art/iptv-player/releases/download/v3.0.0/app-armeabi-v7a-release.apk",
+            "size": 30043142
+          },
+          {
+            "name": "app-x86_64-release.apk",
+            "url": "https://github.com/janintibo-art/iptv-player/releases/download/v3.0.0/app-x86_64-release.apk",
+            "size": 38241680
+          },
+          {
+            "name": "iptv-player-windows.zip",
+            "url": "https://github.com/janintibo-art/iptv-player/releases/download/v3.0.0/iptv-player-windows.zip",
+            "size": 34449889
+          }
+        ]
+      }
+    },
+    {
+      "name": "monstre-",
+      "description": "Monstre de compagnie",
+      "url": "https://github.com/janintibo-art/monstre-",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-04T16:58:14Z",
+      "zip": "https://github.com/janintibo-art/monstre-/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "ClavierPerso",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ClavierPerso",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-09-04T11:09:45Z",
+      "zip": "https://github.com/janintibo-art/ClavierPerso/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "ZipMulti",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ZipMulti",
+      "homepage": "https://janintibo-art.github.io/ZipMulti/",
+      "language": "Dart",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-31T04:54:51Z",
+      "zip": "https://github.com/janintibo-art/ZipMulti/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v0.4.0",
+        "url": "https://github.com/janintibo-art/ZipMulti/releases/tag/v0.4.0",
+        "date": "2026-08-30T11:33:49Z",
+        "assets": [
+          {
+            "name": "ZipMulti-Setup.exe",
+            "url": "https://github.com/janintibo-art/ZipMulti/releases/download/v0.4.0/ZipMulti-Setup.exe",
+            "size": 10946251
+          },
+          {
+            "name": "ZipMulti-Windows-Portable.zip",
+            "url": "https://github.com/janintibo-art/ZipMulti/releases/download/v0.4.0/ZipMulti-Windows-Portable.zip",
+            "size": 12541066
+          },
+          {
+            "name": "ZipMulti.apk",
+            "url": "https://github.com/janintibo-art/ZipMulti/releases/download/v0.4.0/ZipMulti.apk",
+            "size": 53372428
+          }
+        ]
+      }
+    },
+    {
+      "name": "tibrecord",
+      "description": "",
+      "url": "https://github.com/janintibo-art/tibrecord",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-28T05:30:29Z",
+      "zip": "https://github.com/janintibo-art/tibrecord/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "volca-gain",
+      "description": "Traitement du son et transfert direct pour Korg volca sample / sample2. Android et Windows. Le librarian Korg devient inutile.",
+      "url": "https://github.com/janintibo-art/volca-gain",
+      "homepage": null,
+      "language": "Python",
+      "topics": [
+        "android",
+        "audio",
+        "kivy",
+        "korg",
+        "python",
+        "volca-sample"
+      ],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-27T08:51:15Z",
+      "zip": "https://github.com/janintibo-art/volca-gain/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2.1.4",
+        "url": "https://github.com/janintibo-art/volca-gain/releases/tag/v2.1.4",
+        "date": "2026-08-27T08:50:48Z",
+        "assets": [
+          {
+            "name": "MOCTA-BASS-v2.1.4-windows.zip",
+            "url": "https://github.com/janintibo-art/volca-gain/releases/download/v2.1.4/MOCTA-BASS-v2.1.4-windows.zip",
+            "size": 42713697
+          },
+          {
+            "name": "MOCTA-BASS-v2.1.4.apk",
+            "url": "https://github.com/janintibo-art/volca-gain/releases/download/v2.1.4/MOCTA-BASS-v2.1.4.apk",
+            "size": 20604154
+          }
+        ]
+      }
+    },
+    {
+      "name": "veracite",
+      "description": "",
+      "url": "https://github.com/janintibo-art/veracite",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-24T19:25:41Z",
+      "zip": "https://github.com/janintibo-art/veracite/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "terra",
+      "description": "",
+      "url": "https://github.com/janintibo-art/terra",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-18T08:22:00Z",
+      "zip": "https://github.com/janintibo-art/terra/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "telefind",
+      "description": "",
+      "url": "https://github.com/janintibo-art/telefind",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-13T14:25:40Z",
+      "zip": "https://github.com/janintibo-art/telefind/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "KorgManager",
+      "description": "",
+      "url": "https://github.com/janintibo-art/KorgManager",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-11T20:09:24Z",
+      "zip": "https://github.com/janintibo-art/KorgManager/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "quest-installer",
+      "description": "",
+      "url": "https://github.com/janintibo-art/quest-installer",
+      "homepage": null,
+      "language": "Java",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-07T09:14:17Z",
+      "zip": "https://github.com/janintibo-art/quest-installer/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v7",
+        "url": "https://github.com/janintibo-art/quest-installer/releases/tag/v7",
+        "date": "2026-08-07T09:14:17Z",
+        "assets": [
+          {
+            "name": "quest-installeur-v7.apk",
+            "url": "https://github.com/janintibo-art/quest-installer/releases/download/v7/quest-installeur-v7.apk",
+            "size": 6890386
+          }
+        ]
+      }
+    },
+    {
+      "name": "zip2apk",
+      "description": "",
+      "url": "https://github.com/janintibo-art/zip2apk",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-07T05:14:42Z",
+      "zip": "https://github.com/janintibo-art/zip2apk/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "lien",
+      "description": "",
+      "url": "https://github.com/janintibo-art/lien",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-05T16:36:28Z",
+      "zip": "https://github.com/janintibo-art/lien/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "cadi-scanner",
+      "description": "",
+      "url": "https://github.com/janintibo-art/cadi-scanner",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-04T10:10:43Z",
+      "zip": "https://github.com/janintibo-art/cadi-scanner/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "voxelcraft",
+      "description": "",
+      "url": "https://github.com/janintibo-art/voxelcraft",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-03T11:59:39Z",
+      "zip": "https://github.com/janintibo-art/voxelcraft/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "world-radio",
+      "description": "",
+      "url": "https://github.com/janintibo-art/world-radio",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-02T15:57:33Z",
+      "zip": "https://github.com/janintibo-art/world-radio/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "hardtek-world-radio",
+      "description": "",
+      "url": "https://github.com/janintibo-art/hardtek-world-radio",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-02T10:37:36Z",
+      "zip": "https://github.com/janintibo-art/hardtek-world-radio/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "vinylens",
+      "description": "",
+      "url": "https://github.com/janintibo-art/vinylens",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-08-01T11:31:14Z",
+      "zip": "https://github.com/janintibo-art/vinylens/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "build-14",
+        "url": "https://github.com/janintibo-art/vinylens/releases/tag/build-14",
+        "date": "2026-08-01T11:31:14Z",
+        "assets": [
+          {
+            "name": "vinylens-14.apk",
+            "url": "https://github.com/janintibo-art/vinylens/releases/download/build-14/vinylens-14.apk",
+            "size": 73015231
+          }
+        ]
+      }
+    },
+    {
+      "name": "geckoview-browser",
+      "description": "",
+      "url": "https://github.com/janintibo-art/geckoview-browser",
+      "homepage": null,
+      "language": "Java",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-29T12:02:09Z",
+      "zip": "https://github.com/janintibo-art/geckoview-browser/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "nexus-beat-lab",
+      "description": "Sampler boîte à rythme ",
+      "url": "https://github.com/janintibo-art/nexus-beat-lab",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-28T10:50:47Z",
+      "zip": "https://github.com/janintibo-art/nexus-beat-lab/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "SignalFacile",
+      "description": "",
+      "url": "https://github.com/janintibo-art/SignalFacile",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-23T18:59:41Z",
+      "zip": "https://github.com/janintibo-art/SignalFacile/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "rubiks-cube-native",
+      "description": "",
+      "url": "https://github.com/janintibo-art/rubiks-cube-native",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-22T16:33:22Z",
+      "zip": "https://github.com/janintibo-art/rubiks-cube-native/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "midi-tape",
+      "description": "",
+      "url": "https://github.com/janintibo-art/midi-tape",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-22T10:16:13Z",
+      "zip": "https://github.com/janintibo-art/midi-tape/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "termux-guide",
+      "description": "",
+      "url": "https://github.com/janintibo-art/termux-guide",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-21T11:03:24Z",
+      "zip": "https://github.com/janintibo-art/termux-guide/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "latest",
+        "url": "https://github.com/janintibo-art/termux-guide/releases/tag/latest",
+        "date": "2026-06-30T11:58:27Z",
+        "assets": [
+          {
+            "name": "TermuxGuide.apk",
+            "url": "https://github.com/janintibo-art/termux-guide/releases/download/latest/TermuxGuide.apk",
+            "size": 118582
+          }
+        ]
+      }
+    },
+    {
+      "name": "MiniMixer",
+      "description": "",
+      "url": "https://github.com/janintibo-art/MiniMixer",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-20T20:03:47Z",
+      "zip": "https://github.com/janintibo-art/MiniMixer/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "pinball3d",
+      "description": "",
+      "url": "https://github.com/janintibo-art/pinball3d",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-19T18:10:59Z",
+      "zip": "https://github.com/janintibo-art/pinball3d/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "des-du-comptoir",
+      "description": "",
+      "url": "https://github.com/janintibo-art/des-du-comptoir",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-19T15:54:09Z",
+      "zip": "https://github.com/janintibo-art/des-du-comptoir/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "ZoomLoupe",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ZoomLoupe",
+      "homepage": null,
+      "language": "Java",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-19T14:43:29Z",
+      "zip": "https://github.com/janintibo-art/ZoomLoupe/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "fabkorg",
+      "description": "",
+      "url": "https://github.com/janintibo-art/fabkorg",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-18T09:25:44Z",
+      "zip": "https://github.com/janintibo-art/fabkorg/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "MineLab3D",
+      "description": "",
+      "url": "https://github.com/janintibo-art/MineLab3D",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-16T10:43:40Z",
+      "zip": "https://github.com/janintibo-art/MineLab3D/archive/refs/heads/master.zip",
+      "release": null
+    },
+    {
+      "name": "BatteryLab",
+      "description": "",
+      "url": "https://github.com/janintibo-art/BatteryLab",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-14T17:30:22Z",
+      "zip": "https://github.com/janintibo-art/BatteryLab/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "demineur-3d",
+      "description": "",
+      "url": "https://github.com/janintibo-art/demineur-3d",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-12T18:32:06Z",
+      "zip": "https://github.com/janintibo-art/demineur-3d/archive/refs/heads/master.zip",
+      "release": null
+    },
+    {
+      "name": "cubenova-privacy",
+      "description": "Politique de confidentialité de CubeNova",
+      "url": "https://github.com/janintibo-art/cubenova-privacy",
+      "homepage": "https://janintibo-art.github.io/cubenova-privacy/",
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-12T12:30:16Z",
+      "zip": "https://github.com/janintibo-art/cubenova-privacy/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Amaury-ouistiti-",
+      "description": "Traitement de texte",
+      "url": "https://github.com/janintibo-art/Amaury-ouistiti-",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-11T19:39:42Z",
+      "zip": "https://github.com/janintibo-art/Amaury-ouistiti-/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "build-5",
+        "url": "https://github.com/janintibo-art/Amaury-ouistiti-/releases/tag/build-5",
+        "date": "2026-07-11T19:39:42Z",
+        "assets": [
+          {
+            "name": "amaury-ouistiti.apk",
+            "url": "https://github.com/janintibo-art/Amaury-ouistiti-/releases/download/build-5/amaury-ouistiti.apk",
+            "size": 3780446
+          }
+        ]
+      }
+    },
+    {
+      "name": "rubiks-cube-3d",
+      "description": "",
+      "url": "https://github.com/janintibo-art/rubiks-cube-3d",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-11T11:19:37Z",
+      "zip": "https://github.com/janintibo-art/rubiks-cube-3d/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "ChaudFroid-GPS",
+      "description": "Jeux de recherche d objet ",
+      "url": "https://github.com/janintibo-art/ChaudFroid-GPS",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-11T10:44:12Z",
+      "zip": "https://github.com/janintibo-art/ChaudFroid-GPS/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "tarot-mystique",
+      "description": "",
+      "url": "https://github.com/janintibo-art/tarot-mystique",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-06T13:45:36Z",
+      "zip": "https://github.com/janintibo-art/tarot-mystique/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "ia-trio",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ia-trio",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-05T17:18:36Z",
+      "zip": "https://github.com/janintibo-art/ia-trio/archive/refs/heads/master.zip",
+      "release": {
+        "tag": "v36",
+        "url": "https://github.com/janintibo-art/ia-trio/releases/tag/v36",
+        "date": "2026-07-05T17:18:36Z",
+        "assets": [
+          {
+            "name": "ia-trio.apk",
+            "url": "https://github.com/janintibo-art/ia-trio/releases/download/v36/ia-trio.apk",
+            "size": 23781347
+          }
+        ]
+      }
+    },
+    {
+      "name": "mahjong3d",
+      "description": "",
+      "url": "https://github.com/janintibo-art/mahjong3d",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-04T01:34:12Z",
+      "zip": "https://github.com/janintibo-art/mahjong3d/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "EcranExterne",
+      "description": "",
+      "url": "https://github.com/janintibo-art/EcranExterne",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-03T06:15:21Z",
+      "zip": "https://github.com/janintibo-art/EcranExterne/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Netfilter",
+      "description": "Filtre internet ",
+      "url": "https://github.com/janintibo-art/Netfilter",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-02T04:21:17Z",
+      "zip": "https://github.com/janintibo-art/Netfilter/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "houblon-brasseries",
+      "description": "Carte des brasserie ",
+      "url": "https://github.com/janintibo-art/houblon-brasseries",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-07-01T20:02:02Z",
+      "zip": "https://github.com/janintibo-art/houblon-brasseries/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "build-6",
+        "url": "https://github.com/janintibo-art/houblon-brasseries/releases/tag/build-6",
+        "date": "2026-07-01T20:02:03Z",
+        "assets": [
+          {
+            "name": "houblon.apk",
+            "url": "https://github.com/janintibo-art/houblon-brasseries/releases/download/build-6/houblon.apk",
+            "size": 11841652
+          }
+        ]
+      }
+    },
+    {
+      "name": "broyeur-idees",
+      "description": "broyeur-idees",
+      "url": "https://github.com/janintibo-art/broyeur-idees",
+      "homepage": null,
+      "language": "JavaScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-30T20:01:06Z",
+      "zip": "https://github.com/janintibo-art/broyeur-idees/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "atelier-fractales",
+      "description": "",
+      "url": "https://github.com/janintibo-art/atelier-fractales",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-30T13:55:42Z",
+      "zip": "https://github.com/janintibo-art/atelier-fractales/archive/refs/heads/master.zip",
+      "release": {
+        "tag": "build-6",
+        "url": "https://github.com/janintibo-art/atelier-fractales/releases/tag/build-6",
+        "date": "2026-06-30T13:55:42Z",
+        "assets": [
+          {
+            "name": "app-debug.apk",
+            "url": "https://github.com/janintibo-art/atelier-fractales/releases/download/build-6/app-debug.apk",
+            "size": 3927369
+          }
+        ]
+      }
+    },
+    {
+      "name": "horloge-rigolote",
+      "description": "",
+      "url": "https://github.com/janintibo-art/horloge-rigolote",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-30T06:42:22Z",
+      "zip": "https://github.com/janintibo-art/horloge-rigolote/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Sylvelinne",
+      "description": "",
+      "url": "https://github.com/janintibo-art/Sylvelinne",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-28T13:55:34Z",
+      "zip": "https://github.com/janintibo-art/Sylvelinne/archive/refs/heads/master.zip",
+      "release": null
+    },
+    {
+      "name": "Mod-le-3d",
+      "description": "Création d image pour jeux à partir de modèles 3d",
+      "url": "https://github.com/janintibo-art/Mod-le-3d",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-26T04:03:06Z",
+      "zip": "https://github.com/janintibo-art/Mod-le-3d/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Sylveline",
+      "description": "Petit rpg",
+      "url": "https://github.com/janintibo-art/Sylveline",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-24T16:14:44Z",
+      "zip": "https://github.com/janintibo-art/Sylveline/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Tamagauchiste-3",
+      "description": "Punk de compagnie ",
+      "url": "https://github.com/janintibo-art/Tamagauchiste-3",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-24T13:57:43Z",
+      "zip": "https://github.com/janintibo-art/Tamagauchiste-3/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Lecture-musicale-",
+      "description": "Lecteur musical ",
+      "url": "https://github.com/janintibo-art/Lecture-musicale-",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-23T20:03:54Z",
+      "zip": "https://github.com/janintibo-art/Lecture-musicale-/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Le-son-du-tibo",
+      "description": "Lecteur musical ",
+      "url": "https://github.com/janintibo-art/Le-son-du-tibo",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-23T18:01:09Z",
+      "zip": "https://github.com/janintibo-art/Le-son-du-tibo/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Compagnon-3d",
+      "description": "Petit bonhomme qui se balade sur le téléphone ",
+      "url": "https://github.com/janintibo-art/Compagnon-3d",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-23T13:52:46Z",
+      "zip": "https://github.com/janintibo-art/Compagnon-3d/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Tamagauchiste-2",
+      "description": "Tamagauchiste ",
+      "url": "https://github.com/janintibo-art/Tamagauchiste-2",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-23T10:40:26Z",
+      "zip": "https://github.com/janintibo-art/Tamagauchiste-2/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Tamagauchiste-",
+      "description": "Tamagauchiste ",
+      "url": "https://github.com/janintibo-art/Tamagauchiste-",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-23T10:33:06Z",
+      "zip": "https://github.com/janintibo-art/Tamagauchiste-/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "AntiTheft",
+      "description": "Antivol téléphone ",
+      "url": "https://github.com/janintibo-art/AntiTheft",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-21T10:12:49Z",
+      "zip": "https://github.com/janintibo-art/AntiTheft/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Zic",
+      "description": "Encyclopédie musicale ",
+      "url": "https://github.com/janintibo-art/Zic",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-21T06:47:15Z",
+      "zip": "https://github.com/janintibo-art/Zic/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "latest",
+        "url": "https://github.com/janintibo-art/Zic/releases/tag/latest",
+        "date": "2026-06-21T06:47:15Z",
+        "assets": [
+          {
+            "name": "ZicZic.apk",
+            "url": "https://github.com/janintibo-art/Zic/releases/download/latest/ZicZic.apk",
+            "size": 14612686
+          }
+        ]
+      }
+    },
+    {
+      "name": "Ziczic",
+      "description": "Encyclopédie musical",
+      "url": "https://github.com/janintibo-art/Ziczic",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-21T06:11:36Z",
+      "zip": "https://github.com/janintibo-art/Ziczic/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Familyshare",
+      "description": "Peer to Peer entre proche",
+      "url": "https://github.com/janintibo-art/Familyshare",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-20T20:36:20Z",
+      "zip": "https://github.com/janintibo-art/Familyshare/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Apk-maker",
+      "description": "Création apk",
+      "url": "https://github.com/janintibo-art/Apk-maker",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-20T16:00:45Z",
+      "zip": "https://github.com/janintibo-art/Apk-maker/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "-chiquier-punk",
+      "description": "Un jeu d échec ou t es punk ou pas",
+      "url": "https://github.com/janintibo-art/-chiquier-punk",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-20T12:22:55Z",
+      "zip": "https://github.com/janintibo-art/-chiquier-punk/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Super-d-mineurs-",
+      "description": "Super démineurs ",
+      "url": "https://github.com/janintibo-art/Super-d-mineurs-",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-19T05:01:12Z",
+      "zip": "https://github.com/janintibo-art/Super-d-mineurs-/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Apk-analyser-",
+      "description": "Analyser apk",
+      "url": "https://github.com/janintibo-art/Apk-analyser-",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-19T04:31:49Z",
+      "zip": "https://github.com/janintibo-art/Apk-analyser-/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Apkanalyzer",
+      "description": "Analyser apk",
+      "url": "https://github.com/janintibo-art/Apkanalyzer",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-18T18:26:29Z",
+      "zip": "https://github.com/janintibo-art/Apkanalyzer/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Streamall-",
+      "description": "Recherche de vidro",
+      "url": "https://github.com/janintibo-art/Streamall-",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-18T10:31:56Z",
+      "zip": "https://github.com/janintibo-art/Streamall-/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Tiboson",
+      "description": "Tiboson",
+      "url": "https://github.com/janintibo-art/Tiboson",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-18T05:25:06Z",
+      "zip": "https://github.com/janintibo-art/Tiboson/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "Studio-tibo",
+      "description": "Logiciel de création musicale ",
+      "url": "https://github.com/janintibo-art/Studio-tibo",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 1,
+      "updated": "2026-06-17T20:15:31Z",
+      "zip": "https://github.com/janintibo-art/Studio-tibo/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "jeux-3d-tibo",
+      "description": "test jeux 3d",
+      "url": "https://github.com/janintibo-art/jeux-3d-tibo",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-06-01T18:14:01Z",
+      "zip": "https://github.com/janintibo-art/jeux-3d-tibo/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "vinylehunter",
+      "description": "recherche vinyle ",
+      "url": "https://github.com/janintibo-art/vinylehunter",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-04-12T14:33:30Z",
+      "zip": "https://github.com/janintibo-art/vinylehunter/archive/refs/heads/main.zip",
+      "release": null
+    }
+  ]
+}
