@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes applications · janintibo-art</title>
+<meta name="description" content="Toutes les applications publiques de janintibo-art, rangées par catégorie, avec liens et téléchargements.">
+<style>
+  :root {
+    --bg: #f7f6f3; --card: #fff; --ink: #1d1d1f; --muted: #6b6b70; --line: #e4e2dd;
+    --accent: #2f5bd3; --accent-ink: #fff; --chip: #eef1fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #131416; --card: #1c1d20; --ink: #ececee; --muted: #9a9aa1; --line: #2c2d31;
+      --accent: #7c9bff; --accent-ink: #0d0f14; --chip: #23283a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
+  header { max-width: 1100px; margin: 0 auto; padding: 48px 20px 16px; }
+  h1 { margin: 0 0 4px; font-size: 2rem; letter-spacing: -0.02em; }
+  header p { margin: 0; color: var(--muted); }
+  .bar { max-width: 1100px; margin: 0 auto; padding: 8px 20px 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    position: sticky; top: 0; background: var(--bg); z-index: 2; padding-bottom: 12px; }
+  .bar input { flex: 1 1 220px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); font: inherit; }
+  .bar button { border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 8px 12px; border-radius: 999px; cursor: pointer; font: inherit; font-size: .9rem; }
+  .bar button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  main { max-width: 1100px; margin: 0 auto; padding: 8px 20px 64px; }
+  section { margin-top: 32px; }
+  h2 { font-size: 1.25rem; margin: 0 0 12px; display: flex; gap: 8px; align-items: baseline; }
+  h2 small { color: var(--muted); font-weight: 400; font-size: .9rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .card h3 { margin: 0; font-size: 1.05rem; word-break: break-word; }
+  .card h3 a { color: inherit; text-decoration: none; }
+  .card h3 a:hover { text-decoration: underline; }
+  .desc { margin: 0; color: var(--muted); font-size: .95rem; flex: 1; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: .8rem; color: var(--muted); }
+  .chip { background: var(--chip); padding: 2px 8px; border-radius: 999px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 9px; font-size: .9rem; text-decoration: none;
+    border: 1px solid var(--line); color: var(--ink); }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .btn:hover { filter: brightness(1.05); }
+  details { font-size: .9rem; }
+  details ul { margin: 6px 0 0; padding-left: 18px; }
+  details a { color: var(--accent); }
+  .empty, .error { color: var(--muted); padding: 24px 0; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 24px; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Mes applications</h1>
+  <p id="sub">Chargement des dépôts…</p>
+</header>
+<div class="bar" role="search">
+  <input id="q" type="search" placeholder="Rechercher une appli…" aria-label="Rechercher">
+  <div id="filters" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+</div>
+<main id="app"></main>
+<footer>Mis à jour automatiquement depuis <a id="ghlink" href="https://github.com/janintibo-art">GitHub</a><span id="gen"></span></footer>
+
+<script>
+const USER = "janintibo-art";
+const fmtSize = (b) => b > 1e6 ? (b / 1e6).toFixed(1) + " Mo" : Math.max(1, Math.round(b / 1e3)) + " Ko";
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const pretty = (n) => n.replace(/[-_]+/g, " ").replace(/^./, (c) => c.toUpperCase());
+
+async function loadRepos() {
+  // 1) Données préparées chaque jour par le workflow (pas de limite d'API pour les visiteurs)
+  try {
+    const r = await fetch("repos.json", { cache: "no-cache" });
+    if (r.ok) { const d = await r.json(); if (d.repos?.length) return d; }
+  } catch {}
+  // 2) Repli : lecture directe de l'API GitHub (sans les releases, pour rester sous la limite)
+  const r = await fetch(`https://api.github.com/users/${USER}/repos?per_page=100&type=owner`);
+  if (!r.ok) throw new Error("GitHub a refusé la requête (" + r.status + ")");
+  const list = await r.json();
+  return {
+    generated: null,
+    repos: list.filter((x) => !x.archived && x.name.toLowerCase() !== `${USER}.github.io`).map((x) => ({
+      name: x.name, description: x.description || "", url: x.html_url,
+      homepage: x.homepage || (x.has_pages ? `https://${USER}.github.io/${x.name}/` : null),
+      language: x.language, topics: x.topics || [], fork: x.fork, stars: x.stargazers_count, updated: x.pushed_at,
+      zip: `https://github.com/${USER}/${x.name}/archive/refs/heads/${x.default_branch}.zip`, release: null,
+    })),
+  };
+}
+
+function categorize(repo, cfg) {
+  for (const [cat, names] of Object.entries(cfg.categories || {}))
+    if (names.map((n) => n.toLowerCase()).includes(repo.name.toLowerCase())) return cat;
+  for (const t of repo.topics) if (cfg.topics?.[t]) return cfg.topics[t];
+  if (repo.language && cfg.languages?.[repo.language]) return cfg.languages[repo.language];
+  return cfg.default || "Autres";
+}
+
+function card(r) {
+  const rel = r.release;
+  const assets = rel?.assets || [];
+  const main = assets[0];
+  let dl;
+  if (main) {
+    dl = `<a class="btn primary" href="${esc(main.url)}">⬇ Télécharger <small>(${esc(rel.tag)})</small></a>`;
+  } else if (rel) {
+    dl = `<a class="btn primary" href="${esc(rel.url)}">⬇ Version ${esc(rel.tag)}</a>`;
+  } else {
+    dl = `<a class="btn${r.homepage ? "" : " primary"}" href="${esc(r.zip)}">⬇ Télécharger (ZIP)</a>`;
+  }
+  const more = assets.length > 1
+    ? `<details><summary>${assets.length} fichiers disponibles</summary><ul>${assets.map((a) =>
+        `<li><a href="${esc(a.url)}">${esc(a.name)}</a> · ${fmtSize(a.size)}</li>`).join("")}</ul></details>` : "";
+  const open = r.homepage ? `<a class="btn primary" href="${esc(r.homepage)}" target="_blank" rel="noopener">▶ Ouvrir l'appli</a>` : "";
+  const date = r.updated ? new Date(r.updated).toLocaleDateString("fr-FR", { year: "numeric", month: "short" }) : "";
+  return `<article class="card" data-search="${esc((r.name + " " + r.description + " " + r.topics.join(" ") + " " + (r.language || "")).toLowerCase())}">
+    <h3><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(pretty(r.name))}</a></h3>
+    <p class="desc">${esc(r.description) || "<em>Pas encore de description</em>"}</p>
+    <div class="meta">${r.language ? `<span class="chip">${esc(r.language)}</span>` : ""}${r.fork ? `<span class="chip">fork</span>` : ""}${date ? `<span>màj ${date}</span>` : ""}${r.stars ? `<span>★ ${r.stars}</span>` : ""}</div>
+    <div class="actions">${open}${dl}<a class="btn" href="${esc(r.url)}" target="_blank" rel="noopener">Code source</a></div>
+    ${more}
+  </article>`;
+}
+
+(async () => {
+  const app = document.getElementById("app");
+  try {
+    const [data, cfg] = await Promise.all([
+      loadRepos(),
+      fetch("categories.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+    ]);
+    const groups = {};
+    for (const r of data.repos) (groups[categorize(r, cfg)] ??= []).push(r);
+    const order = [...Object.keys(cfg.categories || {}), ...new Set(Object.values(cfg.languages || {}))];
+    const cats = Object.keys(groups).sort((a, b) => {
+      const ia = order.indexOf(a), ib = order.indexOf(b);
+      if (a === (cfg.default || "Autres")) return 1;
+      if (b === (cfg.default || "Autres")) return -1;
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b);
+    });
+
+    app.innerHTML = cats.map((c) => `<section data-cat="${esc(c)}"><h2>${esc(c)} <small>${groups[c].length}</small></h2>
+      <div class="grid">${groups[c].map(card).join("")}</div></section>`).join("") || `<p class="empty">Aucune appli publique pour l'instant.</p>`;
+    document.getElementById("sub").textContent = `${data.repos.length} applications publiques, rangées en ${cats.length} catégories.`;
+    if (data.generated) document.getElementById("gen").textContent = " · " + new Date(data.generated).toLocaleDateString("fr-FR");
+
+    const filters = document.getElementById("filters");
+    let active = null;
+    filters.innerHTML = ["Toutes", ...cats].map((c, i) => `<button aria-pressed="${i === 0}" data-c="${i ? esc(c) : ""}">${esc(c)}</button>`).join("");
+    const q = document.getElementById("q");
+    const apply = () => {
+      const term = q.value.trim().toLowerCase();
+      document.querySelectorAll("section[data-cat]").forEach((s) => {
+        let shown = 0;
+        s.querySelectorAll(".card").forEach((cEl) => {
+          const ok = !term || cEl.dataset.search.includes(term);
+          cEl.hidden = !ok; shown += ok;
+        });
+        s.hidden = (active && s.dataset.cat !== active) || shown === 0;
+      });
+    };
+    filters.addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      active = b.dataset.c || null;
+      filters.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+      apply();
+    });
+    q.addEventListener("input", apply);
+  } catch (e) {
+    app.innerHTML = `<p class="error">Impossible de charger les applis : ${esc(e.message)}. <a href="https://github.com/${USER}?tab=repositories">Voir la liste sur GitHub</a>.</p>`;
+  }
+})();
+</script>
+</body>
+</html>

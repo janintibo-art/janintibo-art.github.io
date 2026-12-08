@@ -1,0 +1,40 @@
+{
+  "_aide": "Rangez une appli dans une catégorie en ajoutant son nom de dépôt ici. Les dépôts non listés sont classés d'après leurs topics GitHub, puis d'après leur langage.",
+  "categories": {
+    "Jeux": [],
+    "Outils": [],
+    "Sites web": [],
+    "Multimédia": [],
+    "Expériences": []
+  },
+  "topics": {
+    "game": "Jeux",
+    "jeu": "Jeux",
+    "tool": "Outils",
+    "outil": "Outils",
+    "utility": "Outils",
+    "website": "Sites web",
+    "site": "Sites web",
+    "portfolio": "Sites web",
+    "music": "Multimédia",
+    "audio": "Multimédia",
+    "video": "Multimédia",
+    "image": "Multimédia",
+    "experiment": "Expériences"
+  },
+  "languages": {
+    "HTML": "Sites web",
+    "CSS": "Sites web",
+    "JavaScript": "Applis web",
+    "TypeScript": "Applis web",
+    "Python": "Programmes Python",
+    "C#": "Applis de bureau",
+    "C++": "Applis de bureau",
+    "Java": "Applis de bureau",
+    "Kotlin": "Applis mobiles",
+    "Swift": "Applis mobiles",
+    "Dart": "Applis mobiles",
+    "GDScript": "Jeux"
+  },
+  "default": "Autres"
+}

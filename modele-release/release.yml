@@ -1,0 +1,31 @@
+# À copier dans .github/workflows/release.yml d'une appli.
+# Crée une version téléchargeable (ZIP) à chaque tag v1.0, v1.1, … ou depuis l'onglet Actions.
+name: Publier une version
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Numéro de version (ex. v1.0)"
+        required: true
+        default: "v1.0"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Préparer l'archive
+        run: |
+          TAG="${{ github.event.inputs.tag || github.ref_name }}"
+          echo "TAG=$TAG" >> "$GITHUB_ENV"
+          git archive --format=zip --prefix="${{ github.event.repository.name }}/" -o "${{ github.event.repository.name }}-$TAG.zip" HEAD
+      - name: Publier
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release create "$TAG" *.zip --title "$TAG" --generate-notes --target "${{ github.sha }}"
