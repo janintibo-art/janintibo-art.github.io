@@ -1,0 +1,1687 @@
+{
+ "categories": [
+  "Réalité virtuelle",
+  "Jeux",
+  "Musique & audio",
+  "Vidéo & médiathèques",
+  "Outils Android",
+  "Sécurité & vie privée",
+  "Intelligence artificielle",
+  "Vie pratique",
+  "Création & PC",
+  "Développement",
+  "Atelier & industrie",
+  "Expériences"
+ ],
+ "hidden": [
+  "cubenova-privacy",
+  "jeux-3d-tibo",
+  "Sylveline",
+  "Ziczic",
+  "Apkanalyzer",
+  "Tamagauchiste-",
+  "Tamagauchiste-2",
+  "Lecture-musicale-"
+ ],
+ "apps": {
+  "ile-manga": {
+   "t": "Les Mondes de Travers",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Windows",
+    "Meta Quest 3"
+   ],
+   "tag": "Aventure fantastique gratuite en monde ouvert.",
+   "desc": "Plus de vingt îles toutes différentes à explorer : elfes, nains, Atlantide, pirates, pyramides, cité cyberpunk, château de Dracula… Plus de cinq cents habitants, des quêtes et des donjons. Le jeu tourne sur PC et en réalité virtuelle sur Quest 3.",
+   "feat": [
+    "Monde ouvert de plus de 20 îles",
+    "Plus de 500 personnages et des quêtes",
+    "Version PC et version VR Quest 3",
+    "Installateur Windows inclus"
+   ],
+   "img": [
+    "captures/ile-manga-1.webp",
+    "captures/ile-manga-2.webp",
+    "captures/ile-manga-3.webp"
+   ]
+  },
+  "ar-sports": {
+   "t": "AR Sports",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Meta Quest 3"
+   ],
+   "tag": "Le bar à jeux de vos rêves, dans votre salon.",
+   "desc": "Des jeux de bar en réalité mixte pour Meta Quest 3 : les jeux s'installent directement dans votre pièce réelle. On y joue seul ou à plusieurs, gratuitement.",
+   "feat": [
+    "Réalité mixte : les jeux apparaissent chez vous",
+    "Jeux de bar et ball-trap",
+    "Gratuit, sans compte"
+   ],
+   "img": [
+    "captures/ar-sports-1.webp",
+    "captures/ar-sports-2.webp",
+    "captures/ar-sports-3.webp"
+   ]
+  },
+  "jeu-vr-tir": {
+   "t": "Charnier – Le donjon des morts",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Meta Quest 3",
+    "Windows"
+   ],
+   "tag": "Jeu de tir VR sombre et gore.",
+   "desc": "Descendez dans les caves : les morts ne dorment jamais vraiment. Un jeu de tir en réalité virtuelle à l'ambiance horrifique, fait avec Godot 4, pour Quest 3 et PC.",
+   "feat": [
+    "Tir en VR avec ambiance horrifique",
+    "Version Quest 3 (.apk) et PC (.exe)",
+    "Installateur Windows"
+   ],
+   "img": [
+    "captures/jeu-vr-tir-1.webp",
+    "captures/jeu-vr-tir-2.webp",
+    "captures/jeu-vr-tir-3.webp"
+   ]
+  },
+  "ile-farfelu": {
+   "t": "Île Farfelue",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Meta Quest 3",
+    "Windows"
+   ],
+   "tag": "Petit monde ouvert VR façon manga.",
+   "desc": "Une île, une maison à visiter et trois personnages chibi (Kenji, Mochi, Taro) dont on peut échanger les corps. On ramasse des coquillages sur la plage pour faire ses achats à la boutique kawaii.",
+   "feat": [
+    "Échange de corps entre 3 personnages",
+    "Boutique kawaii et coquillages à collecter",
+    "Quest 2/3, PC VR, ou PC clavier-souris"
+   ],
+   "img": []
+  },
+  "mandala-vr": {
+   "t": "Mandala VR",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Meta Quest 3"
+   ],
+   "tag": "Créer des mandalas en immersion totale.",
+   "desc": "La version Quest 3 de Mandala Studio : 48 genres de mandalas, symboles, perles et pavages, dans des mondes immersifs avec dôme et sons d'ambiance.",
+   "feat": [
+    "48 genres de mandalas et des fractales",
+    "Mondes immersifs : lucioles, volcan, glacier, rêve rose",
+    "Dôme et ambiance sonore"
+   ],
+   "img": []
+  },
+  "jeux-societe-vr": {
+   "t": "Salon des Jeux VR",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Meta Quest 3"
+   ],
+   "tag": "Jeux de société au coin du feu, en VR.",
+   "desc": "Un salon chaleureux avec cheminée et bibliothèques. On choisit son jeu, puis on joue à la table contre l'ordinateur ou à deux.",
+   "feat": [
+    "Puissance 4, Reversi, Abalone, Awalé",
+    "Le Président, le 421, le 10 000 avec de vrais dés",
+    "Contre l'ordinateur ou à deux"
+   ],
+   "img": []
+  },
+  "bd-vr": {
+   "t": "BD VR",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Meta Quest 3"
+   ],
+   "tag": "Lire des bandes dessinées en immersion.",
+   "desc": "Un lecteur de BD immersif pour Quest 3 avec une bibliothèque en 3D. Les planches s'ajustent automatiquement et la lecture reprend où on l'avait laissée.",
+   "feat": [
+    "Bibliothèque 3D de couvertures",
+    "Lecture adaptée portrait et paysage",
+    "Sauvegarde de la progression"
+   ],
+   "img": [
+    "captures/bd-vr-1.webp"
+   ]
+  },
+  "tibo-narvalo": {
+   "t": "Tibo Narvalo",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Meta Quest 3"
+   ],
+   "tag": "Les Tibo débarquent dans votre salon.",
+   "desc": "Un jeu de réalité mixte pour Quest 3 : les Tibo surgissent dans la pièce réelle du joueur, se déplacent autour de lui et attaquent de tous les côtés.",
+   "feat": [
+    "Réalité mixte dans votre pièce",
+    "Ennemis qui attaquent de toutes les directions",
+    "Godot 4 + OpenXR"
+   ],
+   "img": [
+    "captures/tibo-narvalo-1.webp"
+   ]
+  },
+  "bataille-neige-vr": {
+   "t": "Bataille de Neige VR",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Meta Quest 3"
+   ],
+   "tag": "Bataille de boules de neige en réalité virtuelle.",
+   "desc": "Une grande carte enneigée pour s'affronter à coups de boules de neige sur Quest 3. Le démarrage a été optimisé pour être fiable sur le casque.",
+   "feat": [
+    "Grande carte enneigée",
+    "Démarrage OpenXR optimisé pour Quest 3"
+   ],
+   "img": []
+  },
+  "emulateur-quest-3": {
+   "t": "Émulateur Quest 3",
+   "cat": "Développement",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Tester ses jeux Quest 3 sur un téléphone.",
+   "desc": "Une appli Godot pour essayer sur téléphone les mécaniques d'un jeu prévu pour Meta Quest 3, sans le casque.",
+   "feat": [
+    "Mode écran ou VR stéréoscopique",
+    "Orientation au gyroscope",
+    "Deux manettes Quest simulées"
+   ],
+   "img": []
+  },
+  "quest-installer": {
+   "t": "Quest Installer",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Installer des APK sur un Quest depuis son téléphone.",
+   "desc": "Envoie des applications sur un casque Meta Quest en ADB Wi-Fi, directement depuis un téléphone Android, sans PC.",
+   "feat": [
+    "Installation d'APK en Wi-Fi",
+    "Aucun ordinateur nécessaire"
+   ],
+   "img": []
+  },
+  "Retrovault": {
+   "t": "RetroVault",
+   "cat": "Jeux",
+   "plat": [
+    "Android",
+    "Meta Quest 3",
+    "Web"
+   ],
+   "tag": "Émulateur rétro multi-consoles.",
+   "desc": "Une vingtaine de consoles rétro émulées dans le navigateur, grâce à RetroArch compilé en WebAssembly. Tout tourne localement, sur mobile comme sur ordinateur.",
+   "feat": [
+    "22 consoles émulées",
+    "Manette physique Xbox / PlayStation",
+    "Sauvegardes d'état et retour arrière",
+    "Catalogue de jeux homebrew légaux"
+   ],
+   "img": [
+    "captures/Retrovault-1.webp"
+   ]
+  },
+  "pagaille": {
+   "t": "PAGAILLE !",
+   "cat": "Jeux",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Jeu de cartes de réflexion, de 2 à 6 joueurs.",
+   "desc": "48 cartes, 3 piles, du calcul mental léger et de la stratégie de placement. Le jeu existe aussi en version imprimable.",
+   "feat": [
+    "De 2 à 6 joueurs",
+    "Plusieurs thèmes de cartes illustrées",
+    "Version imprimable"
+   ],
+   "img": [
+    "captures/pagaille-1.webp"
+   ]
+  },
+  "Sylvelinne": {
+   "t": "Sylvelinne",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "RPG 2D en monde ouvert (en cours de création).",
+   "desc": "Les bases d'un RPG vu de dessus, inspiré de Ni no Kuni, avec une carte qui défile et un personnage jouable, fait avec Godot 4.",
+   "feat": [
+    "Carte en monde ouvert",
+    "Fait avec Godot 4"
+   ],
+   "img": []
+  },
+  "-chiquier-punk": {
+   "t": "Échiquier Punk",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Un jeu d'échecs où t'es punk ou pas.",
+   "desc": "Les échecs revisités en 3D avec des personnages animés à la place des pièces.",
+   "feat": [
+    "Pièces en personnages 3D animés",
+    "Plateau 3D"
+   ],
+   "img": []
+  },
+  "Super-d-mineurs-": {
+   "t": "Démineur 3D",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Le démineur en 3D, sur plusieurs couches.",
+   "desc": "Un démineur en 3D sur plusieurs couches, avec 4 difficultés, une musique synthétisée et des statistiques. Fonctionne entièrement hors ligne.",
+   "feat": [
+    "4 niveaux, de 8×8 à 24×24",
+    "Joystick de navigation et zoom",
+    "Statistiques et séries"
+   ],
+   "img": [
+    "captures/Super-d-mineurs--1.webp"
+   ]
+  },
+  "demineur-3d": {
+   "t": "Démineur 3D – Ultimate Edition",
+   "cat": "Jeux",
+   "plat": [
+    "Android",
+    "Web"
+   ],
+   "tag": "Un démineur moderne avec un mode 3D.",
+   "desc": "Un démineur moderne avec un mode 3D à couches multiples. Il existe en version web et en version Android native (Kotlin).",
+   "feat": [
+    "Mode 3D multicouche",
+    "Version web jouable sans installation",
+    "Portage Android natif"
+   ],
+   "img": [
+    "captures/demineur-3d-1.webp"
+   ]
+  },
+  "MineLab3D": {
+   "t": "MineLab",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Démineur d'aventure en trois zones.",
+   "desc": "Un héros vu de dessus traverse une grande salle de démineur et d'autres zones. On touche une dalle et il va la sonder tout seul.",
+   "feat": [
+    "Héros qui se déplace et sonde les dalles",
+    "Drapeaux et désamorçage",
+    "Trois zones à traverser"
+   ],
+   "img": []
+  },
+  "ChaudFroid-GPS": {
+   "t": "Chaud Froid",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Cache-cache au GPS.",
+   "desc": "Un joueur cache un trésor et l'autre le cherche au GPS. Plus on s'approche, plus ça brûle : l'écran passe du bleu glacé au rouge brûlant.",
+   "feat": [
+    "Jeu de piste au GPS",
+    "Couleurs, emojis et vibrations selon la distance"
+   ],
+   "img": [
+    "captures/ChaudFroid-GPS-1.webp"
+   ]
+  },
+  "des-du-comptoir": {
+   "t": "Les Dés du Comptoir",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Une ludothèque de jeux de comptoir.",
+   "desc": "Dés, cartes et jeux de plateau réunis dans une seule application : échecs, dames, Reversi, Awalé, jeu de l'oie, 421 et bien d'autres. On joue contre l'IA ou en salon.",
+   "feat": [
+    "Des dizaines de jeux de dés, de cartes et de plateau",
+    "IA réglable : facile, normal, difficile",
+    "Reprise automatique des parties"
+   ],
+   "img": [
+    "captures/des-du-comptoir-1.webp"
+   ]
+  },
+  "tarot-mystique": {
+   "t": "Tarot Français",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Le vrai tarot français, de 3 à 5 joueurs.",
+   "desc": "Toutes les règles du tarot face à des adversaires artificiels : enchères, chien, appel du roi à 5, petit au bout et scores cumulés.",
+   "feat": [
+    "De 3 à 5 joueurs",
+    "Règles complètes",
+    "Six jeux de cartes au choix"
+   ],
+   "img": [
+    "captures/tarot-mystique-1.webp"
+   ]
+  },
+  "mahjong3d": {
+   "t": "Mahjong 3D",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Mahjong solitaire en 3D.",
+   "desc": "Le mahjong solitaire en 3D, avec plusieurs jeux de tuiles (néon, sakura, or…), des niveaux de difficulté et un tutoriel.",
+   "feat": [
+    "Plusieurs jeux de tuiles",
+    "Niveaux de difficulté",
+    "Tutoriel intégré"
+   ],
+   "img": [
+    "captures/mahjong3d-1.webp"
+   ]
+  },
+  "pinball3d": {
+   "t": "Pinball 3D",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Flipper 3D avec une vraie physique.",
+   "desc": "Un flipper 3D (three.js) avec une vraie physique de balle (cannon.js) et plusieurs thèmes.",
+   "feat": [
+    "Physique réaliste",
+    "Thèmes de table"
+   ],
+   "img": []
+  },
+  "rubiks-cube-3d": {
+   "t": "Rubik's Cube 3D",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Rubik's Cube 3D interactif.",
+   "desc": "Un Rubik's Cube en 3D à manipuler du doigt, avec des boutons pour tourner chaque face et un mélange aléatoire.",
+   "feat": [
+    "Rotation et zoom au doigt",
+    "Boutons de faces U, D, L, R, F, B",
+    "Mélange aléatoire"
+   ],
+   "img": []
+  },
+  "rubiks-cube-native": {
+   "t": "CubeNova",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Rubik's Cube 3D 100 % natif.",
+   "desc": "Un Rubik's Cube 3D écrit en Kotlin avec OpenGL ES : défis à débloquer, défi du jour et chronomètre.",
+   "feat": [
+    "Défis et défi du jour",
+    "Chronomètre et meilleurs temps",
+    "Nombreux thèmes visuels"
+   ],
+   "img": []
+  },
+  "voxelcraft": {
+   "t": "VoxelCraft",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Un monde de cubes infini.",
+   "desc": "Un moteur de voxels avec un monde infini généré procéduralement : reliefs, plages, océans et arbres. Toutes les textures sont générées par le code.",
+   "feat": [
+    "Monde infini par morceaux",
+    "Génération procédurale avec graine",
+    "Aucun fichier graphique externe"
+   ],
+   "img": [
+    "captures/voxelcraft-1.webp"
+   ]
+  },
+  "monstre-": {
+   "t": "Monstre de Compagnie",
+   "cat": "Jeux",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Un compagnon virtuel pour apprendre en jouant.",
+   "desc": "Un œuf éclot et une créature en sort. Son caractère vient de son génome, ses besoins évoluent en temps réel et une IA décide de ce qu'elle veut faire, le tout en 3D.",
+   "feat": [
+    "Créature au caractère unique",
+    "Besoins en temps réel et mémoire",
+    "3D, sur Android et Windows"
+   ],
+   "img": [
+    "captures/monstre--1.webp"
+   ]
+  },
+  "Tamagauchiste-3": {
+   "t": "Tamagauchiste",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Un punk de compagnie.",
+   "desc": "Un tamagotchi punk à nourrir, à faire jouer et à garder en forme. Il peut aussi se promener par-dessus vos autres applis.",
+   "feat": [
+    "Compagnon à garder en forme",
+    "Superposition sur l'écran"
+   ],
+   "img": [
+    "captures/Tamagauchiste-3-1.webp"
+   ]
+  },
+  "Compagnon-3d": {
+   "t": "Compagnon 3D",
+   "cat": "Jeux",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Un tamagotchi 3D à monter soi-même.",
+   "desc": "Vous choisissez un nom et importez votre propre personnage et sa nourriture en 3D. Le compagnon s'anime, a faim, se fatigue et se balade par-dessus vos applis.",
+   "feat": [
+    "Personnage 3D importé par vous",
+    "Widget et rappels",
+    "Promenade par-dessus les autres applis"
+   ],
+   "img": [
+    "captures/Compagnon-3d-1.webp"
+   ]
+  },
+  "volca-gain": {
+   "t": "MOC'TA BASS",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Traitement du son et transfert pour Korg volca sample.",
+   "desc": "Remplace le logiciel officiel de Korg pour la volca sample et la sample2. Il peut monter le volume des samples trop faibles, ce que le logiciel de Korg ne permet pas, et prépare les séquences avant de tout transférer directement.",
+   "feat": [
+    "Gain au-delà de 100 %",
+    "Séquences et transfert direct",
+    "Android et Windows"
+   ],
+   "img": [
+    "captures/volca-gain-1.webp"
+   ]
+  },
+  "kp3-editor": {
+   "t": "mokteK KAOSS STUDIO",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Le Kaoss Pad autrement.",
+   "desc": "Un éditeur Android indépendant pour les Korg KP3 et KP3+, piloté en MIDI, avec une direction artistique très marquée.",
+   "feat": [
+    "Contrôle MIDI des KP3 / KP3+",
+    "Profils et sessions",
+    "Mode simulation"
+   ],
+   "img": [
+    "captures/kp3-editor-1.webp",
+    "captures/kp3-editor-2.webp",
+    "captures/kp3-editor-3.webp"
+   ]
+  },
+  "drm16-android": {
+   "t": "Boîtes à rythmes autonomes",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Un studio de boîtes à rythmes hors ligne.",
+   "desc": "Plusieurs boîtes à rythmes et un studio complet : séquences, MIDI, prises et export WAV. Fonctionne hors ligne, sans compte.",
+   "feat": [
+    "Plusieurs machines",
+    "Enregistrement MIDI et export WAV",
+    "Android 7 et plus, et Windows"
+   ],
+   "img": [
+    "captures/drm16-android-1.webp"
+   ]
+  },
+  "nexus-beat-lab": {
+   "t": "NEXUS Beat Lab",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Boîte à rythmes et sampler.",
+   "desc": "Un sampler et une boîte à rythmes en mode paysage, avec zoom au pincement et un moteur Web Audio.",
+   "feat": [
+    "Pads et séquenceur",
+    "Échantillonneur",
+    "Interface en mode paysage"
+   ],
+   "img": [
+    "captures/nexus-beat-lab-1.webp"
+   ]
+  },
+  "beat-maker-teensy": {
+   "t": "Beat Maker Teensy",
+   "cat": "Musique & audio",
+   "plat": [
+    "Windows",
+    "Web"
+   ],
+   "tag": "Apprendre à fabriquer sa boîte à rythmes.",
+   "desc": "Un environnement d'apprentissage pour construire des boîtes à rythmes à base de Teensy, avec des tutoriels pas à pas et un éditeur de code.",
+   "feat": [
+    "Tutoriels du débutant à l'expert",
+    "Éditeur compatible Arduino",
+    "Cartes Teensy 3.5 à 4.1"
+   ],
+   "img": []
+  },
+  "fabkorg": {
+   "t": "Fab La Grosse Basse",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Enregistreur MIDI pour grooveboxes.",
+   "desc": "Un enregistreur MIDI natif pour boîtes à rythmes (Electribe ER-1, Volca, Roland…). Son mode ER-1 crée automatiquement une piste par son.",
+   "feat": [
+    "Une piste par son en mode ER-1",
+    "Solo / Mute et timeline",
+    "Kotlin + Jetpack Compose"
+   ],
+   "img": []
+  },
+  "midi-tape": {
+   "t": "Fab La Grosse Basse – Studio",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Studio MIDI et audio pour grooveboxes.",
+   "desc": "La version studio, sur 8 pages : enregistrement audio et MIDI combiné, synchro, quantification, boucles et sessions.",
+   "feat": [
+    "8 pages : studio, pistes, mixage…",
+    "Prise audio + MIDI en même temps",
+    "Synchronisation et quantification"
+   ],
+   "img": []
+  },
+  "KorgManager": {
+   "t": "ES-1 Manager",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Gérer la carte SmartMedia d'une Korg ES-1.",
+   "desc": "Lit la carte d'une Electribe ES-1 mkII avec un lecteur USB, extrait et joue les samples des banques .es1 et signale les fichiers mal nommés.",
+   "feat": [
+    "Extraction et écoute des samples",
+    "Export WAV vers la carte",
+    "Vérification des noms"
+   ],
+   "img": []
+  },
+  "hz-studio": {
+   "t": "HZ Studio",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Générateur de fréquences réglables.",
+   "desc": "Génère des signaux sinus, triangle ou carré de 0,1 à 15 000 Hz, avec des préréglages 432 et 440 Hz et de la modulation.",
+   "feat": [
+    "Sinus, triangle, carré",
+    "Préréglages 432 / 440 Hz",
+    "Lecture de WAV en boucle"
+   ],
+   "img": []
+  },
+  "tibrecord": {
+   "t": "Tibrecord",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Enregistrer et travailler le son.",
+   "desc": "Enregistrement au micro avec vu-mètre et forme d'onde zoomable jusqu'à l'échantillon près. On découpe ensuite précisément et on applique des traitements.",
+   "feat": [
+    "Forme d'onde zoomable",
+    "Découpe précise",
+    "Préréglages et normalisation"
+   ],
+   "img": [
+    "captures/tibrecord-1.webp"
+   ]
+  },
+  "MiniMixer": {
+   "t": "Mini Mixer",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Une mini table de mixage pour votre téléphone.",
+   "desc": "Des faders pour chaque volume (média, appel, sonnerie, notifications, alarme), un égaliseur et des filtres. Un widget d'accueil l'ouvre en un geste.",
+   "feat": [
+    "Widget « mini console »",
+    "Égaliseur basses / médiums / aigus",
+    "Bass boost, son 3D, réverbération"
+   ],
+   "img": []
+  },
+  "world-radio": {
+   "t": "Anarchie Radio",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Quatre stations, un lecteur et un enregistreur.",
+   "desc": "Écoute de webradios en arrière-plan, avec un enregistreur et un petit outil de découpe. Le catalogue vient de Radio-Browser, sans compte.",
+   "feat": [
+    "Lecture en arrière-plan",
+    "Enregistrement et découpe",
+    "Liste de secours hors ligne"
+   ],
+   "img": []
+  },
+  "hardtek-world-radio": {
+   "t": "Hardtek World Radio",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Toutes les webradios hardtek et hardcore du monde.",
+   "desc": "Les radios hardcore, hardtek, tribe, frenchcore, gabber, psytrance et goa du monde entier, réunies dans une appli native.",
+   "feat": [
+    "Filtres par genre",
+    "Recherche par nom, pays ou tag",
+    "Contrôles sur l'écran verrouillé"
+   ],
+   "img": []
+  },
+  "Le-son-du-tibo": {
+   "t": "Le son du Tibo",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Lecteur multimédia tout-en-un.",
+   "desc": "Un lecteur audio complet : radios internet, égaliseur 31 bandes, filtres hi-fi, mastering et réveil.",
+   "feat": [
+    "Égaliseur 31 bandes",
+    "Radios internet",
+    "Mastering et filtres hi-fi"
+   ],
+   "img": [
+    "captures/Le-son-du-tibo-1.webp"
+   ]
+  },
+  "Lecture-musicale-": {
+   "t": "Le son du Tibo (lecteur)",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Lecteur musical.",
+   "desc": "Une autre version du lecteur multimédia Le son du Tibo.",
+   "feat": [
+    "Radios internet",
+    "Égaliseur"
+   ],
+   "img": []
+  },
+  "Tiboson": {
+   "t": "Studio Tibo",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android",
+    "Web"
+   ],
+   "tag": "Logiciel de création musicale.",
+   "desc": "Un studio de création musicale dans le navigateur, empaqueté en application Android.",
+   "feat": [
+    "Création musicale complète",
+    "Fonctionne dans le navigateur"
+   ],
+   "img": [
+    "captures/Tiboson-1.webp"
+   ]
+  },
+  "Studio-tibo": {
+   "t": "Studio Tibo (projet)",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Logiciel de création musicale.",
+   "desc": "Les sources du projet Studio Tibo.",
+   "feat": [
+    "Création musicale"
+   ],
+   "img": [
+    "captures/Studio-tibo-1.webp"
+   ]
+  },
+  "Zic": {
+   "t": "ZicZic",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Encyclopédie sonore hors ligne.",
+   "desc": "Six explorations musicales réunies dans un seul menu : metal extrême, punk français, musiques du monde… Tout fonctionne hors ligne.",
+   "feat": [
+    "6 volumes musicaux",
+    "Liens vers les labels",
+    "Hors ligne"
+   ],
+   "img": [
+    "captures/Zic-1.webp"
+   ]
+  },
+  "Ziczic": {
+   "t": "ZicZic (ancienne version)",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Encyclopédie musicale.",
+   "desc": "Ancienne version de ZicZic.",
+   "feat": [],
+   "img": []
+  },
+  "vinylens": {
+   "t": "VinyLens",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Identifier un vinyle en photo.",
+   "desc": "Prenez la pochette en photo : le texte est lu sur le téléphone, sans connexion, puis l'appli cherche le pressage exact sur Discogs.",
+   "feat": [
+    "Lecture du texte sans connexion",
+    "Recherche uniquement sur Discogs",
+    "Pas de résultats parasites"
+   ],
+   "img": []
+  },
+  "vinylehunter": {
+   "t": "VinylHunter",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Rechercher et comparer les prix des vinyles.",
+   "desc": "Recherche via iTunes, Discogs et MusicBrainz, et comparaison des prix sur plus de 30 sites, avec favoris et alertes.",
+   "feat": [
+    "Comparateur de prix sur plus de 30 sites",
+    "Alertes de prix",
+    "Statistiques de collection"
+   ],
+   "img": [
+    "captures/vinylehunter-1.webp"
+   ]
+  },
+  "music-organizer": {
+   "t": "Music Organizer",
+   "cat": "Musique & audio",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Lecteur et organisateur de musique locale.",
+   "desc": "Lit d'abord les étiquettes des fichiers, idéal pour une collection underground que les bases en ligne ne connaissent pas.",
+   "feat": [
+    "Morceaux, albums, artistes, listes",
+    "Lecture des étiquettes en Dart pur",
+    "Barre de lecture permanente"
+   ],
+   "img": []
+  },
+  "anime-organizer": {
+   "t": "Anime Organizer",
+   "cat": "Vidéo & médiathèques",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Ta collection, ton univers.",
+   "desc": "Organise une collection d'animes : analyse des dossiers, affiches, résumés et genres récupérés automatiquement, traduction et lecteur vidéo intégré.",
+   "feat": [
+    "Fiches via AniList et Jikan",
+    "Tri par genre",
+    "Lecteur vidéo intégré"
+   ],
+   "img": [
+    "captures/anime-organizer-1.webp",
+    "captures/anime-organizer-2.webp",
+    "captures/anime-organizer-3.webp"
+   ]
+  },
+  "media-organizer": {
+   "t": "Media Organizer",
+   "cat": "Vidéo & médiathèques",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Films et séries bien rangés.",
+   "desc": "Organise films et séries : affiches et résumés récupérés sur TMDB, lecteur intégré et sous-titres trouvés en ligne.",
+   "feat": [
+    "Onglets films, séries, jeunesse, découvrir",
+    "Fiches TMDB automatiques",
+    "Sous-titres en ligne"
+   ],
+   "img": [
+    "captures/media-organizer-1.webp"
+   ]
+  },
+  "all-organizer": {
+   "t": "All Organizer",
+   "cat": "Vidéo & médiathèques",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Une seule bibliothèque pour tout.",
+   "desc": "Animes, films, séries, jeunesse et musique réunis, qu'ils soient sur le téléphone ou sur un serveur.",
+   "feat": [
+    "Tous les médias au même endroit",
+    "Sources locales et serveur",
+    "Fiches automatiques"
+   ],
+   "img": [
+    "captures/all-organizer-1.webp"
+   ]
+  },
+  "serveur-organizer": {
+   "t": "Serveur Organizer",
+   "cat": "Vidéo & médiathèques",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Les médias du PC, sur le téléphone.",
+   "desc": "Accès à distance aux films, séries et musiques d'un PC, avec une seule adresse et un bouton de réveil.",
+   "feat": [
+    "Serveur sur le PC",
+    "Réveil du PC à distance",
+    "Films, séries et musique"
+   ],
+   "img": []
+  },
+  "iptv-player": {
+   "t": "Lecteur IPTV",
+   "cat": "Vidéo & médiathèques",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Listes M3U et serveurs Xtream.",
+   "desc": "Lecteur IPTV pour Android, Android TV et Windows, avec la prise en charge complète de l'API Xtream Codes.",
+   "feat": [
+    "M3U et Xtream Codes",
+    "Android TV",
+    "Direct, films et séries"
+   ],
+   "img": [
+    "captures/iptv-player-1.webp"
+   ]
+  },
+  "Streamall-": {
+   "t": "StreamAll",
+   "cat": "Vidéo & médiathèques",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Films, séries, jeunesse et animés.",
+   "desc": "Un catalogue de films, séries et animés alimenté par TMDB, AniList et Jikan, avec un onglet consacré aux films d'animation japonaise.",
+   "feat": [
+    "5 onglets dont Ciné animé",
+    "Aucun serveur nécessaire"
+   ],
+   "img": [
+    "captures/Streamall--1.webp"
+   ]
+  },
+  "EcranExterne": {
+   "t": "Écran Externe",
+   "cat": "Vidéo & médiathèques",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Vidéo sur la TV par câble USB-C vers HDMI.",
+   "desc": "La vidéo s'affiche en plein écran sur la TV tandis que les commandes restent sur le téléphone. Pas besoin de Wi-Fi ni de compression.",
+   "feat": [
+    "Aucune latence",
+    "Presque tous les formats",
+    "Commandes sur le téléphone"
+   ],
+   "img": []
+  },
+  "audiosync-batch": {
+   "t": "AudioSync Batch",
+   "cat": "Vidéo & médiathèques",
+   "plat": [
+    "Windows"
+   ],
+   "tag": "Estimer le décalage entre l'image et le son.",
+   "desc": "Analyse un épisode avec FFmpeg pour estimer le décalage image/son, et n'indique un résultat que s'il est cohérent.",
+   "feat": [
+    "Analyse jusqu'à 90 secondes",
+    "Contrôle de cohérence",
+    "Traitement par lots"
+   ],
+   "img": []
+  },
+  "smart-copy": {
+   "t": "Smart Copy",
+   "cat": "Outils Android",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Copie de fichiers intelligente.",
+   "desc": "Copie intelligente de fichiers, gratuite, sur Android et Windows (en version portable ou avec installateur).",
+   "feat": [
+    "Android 8 et plus",
+    "Windows portable ou installé"
+   ],
+   "img": [
+    "captures/smart-copy-1.webp"
+   ]
+  },
+  "ZipMulti": {
+   "t": "ZipMulti",
+   "cat": "Outils Android",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Découpez. Envoyez. Reconstruisez.",
+   "desc": "Crée des lots de ZIP avec une taille maximale au choix, puis reconstruit automatiquement les fichiers découpés.",
+   "feat": [
+    "Taille maximale au choix",
+    "Reconstruction automatique",
+    "Tutoriel intégré"
+   ],
+   "img": [
+    "captures/ZipMulti-1.webp"
+   ]
+  },
+  "sd-organizer": {
+   "t": "SD Organizer",
+   "cat": "Outils Android",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Libérer la mémoire interne.",
+   "desc": "Aide à libérer la mémoire interne d'un téléphone équipé d'une carte SD, en montrant ce qui prend de la place.",
+   "feat": [
+    "Espace libre interne et SD",
+    "Applications triées par poids"
+   ],
+   "img": []
+  },
+  "usb-explorer": {
+   "t": "USB Explorer",
+   "cat": "Outils Android",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Lire les disques qu'Android refuse.",
+   "desc": "Lit les clés USB et les disques branchés en OTG, même ceux qu'Android refuse de monter, sans root.",
+   "feat": [
+    "NTFS, ext4 et plus",
+    "Sans root"
+   ],
+   "img": []
+  },
+  "lecteur-de-carte": {
+   "t": "Lecteur de Carte",
+   "cat": "Outils Android",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Explorer un lecteur de carte à puce.",
+   "desc": "Détecte les lecteurs USB de cartes à puce et affiche leurs informations, sur Android et Windows.",
+   "feat": [
+    "Détection USB",
+    "Infos CCID"
+   ],
+   "img": []
+  },
+  "BatteryLab": {
+   "t": "Battery Lab",
+   "cat": "Outils Android",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Analyse détaillée de la batterie.",
+   "desc": "Niveau, courant, puissance, tension, température, capacité estimée, cycles et santé de la batterie.",
+   "feat": [
+    "Courant et puissance en direct",
+    "Santé et cycles",
+    "Temps de charge restant"
+   ],
+   "img": []
+  },
+  "ZoomLoupe": {
+   "t": "Zoom Loupe",
+   "cat": "Outils Android",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Zoomer tout l'écran à deux doigts.",
+   "desc": "Un bouton flottant active un zoom sur tout l'écran : on pince pour zoomer jusqu'à x6 et on glisse pour se déplacer.",
+   "feat": [
+    "Zoom jusqu'à x6",
+    "Bouton flottant déplaçable"
+   ],
+   "img": []
+  },
+  "ClavierPerso": {
+   "t": "Anarchie Clavier",
+   "cat": "Outils Android",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Un clavier entièrement personnalisable.",
+   "desc": "Clavier AZERTY / QWERTY sans publicité, avec un mode privé renforcé et des outils de traduction.",
+   "feat": [
+    "Sans publicité",
+    "Mode privé",
+    "Frappe instantanée"
+   ],
+   "img": []
+  },
+  "MonDialer": {
+   "t": "Mon Dialer",
+   "cat": "Outils Android",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Téléphone au design néon.",
+   "desc": "Une appli Téléphone par défaut au design futuriste : clavier néon, contacts, journal d'appels et anti-spam.",
+   "feat": [
+    "Design néon",
+    "Anti-spam et numéros bloqués",
+    "Synchronisé avec vos contacts"
+   ],
+   "img": [
+    "captures/MonDialer-1.webp"
+   ]
+  },
+  "horloge-rigolote": {
+   "t": "Horloge Rigolote",
+   "cat": "Outils Android",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Une horloge à votre image.",
+   "desc": "7 styles de cadran, vos propres images au centre, des widgets et des alarmes.",
+   "feat": [
+    "7 styles de cadran",
+    "Galerie d'images",
+    "Widgets et alarmes"
+   ],
+   "img": []
+  },
+  "controle-pc-distance": {
+   "t": "Contrôle PC Distance",
+   "cat": "Outils Android",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Piloter son PC depuis son téléphone.",
+   "desc": "Les bases d'un contrôle à distance de son propre PC, avec un jumelage sécurisé par code.",
+   "feat": [
+    "Jumelage par code",
+    "Vérification HMAC"
+   ],
+   "img": []
+  },
+  "telefind": {
+   "t": "TeleFind",
+   "cat": "Outils Android",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Trouver des chaînes Telegram publiques.",
+   "desc": "Recherche de chaînes, groupes et bots Telegram publics avec des filtres précis.",
+   "feat": [
+    "Filtres par type, langue, abonnés",
+    "Comptes vérifiés"
+   ],
+   "img": []
+  },
+  "AntiTheft": {
+   "t": "AntiTheft",
+   "cat": "Sécurité & vie privée",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Antivol pour votre téléphone.",
+   "desc": "Si la carte SIM est changée, l'appli envoie un SMS avec la position, une photo et un e-mail. Elle est aussi protégée contre la désinstallation.",
+   "feat": [
+    "Alerte en cas de changement de SIM",
+    "Photo et localisation par e-mail",
+    "Protection contre la désinstallation"
+   ],
+   "img": []
+  },
+  "Netfilter": {
+   "t": "NetFilter",
+   "cat": "Sécurité & vie privée",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Filtre réseau et anti-pub.",
+   "desc": "Bloque les publicités par DNS sans root, avec un widget marche/arrêt et un bouton flottant discret.",
+   "feat": [
+    "Sans root",
+    "Widget marche/arrêt",
+    "Bouton flottant"
+   ],
+   "img": []
+  },
+  "mon-fil-mes-choix": {
+   "t": "Mon fil, mes choix",
+   "cat": "Sécurité & vie privée",
+   "plat": [
+    "Android",
+    "Windows",
+    "Web"
+   ],
+   "tag": "Reprendre la maîtrise de son fil.",
+   "desc": "Personnalisation locale et réversible de la navigation : filtrage web et DNS selon vos préférences.",
+   "feat": [
+    "Filtre web Tampermonkey",
+    "Versions DNS Android et Windows",
+    "Local et réversible"
+   ],
+   "img": [
+    "captures/mon-fil-mes-choix-1.webp"
+   ]
+  },
+  "SignalFacile": {
+   "t": "Signal Facile",
+   "cat": "Sécurité & vie privée",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Signaler une arnaque au bon service.",
+   "desc": "Aide les personnes peu à l'aise avec le numérique à signaler SMS, e-mails, appels et sites frauduleux au bon service officiel.",
+   "feat": [
+    "33 700, Pharos, Signal Conso…",
+    "Interface très simple"
+   ],
+   "img": []
+  },
+  "veracite": {
+   "t": "Véracité",
+   "cat": "Sécurité & vie privée",
+   "plat": [
+    "Android",
+    "Windows",
+    "Web"
+   ],
+   "tag": "Les avis clients sont-ils fiables ?",
+   "desc": "Collez l'adresse d'une fiche produit : l'appli analyse les avis, vérifie l'origine du site et calcule un indice de crédibilité.",
+   "feat": [
+    "Six familles de contrôles",
+    "Vérification de l'origine du site"
+   ],
+   "img": [
+    "captures/veracite-1.webp"
+   ]
+  },
+  "controle-conso": {
+   "t": "Contrôle Conso",
+   "cat": "Sécurité & vie privée",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Tes données. Tes règles.",
+   "desc": "Montre la consommation de données mobiles de chaque appli, au premier plan et en arrière-plan, sur 24 h, 7 jours ou 30 jours.",
+   "feat": [
+    "Tri par consommation",
+    "Recherche",
+    "Accès rapide aux restrictions"
+   ],
+   "img": [
+    "captures/controle-conso-1.webp"
+   ]
+  },
+  "Apk-analyser-": {
+   "t": "APK Analyzer",
+   "cat": "Développement",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Lister, extraire et analyser les APK.",
+   "desc": "Liste les applis installées, extrait leurs APK, les partage et les analyse en profondeur.",
+   "feat": [
+    "Extraction et partage",
+    "Analyse détaillée",
+    "Favoris et historique"
+   ],
+   "img": []
+  },
+  "Apkanalyzer": {
+   "t": "APK Analyzer (ancienne version)",
+   "cat": "Développement",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Analyser des APK.",
+   "desc": "Ancienne version d'APK Analyzer.",
+   "feat": [],
+   "img": []
+  },
+  "Apk-maker": {
+   "t": "APK Maker",
+   "cat": "Développement",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Transformer un site web en APK, sur le téléphone.",
+   "desc": "Transforme le ZIP d'un site HTML/CSS/JS en APK signé, directement sur le téléphone, sans PC ni Gradle.",
+   "feat": [
+    "100 % sur le téléphone",
+    "APK signé"
+   ],
+   "img": []
+  },
+  "zip2apk": {
+   "t": "Zip2Apk",
+   "cat": "Développement",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Compiler du Java/Kotlin sur le téléphone.",
+   "desc": "Compile un projet Java/Kotlin hors ligne, sur le téléphone, et produit un APK, un JAR et un EXE.",
+   "feat": [
+    "APK, JAR et EXE",
+    "Hors ligne"
+   ],
+   "img": []
+  },
+  "termux-guide": {
+   "t": "Termux Guide",
+   "cat": "Développement",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Apprendre Termux pas à pas.",
+   "desc": "Un guide interactif hors ligne pour apprendre à utiliser Termux : projets concrets, commandes à copier et astuces.",
+   "feat": [
+    "Parcours guidés",
+    "Commandes à copier-coller",
+    "Hors ligne"
+   ],
+   "img": [
+    "captures/termux-guide-1.webp"
+   ]
+  },
+  "geckoview-browser": {
+   "t": "GeckoBrowser",
+   "cat": "Développement",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Navigateur basé sur le moteur de Firefox.",
+   "desc": "Un navigateur Android construit sur GeckoView, le moteur de Firefox.",
+   "feat": [
+    "Moteur Gecko",
+    "Bloqueur de pub"
+   ],
+   "img": []
+  },
+  "anarchy-os": {
+   "t": "Anarchy OS",
+   "cat": "Expériences",
+   "plat": [
+    "Linux ARM64"
+   ],
+   "tag": "Un système d'exploitation expérimental.",
+   "desc": "Une première base de système ARM64 : noyau Linux, système de fichiers minimal et outil de diagnostic, testé dans QEMU.",
+   "feat": [
+    "Image ARM64 pour QEMU",
+    "Outil de diagnostic en C"
+   ],
+   "img": []
+  },
+  "ia-manager": {
+   "t": "IA Manager",
+   "cat": "Intelligence artificielle",
+   "plat": [
+    "Windows",
+    "Android"
+   ],
+   "tag": "Vos modèles. Vos projets. Votre terrain de jeu.",
+   "desc": "Réunit sur Windows le chat, les modèles d'IA locaux, les projets et les outils. L'appli Android permet de discuter avec les modèles du PC.",
+   "feat": [
+    "Ollama, LM Studio, API compatibles OpenAI",
+    "Projets et outils",
+    "Appli Android compagnon"
+   ],
+   "img": [
+    "captures/ia-manager-1.webp"
+   ]
+  },
+  "ia-trio": {
+   "t": "IA Trio",
+   "cat": "Intelligence artificielle",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Trois IA locales à entraîner sur le téléphone.",
+   "desc": "Une IA pour les images, une pour les sons et une pour le code, toutes entraînables sur le téléphone, avec un bouton « Penser ensemble ».",
+   "feat": [
+    "Reconnaissance d'images",
+    "Reconnaissance de sons",
+    "Complétion de code"
+   ],
+   "img": []
+  },
+  "Agenda-pratique-": {
+   "t": "Mon Agenda",
+   "cat": "Vie pratique",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Un quotidien mieux organisé.",
+   "desc": "Pour noter ses tâches, ajouter une note et une échéance, puis recevoir un rappel au bon moment. Les données restent sur l'appareil.",
+   "feat": [
+    "Ajout rapide",
+    "Tri automatique des tâches",
+    "Rappels par notification"
+   ],
+   "img": [
+    "captures/Agenda-pratique--1.webp",
+    "captures/Agenda-pratique--2.webp"
+   ]
+  },
+  "Amaury-ouistiti-": {
+   "t": "Amaury Ouistiti",
+   "cat": "Vie pratique",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Traitement de texte universel.",
+   "desc": "Un éditeur de texte avec 26 formats d'export, la reconnaissance de texte par photo, un traducteur et un correcteur.",
+   "feat": [
+    "26 formats d'export",
+    "Reconnaissance de texte (OCR)",
+    "Traduction en plus de 30 langues"
+   ],
+   "img": [
+    "captures/Amaury-ouistiti--1.webp"
+   ]
+  },
+  "cadi-scanner": {
+   "t": "Cadi Scanner",
+   "cat": "Vie pratique",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Le total du caddie et la comparaison des prix.",
+   "desc": "Suit le total de votre caddie et compare les prix, avec une interface façon ticket de caisse.",
+   "feat": [
+    "Total en temps réel",
+    "Comparaison des prix"
+   ],
+   "img": []
+  },
+  "houblon-brasseries": {
+   "t": "Houblon",
+   "cat": "Vie pratique",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Carte des micro-brasseries.",
+   "desc": "Une carte du monde qui vous localise et liste les micro-brasseries autour de vous, chacune avec sa fiche détaillée.",
+   "feat": [
+    "Géolocalisation",
+    "Carte et liste",
+    "Fiches détaillées"
+   ],
+   "img": [
+    "captures/houblon-brasseries-1.webp",
+    "captures/houblon-brasseries-2.webp"
+   ]
+  },
+  "lien": {
+   "t": "Lien",
+   "cat": "Vie pratique",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Un réseau social minimaliste, sans serveur.",
+   "desc": "Un réseau social local-first, sans serveur à payer et sans pub : fil, cercles, albums, sondages et appels audio et vidéo.",
+   "feat": [
+    "Sans serveur, sans pub",
+    "Albums et sondages",
+    "Appels audio et vidéo"
+   ],
+   "img": [
+    "captures/lien-1.webp"
+   ]
+  },
+  "Familyshare": {
+   "t": "FamilyShare",
+   "cat": "Vie pratique",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Partage entre proches en pair-à-pair.",
+   "desc": "Les photos et vidéos passent directement d'un téléphone à l'autre. Le serveur sert seulement à mettre les appareils en relation.",
+   "feat": [
+    "Pair-à-pair (WebRTC)",
+    "Catalogue par groupe"
+   ],
+   "img": []
+  },
+  "broyeur-idees": {
+   "t": "Le Broyeur à idées noires",
+   "cat": "Vie pratique",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Broyer ses pensées négatives.",
+   "desc": "Vous écrivez ou dites une pensée négative, et un punk en 3D la jette dans un broyeur, qui la réduit en confettis.",
+   "feat": [
+    "Saisie au clavier ou à la voix",
+    "Animation 3D",
+    "Compteur de pensées broyées"
+   ],
+   "img": [
+    "captures/broyeur-idees-1.webp"
+   ]
+  },
+  "capture-facile": {
+   "t": "Capture Facile",
+   "cat": "Création & PC",
+   "plat": [
+    "Windows"
+   ],
+   "tag": "Captures photo et vidéo d'écran.",
+   "desc": "Captures d'écran en photo (F1) ou en vidéo MP4 (F2), avec une interface sombre et un gestionnaire de fichiers.",
+   "feat": [
+    "Raccourcis configurables",
+    "PNG / JPEG et MP4"
+   ],
+   "img": []
+  },
+  "image2svg": {
+   "t": "Image2SVG",
+   "cat": "Création & PC",
+   "plat": [
+    "Windows"
+   ],
+   "tag": "Vos images deviennent des formes.",
+   "desc": "Convertit les PNG, JPG, BMP, GIF, WEBP, TIFF et ICO en SVG, avec une visionneuse intégrée.",
+   "feat": [
+    "Vectorisation couleur ou noir et blanc",
+    "Visionneuse avec zoom"
+   ],
+   "img": [
+    "captures/image2svg-1.webp"
+   ]
+  },
+  "galleon-studio": {
+   "t": "Galleon Studio",
+   "cat": "Création & PC",
+   "plat": [
+    "Windows"
+   ],
+   "tag": "Thèmes pour le Stream Deck Corsair Galleon 100 SD.",
+   "desc": "Crée des thèmes et des profils pour le Stream Deck intégré au clavier Corsair Galleon 100 SD.",
+   "feat": [
+    "12 touches personnalisables",
+    "Plus de 9 000 icônes",
+    "Création d'icônes depuis vos images"
+   ],
+   "img": [
+    "captures/galleon-studio-1.webp"
+   ]
+  },
+  "atelier-fractales": {
+   "t": "Atelier de Fractales",
+   "cat": "Création & PC",
+   "plat": [
+    "Android",
+    "Web"
+   ],
+   "tag": "Explorer les fractales en temps réel.",
+   "desc": "Mandelbrot, Julia, Vaisseau ardent et autres, calculés en temps réel avec WebGL. On peut exporter les images et l'utiliser hors ligne.",
+   "feat": [
+    "5 familles de fractales",
+    "Palettes et export d'images",
+    "Hors ligne"
+   ],
+   "img": [
+    "captures/atelier-fractales-1.webp"
+   ]
+  },
+  "Mod-le-3d": {
+   "t": "GLB → Sprites 2D",
+   "cat": "Création & PC",
+   "plat": [
+    "Android",
+    "Web"
+   ],
+   "tag": "Des sprites 2D à partir de modèles 3D.",
+   "desc": "Charge un personnage 3D animé et exporte ses animations en images 2D sur fond transparent, prêtes pour un jeu.",
+   "feat": [
+    "PNG séparés ou planche de sprites",
+    "Choix de l'angle et du nombre d'images"
+   ],
+   "img": []
+  },
+  "pliage-machine": {
+   "t": "Pliage Machine",
+   "cat": "Atelier & industrie",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Préparer une séquence de pliage.",
+   "desc": "Prototype pour préparer et visualiser en 3D une séquence de pliage sur presse plieuse, sans accès à la machine.",
+   "feat": [
+    "Simulation 3D",
+    "Hors ligne, sans permission"
+   ],
+   "img": [
+    "captures/pliage-machine-1.webp"
+   ]
+  },
+  "outil-pliage": {
+   "t": "Outil Pliage",
+   "cat": "Atelier & industrie",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Catalogue d'outillages pour presses plieuses.",
+   "desc": "Un catalogue hors ligne pour trouver une solution d'outillage : recherche par problème, fiches pratiques et fournisseurs.",
+   "feat": [
+    "Recherche par problème",
+    "Fiches et favoris",
+    "Hors ligne"
+   ],
+   "img": [
+    "captures/outil-pliage-1.webp"
+   ]
+  },
+  "ilot-peinture": {
+   "t": "Îlot Peinture",
+   "cat": "Atelier & industrie",
+   "plat": [
+    "Android"
+   ],
+   "tag": "Votre atelier. Chaque matière. Chaque dossier.",
+   "desc": "Suivi des stocks de peinture et des mouvements dans un atelier, avec un serveur local sur NAS.",
+   "feat": [
+    "Produits et mouvements",
+    "Historique",
+    "Serveur Docker local"
+   ],
+   "img": [
+    "captures/ilot-peinture-1.webp"
+   ]
+  },
+  "btc-miner-fun": {
+   "t": "BTC Miner Fun",
+   "cat": "Expériences",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Comprendre le minage de Bitcoin.",
+   "desc": "Un mineur pédagogique avec un vrai protocole de pool, un mode démo et un tutoriel. Pas pour s'enrichir, mais pour comprendre.",
+   "feat": [
+    "Mode démo hors ligne",
+    "Vrai pool Stratum V1",
+    "Tutoriel intégré"
+   ],
+   "img": [
+    "captures/btc-miner-fun-1.webp",
+    "captures/btc-miner-fun-2.webp"
+   ]
+  },
+  "terra": {
+   "t": "Terra",
+   "cat": "Expériences",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "tag": "Une planète dans la poche.",
+   "desc": "Un simulateur de planète, sans permission, sans réseau et sans collecte de données.",
+   "feat": [
+    "Géographie et calques",
+    "Aucune donnée collectée"
+   ],
+   "img": []
+  }
+ }
+}
