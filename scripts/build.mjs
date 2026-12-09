@@ -27,6 +27,14 @@ for (const r of repos) {
   if (r.name.toLowerCase() === `${USER.toLowerCase()}.github.io`) continue; // ce site lui-même
 
   const rel = await gh(`/repos/${USER}/${r.name}/releases/latest`);
+  // Total des téléchargements, toutes versions confondues (statistiques GitHub)
+  let downloads = 0;
+  for (let page = 1; ; page++) {
+    const list = await gh(`/repos/${USER}/${r.name}/releases?per_page=100&page=${page}`);
+    if (!list || list.length === 0) break;
+    for (const x of list) for (const as of x.assets || []) downloads += as.download_count || 0;
+    if (list.length < 100) break;
+  }
   let pagesUrl = null;
   if (r.has_pages) {
     const p = await gh(`/repos/${USER}/${r.name}/pages`).catch(() => null);
@@ -43,13 +51,14 @@ for (const r of repos) {
     fork: r.fork,
     stars: r.stargazers_count,
     updated: r.pushed_at,
+    downloads,
     zip: `https://github.com/${USER}/${r.name}/archive/refs/heads/${r.default_branch}.zip`,
     release: rel
       ? {
           tag: rel.tag_name,
           url: rel.html_url,
           date: rel.published_at,
-          assets: (rel.assets || []).map((a) => ({ name: a.name, url: a.browser_download_url, size: a.size })),
+          assets: (rel.assets || []).map((a) => ({ name: a.name, url: a.browser_download_url, size: a.size, count: a.download_count })),
         }
       : null,
   });

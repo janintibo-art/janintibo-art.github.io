@@ -66,6 +66,10 @@ img{display:block;max-width:100%}
 .stats div{min-width:90px}
 .stats b{display:block;font-family:var(--display);font-weight:400;font-size:2.2rem;line-height:1;color:var(--ink)}
 .stats span{color:var(--muted);font-size:.85rem}
+.stats .vis b{color:var(--yel)}
+.cnt{margin-left:auto;font-size:.78rem;font-weight:700;color:var(--muted);white-space:nowrap}
+.cnt b{color:var(--ink)}
+.dl a .ct{color:var(--muted);font-size:.8rem;white-space:nowrap}
 .hero .logo{justify-self:center;width:min(420px,80vw);height:auto;aspect-ratio:1;filter:drop-shadow(0 20px 60px rgba(227,23,30,.35));animation:float 7s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-10px) rotate(-1deg)}}
 @media (prefers-reduced-motion:reduce){.hero .logo{animation:none}}
@@ -200,7 +204,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
       <a class="btn y" href="#applis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>Voir les applications</a>
       <a class="btn r" href="https://github.com/sponsors/janintibo-art" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.4 5 7 5c2 0 3.5 1.1 5 3 1.5-1.9 3-3 5-3 3.6 0 5.8 3.6 4.5 6.8C19.5 16.4 12 21 12 21z"/></svg>Soutenir mon travail</a>
     </div>
-    <div class="stats"><div><b id="sApps">–</b><span>applications</span></div><div><b id="sDl">–</b><span>à télécharger</span></div><div><b id="sCats">–</b><span>catégories</span></div></div>
+    <div class="stats"><div><b id="sApps">–</b><span>applications</span></div><div><b id="sDls">–</b><span>téléchargements</span></div><div class="vis"><b id="sVis">–</b><span>visites</span></div></div>
   </div>
   <img class="logo" src="assets/logo.webp" alt="Logo Janintibo Art" width="420" height="420">
 </div></section>
@@ -235,6 +239,7 @@ const USER="janintibo-art";
 const $=(s,e=document)=>e.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const size=b=>b>1e9?(b/1e9).toFixed(1)+" Go":b>1e6?(b/1e6).toFixed(1)+" Mo":Math.max(1,Math.round(b/1e3))+" Ko";
+const num=n=>new Intl.NumberFormat("fr-FR").format(n||0);
 const pretty=n=>n.replace(/^-+|-+$/g,"").replace(/[-_]+/g," ").replace(/^./,c=>c.toUpperCase());
 const ICON={
  "Réalité virtuelle":'<path d="M3 8h18v8h-6l-2-3h-2l-2 3H3z"/><path d="M7 12h.01M17 12h.01"/>',
@@ -276,7 +281,7 @@ function build(repo,info){
   return{id:repo.name,title:info?.t||pretty(repo.name),cat:info?.cat||"Autres",tag:info?.tag||repo.description||"",
     desc:info?.desc||repo.description||"",feat:info?.feat||[],img:info?.img||[],plat:[...plat],
     url:repo.url,home:repo.homepage&&!/cubenova-privacy/.test(repo.homepage)?repo.homepage:null,zip:repo.zip,
-    rel:repo.release,assets,updated:repo.updated};
+    rel:repo.release,assets,updated:repo.updated,dls:repo.downloads||0};
 }
 
 function cover(a,big){
@@ -296,7 +301,7 @@ function card(a){
    <div class="body">
      <h3>${esc(a.title)}</h3>
      <p class="tl">${esc(a.tag)}</p>
-     <div class="pfs">${a.plat.map(p=>`<span class="pfb ${PF[p]||""}">${esc(p)}</span>`).join("")}</div>
+     <div class="pfs">${a.plat.map(p=>`<span class="pfb ${PF[p]||""}">${esc(p)}</span>`).join("")}${a.dls?`<span class="cnt" title="Téléchargements">⬇ <b>${num(a.dls)}</b></span>`:""}</div>
      <div class="acts">
        ${d?`<a class="btn y sm" href="${esc(d.href)}">${esc(d.label)}</a>`:""}
        ${a.home?`<a class="btn sm" href="${esc(a.home)}" target="_blank" rel="noopener">Site</a>`:""}
@@ -309,7 +314,7 @@ function openSheet(a){
   const dlg=$("#dlg");
   const imgs=a.img;
   const dl=a.assets.length?`<div class="dl"><h4><span>Téléchargements</span><span>${esc(a.rel.tag)}${a.rel.date?" · "+new Date(a.rel.date).toLocaleDateString("fr-FR"):""}</span></h4>
-     ${a.assets.map(x=>`<a href="${esc(x.url)}"><span class="k">${esc(kind(x.name).replace("QUEST","QUEST"))}</span><span class="nm">${esc(x.name)}</span><span class="sz">${size(x.size)}</span></a>`).join("")}</div>`
+     ${a.assets.map(x=>`<a href="${esc(x.url)}"><span class="k">${esc(kind(x.name).replace("QUEST","QUEST"))}</span><span class="nm">${esc(x.name)}</span>${x.count!=null?`<span class="ct">⬇ ${num(x.count)}</span>`:""}<span class="sz">${size(x.size)}</span></a>`).join("")}</div>`
    :`<div class="dl"><h4><span>Téléchargements</span></h4><a href="${esc(a.zip)}"><span class="k">ZIP</span><span class="nm">Pas encore de version compilée. Code source (ZIP)</span></a></div>`;
   dlg.innerHTML=`<div class="sheet" style="position:relative">
     <button class="x" aria-label="Fermer">×</button>
@@ -321,13 +326,27 @@ function openSheet(a){
       ${a.feat.length?`<ul class="f">${a.feat.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:""}
       ${dl}
       <div class="cta">${a.home?`<a class="btn r" href="${esc(a.home)}" target="_blank" rel="noopener">Ouvrir le site de l'appli</a>`:""}<a class="btn" href="${esc(a.url)}" target="_blank" rel="noopener">Code source</a><a class="btn" href="https://github.com/sponsors/janintibo-art" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.4 5 7 5c2 0 3.5 1.1 5 3 1.5-1.9 3-3 5-3 3.6 0 5.8 3.6 4.5 6.8C19.5 16.4 12 21 12 21z"/></svg>Soutenir</a></div>
-      <div class="meta"><span>${esc(a.cat)}</span>${a.plat.length?`<span>${esc(a.plat.join(" · "))}</span>`:""}${a.updated?`<span>Mis à jour le ${new Date(a.updated).toLocaleDateString("fr-FR")}</span>`:""}</div>
+      <div class="meta"><span>${esc(a.cat)}</span>${a.dls?`<span>${num(a.dls)} téléchargements au total</span>`:""}${a.plat.length?`<span>${esc(a.plat.join(" · "))}</span>`:""}${a.updated?`<span>Mis à jour le ${new Date(a.updated).toLocaleDateString("fr-FR")}</span>`:""}</div>
     </div></div>`;
   dlg.querySelector(".x").onclick=()=>dlg.close();
   dlg.querySelectorAll(".thumbs button").forEach(b=>b.onclick=()=>{$("#big",dlg).src=imgs[b.dataset.i];dlg.querySelectorAll(".thumbs button").forEach(x=>x.setAttribute("aria-current",x===b))});
   dlg.showModal();
   history.replaceState(null,"","#"+encodeURIComponent(a.id));
 }
+
+// Compteur de visites (abacus.jasoncameron.dev : gratuit, sans compte, sans cookie).
+// Une visite = une session de navigateur, pour ne pas compter chaque rechargement.
+(async()=>{
+  const base="https://abacus.jasoncameron.dev",ns="janintibo-art-github-io",key="visites";
+  try{
+    const seen=sessionStorage.getItem("jv");
+    const r=await fetch(`${base}/${seen?"get":"hit"}/${ns}/${key}`);
+    if(!r.ok)throw 0;
+    const {value}=await r.json();
+    sessionStorage.setItem("jv","1");
+    $("#sVis").textContent=num(value);
+  }catch{ $(".stats .vis").remove(); }
+})();
 
 (async()=>{
   $("#yr").textContent=new Date().getFullYear();
@@ -345,8 +364,7 @@ function openSheet(a){
     apps.sort((a,b)=>score(b)-score(a)||new Date(b.updated)-new Date(a.updated));
 
     $("#sApps").textContent=apps.length;
-    $("#sDl").textContent=apps.filter(a=>a.assets.length).length;
-    $("#sCats").textContent=cats.length;
+    $("#sDls").textContent=num(apps.reduce((t,a)=>t+a.dls,0));
     if(data.generated)$("#gen").textContent="Liste mise à jour le "+new Date(data.generated).toLocaleDateString("fr-FR");
 
     list.innerHTML=cats.map(c=>{const g=apps.filter(a=>a.cat===c);
