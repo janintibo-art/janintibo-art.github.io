@@ -1,7 +1,86 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-08T19:34:15.323Z",
+  "generated": "2026-12-09T18:42:31.065Z",
   "repos": [
+    {
+      "name": "ile-manga",
+      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
+      "url": "https://github.com/janintibo-art/ile-manga",
+      "homepage": "https://janintibo-art.github.io/ile-manga/",
+      "language": "GDScript",
+      "topics": [
+        "aventure",
+        "godot",
+        "jeu",
+        "quest3",
+        "vr"
+      ],
+      "fork": false,
+      "stars": 1,
+      "updated": "2026-12-09T18:10:59Z",
+      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v264",
+        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v264",
+        "date": "2026-12-09T18:11:00Z",
+        "assets": [
+          {
+            "name": "Les_Mondes_de_Travers_Installation_v264.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v264/Les_Mondes_de_Travers_Installation_v264.exe",
+            "size": 1354360901
+          },
+          {
+            "name": "Les_Mondes_de_Travers_PC_v264.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v264/Les_Mondes_de_Travers_PC_v264.exe",
+            "size": 1941757992
+          },
+          {
+            "name": "Les_Mondes_de_Travers_VR_Installation_v264.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v264/Les_Mondes_de_Travers_VR_Installation_v264.exe",
+            "size": 1354361179
+          },
+          {
+            "name": "Les_Mondes_de_Travers_VR_v264.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v264/Les_Mondes_de_Travers_VR_v264.exe",
+            "size": 1941758040
+          }
+        ]
+      }
+    },
+    {
+      "name": "jeu-vr-tir",
+      "description": "",
+      "url": "https://github.com/janintibo-art/jeu-vr-tir",
+      "homepage": "https://janintibo-art.github.io/jeu-vr-tir/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-08T21:49:17Z",
+      "zip": "https://github.com/janintibo-art/jeu-vr-tir/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/tag/derniere-version",
+        "date": "2026-12-07T17:58:03Z",
+        "assets": [
+          {
+            "name": "Installer_CHARNIER.exe",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/Installer_CHARNIER.exe",
+            "size": 53523422
+          },
+          {
+            "name": "jeu_vr_tir.exe",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir.exe",
+            "size": 148229584
+          },
+          {
+            "name": "jeu_vr_tir_quest3.apk",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir_quest3.apk",
+            "size": 116433914
+          }
+        ]
+      }
+    },
     {
       "name": "drm16-android",
       "description": "",
@@ -1476,51 +1555,6 @@
       "release": null
     },
     {
-      "name": "ile-manga",
-      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
-      "url": "https://github.com/janintibo-art/ile-manga",
-      "homepage": "https://janintibo-art.github.io/ile-manga/",
-      "language": "GDScript",
-      "topics": [
-        "aventure",
-        "godot",
-        "jeu",
-        "quest3",
-        "vr"
-      ],
-      "fork": false,
-      "stars": 1,
-      "updated": "2026-12-08T17:29:16Z",
-      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v258",
-        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v258",
-        "date": "2026-12-08T17:29:16Z",
-        "assets": [
-          {
-            "name": "Les_Mondes_de_Travers_Installation_v258.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v258/Les_Mondes_de_Travers_Installation_v258.exe",
-            "size": 1352162210
-          },
-          {
-            "name": "Les_Mondes_de_Travers_PC_v258.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v258/Les_Mondes_de_Travers_PC_v258.exe",
-            "size": 1935687320
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_Installation_v258.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v258/Les_Mondes_de_Travers_VR_Installation_v258.exe",
-            "size": 1352162795
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_v258.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v258/Les_Mondes_de_Travers_VR_v258.exe",
-            "size": 1935687368
-          }
-        ]
-      }
-    },
-    {
       "name": "ar-sports",
       "description": "",
       "url": "https://github.com/janintibo-art/ar-sports",
@@ -1540,40 +1574,6 @@
             "name": "ar_sports.apk",
             "url": "https://github.com/janintibo-art/ar-sports/releases/download/latest/ar_sports.apk",
             "size": 81962025
-          }
-        ]
-      }
-    },
-    {
-      "name": "jeu-vr-tir",
-      "description": "",
-      "url": "https://github.com/janintibo-art/jeu-vr-tir",
-      "homepage": "https://janintibo-art.github.io/jeu-vr-tir/",
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-08T13:44:34Z",
-      "zip": "https://github.com/janintibo-art/jeu-vr-tir/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "derniere-version",
-        "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/tag/derniere-version",
-        "date": "2026-12-07T17:58:03Z",
-        "assets": [
-          {
-            "name": "Installer_CHARNIER.exe",
-            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/Installer_CHARNIER.exe",
-            "size": 53509106
-          },
-          {
-            "name": "jeu_vr_tir.exe",
-            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir.exe",
-            "size": 148212904
-          },
-          {
-            "name": "jeu_vr_tir_quest3.apk",
-            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir_quest3.apk",
-            "size": 116417179
           }
         ]
       }
