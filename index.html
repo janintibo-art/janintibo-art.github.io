@@ -9,6 +9,13 @@
 <meta property="og:description" content="Applications Android, logiciels Windows, jeux et VR Quest 3. Téléchargements gratuits.">
 <meta property="og:image" content="https://janintibo-art.github.io/assets/og.jpg">
 <meta name="theme-color" content="#0b0b0d">
+<link rel="canonical" href="https://janintibo-art.github.io/">
+<meta name="keywords" content="applications Android gratuites, jeux VR Meta Quest 3, logiciels Windows gratuits, applis musique, Korg, boîte à rythmes, jeux indépendants, Godot">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://janintibo-art.github.io/">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<!--LD--><!--/LD-->
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
 <link rel="manifest" href="site.webmanifest">
@@ -132,6 +139,7 @@ main{padding:10px 0 80px}
 .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
 .acts .btn{flex:0 0 auto}.acts .btn.y{flex:1 1 auto}
 .empty{color:var(--muted);text-align:center;padding:60px 0}
+#list>.cat ul{color:var(--muted);padding-left:18px}#list>.cat li{margin:6px 0}#list>.cat li a{color:var(--ink)}
 
 /* --- fiche détaillée --- */
 dialog{border:0;padding:0;background:transparent;max-width:min(980px,96vw);width:100%;color:var(--ink)}
@@ -218,7 +226,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   <div class="chips" id="chips"></div>
 </div></div>
 
-<main><div class="wrap" id="list"><p class="empty">Chargement des applications…</p></div></main>
+<main><div class="wrap" id="list"><!--STATIC--><p class="empty">Chargement des applications…</p><!--/STATIC--></div></main>
 
 <section class="about" id="apropos"><div class="wrap">
   <img src="assets/logo.webp" alt="" width="160" height="160">

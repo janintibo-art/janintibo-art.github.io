@@ -1,6 +1,6 @@
 // Génère repos.json : la liste des dépôts publics, leurs pages et leurs téléchargements.
 // Lancé par .github/workflows/update.yml (Node 20+, fetch natif).
-import { writeFile } from "node:fs/promises";
+import { writeFile, readFile } from "node:fs/promises";
 
 const USER = process.env.GH_USER || "janintibo-art";
 const headers = { Accept: "application/vnd.github+json", "User-Agent": "portfolio-builder" };
@@ -67,3 +67,57 @@ for (const r of repos) {
 out.sort((a, b) => new Date(b.updated) - new Date(a.updated));
 await writeFile("repos.json", JSON.stringify({ user: USER, generated: new Date().toISOString(), repos: out }, null, 2));
 console.log(`${out.length} dépôts écrits dans repos.json`);
+
+// ---------- Référencement : liste statique, données structurées et plan du site ----------
+const SITE = `https://${USER.toLowerCase()}.github.io/`;
+const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+let meta = {};
+try { meta = JSON.parse(await readFile("apps.json", "utf8")); } catch {}
+const hidden = new Set(meta.hidden || []);
+const shown = out.filter((r) => !hidden.has(r.name));
+const info = (r) => meta.apps?.[r.name] || {};
+const title = (r) => info(r).t || r.name.replace(/[-_]+/g, " ").trim();
+const OS = { Android: "Android", Windows: "Windows", "Meta Quest 3": "Meta Horizon OS", Web: "Web" };
+
+// Liste lisible par les moteurs de recherche (remplacée par l'affichage complet quand la page se charge)
+const cats = [...(meta.categories || []), "Autres"];
+const byCat = {};
+for (const r of shown) (byCat[info(r).cat || "Autres"] ??= []).push(r);
+const staticHtml = cats.filter((c) => byCat[c]).map((c) =>
+  `<section class="cat"><h2>${esc(c)}</h2><ul>` +
+  byCat[c].map((r) => `<li><a href="#${esc(r.name)}"><strong>${esc(title(r))}</strong></a> : ${esc(info(r).desc || info(r).tag || r.description)}</li>`).join("") +
+  `</ul></section>`).join("");
+
+const ld = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", name: "Janintibo Art", url: SITE, inLanguage: "fr" },
+    { "@type": "Person", name: "Janintibo Art", url: SITE, sameAs: [`https://github.com/${USER}`] },
+    { "@type": "ItemList", name: "Applications de Janintibo Art", itemListElement: shown.map((r, i) => ({
+      "@type": "ListItem", position: i + 1,
+      item: {
+        "@type": info(r).cat === "Jeux" || info(r).cat === "Réalité virtuelle" ? "VideoGame" : "SoftwareApplication",
+        name: title(r), description: info(r).desc || info(r).tag || r.description || undefined,
+        url: `${SITE}#${r.name}`, applicationCategory: info(r).cat || undefined,
+        operatingSystem: (info(r).plat || []).map((p) => OS[p] || p).join(", ") || undefined,
+        image: info(r).img?.[0] ? SITE + info(r).img[0] : undefined,
+        downloadUrl: r.release?.assets?.[0]?.url || undefined,
+        offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
+        author: { "@type": "Person", name: "Janintibo Art" },
+      },
+    })) },
+  ],
+};
+
+try {
+  let html = await readFile("index.html", "utf8");
+  html = html.replace(/<!--STATIC-->[\s\S]*?<!--\/STATIC-->/, `<!--STATIC-->${staticHtml}<!--/STATIC-->`);
+  html = html.replace(/<!--LD-->[\s\S]*?<!--\/LD-->/, `<!--LD--><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script><!--/LD-->`);
+  await writeFile("index.html", html);
+} catch (e) { console.log("index.html non modifié :", e.message); }
+
+// Plan du site : la page principale et les sites de présentation des applis
+const urls = [SITE, ...shown.map((r) => r.homepage).filter((u) => u && u.startsWith(SITE) && u !== SITE)];
+await writeFile("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+  [...new Set(urls)].map((u) => `  <url><loc>${esc(u)}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod></url>`).join("\n") + "\n</urlset>\n");
+console.log("index.html, sitemap.xml mis à jour");

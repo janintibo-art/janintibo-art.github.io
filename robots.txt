@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://janintibo-art.github.io/sitemap.xml
