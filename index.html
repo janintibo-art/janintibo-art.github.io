@@ -281,7 +281,8 @@ function build(repo,info){
   return{id:repo.name,title:info?.t||pretty(repo.name),cat:info?.cat||"Autres",tag:info?.tag||repo.description||"",
     desc:info?.desc||repo.description||"",feat:info?.feat||[],img:info?.img||[],plat:[...plat],
     url:repo.url,home:repo.homepage&&!/cubenova-privacy/.test(repo.homepage)?repo.homepage:null,zip:repo.zip,
-    rel:repo.release,assets,updated:repo.updated,dls:repo.downloads||0};
+    rel:repo.release,assets,updated:repo.updated,all:repo.downloads||0,
+    dls:(repo.release?.assets||[]).reduce((t,x)=>t+(x.count||0),0)};
 }
 
 function cover(a,big){
@@ -301,7 +302,7 @@ function card(a){
    <div class="body">
      <h3>${esc(a.title)}</h3>
      <p class="tl">${esc(a.tag)}</p>
-     <div class="pfs">${a.plat.map(p=>`<span class="pfb ${PF[p]||""}">${esc(p)}</span>`).join("")}${a.dls?`<span class="cnt" title="Téléchargements">⬇ <b>${num(a.dls)}</b></span>`:""}</div>
+     <div class="pfs">${a.plat.map(p=>`<span class="pfb ${PF[p]||""}">${esc(p)}</span>`).join("")}${a.dls?`<span class="cnt" title="Téléchargements de la version actuelle">⬇ <b>${num(a.dls)}</b></span>`:""}</div>
      <div class="acts">
        ${d?`<a class="btn y sm" href="${esc(d.href)}">${esc(d.label)}</a>`:""}
        ${a.home?`<a class="btn sm" href="${esc(a.home)}" target="_blank" rel="noopener">Site</a>`:""}
@@ -316,6 +317,7 @@ function openSheet(a){
   const dl=a.assets.length?`<div class="dl"><h4><span>Téléchargements</span><span>${esc(a.rel.tag)}${a.rel.date?" · "+new Date(a.rel.date).toLocaleDateString("fr-FR"):""}</span></h4>
      ${a.assets.map(x=>`<a href="${esc(x.url)}"><span class="k">${esc(kind(x.name).replace("QUEST","QUEST"))}</span><span class="nm">${esc(x.name)}</span>${x.count!=null?`<span class="ct">⬇ ${num(x.count)}</span>`:""}<span class="sz">${size(x.size)}</span></a>`).join("")}</div>`
    :`<div class="dl"><h4><span>Téléchargements</span></h4><a href="${esc(a.zip)}"><span class="k">ZIP</span><span class="nm">Pas encore de version compilée. Code source (ZIP)</span></a></div>`;
+  dlg.dataset.app=a.id;
   dlg.innerHTML=`<div class="sheet" style="position:relative">
     <button class="x" aria-label="Fermer">×</button>
     <div class="gal">${imgs.length?`<img id="big" src="${esc(imgs[0])}" alt="">`:cover(a,true)}</div>
@@ -326,18 +328,28 @@ function openSheet(a){
       ${a.feat.length?`<ul class="f">${a.feat.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:""}
       ${dl}
       <div class="cta">${a.home?`<a class="btn r" href="${esc(a.home)}" target="_blank" rel="noopener">Ouvrir le site de l'appli</a>`:""}<a class="btn" href="${esc(a.url)}" target="_blank" rel="noopener">Code source</a><a class="btn" href="https://github.com/sponsors/janintibo-art" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.4 5 7 5c2 0 3.5 1.1 5 3 1.5-1.9 3-3 5-3 3.6 0 5.8 3.6 4.5 6.8C19.5 16.4 12 21 12 21z"/></svg>Soutenir</a></div>
-      <div class="meta"><span>${esc(a.cat)}</span>${a.dls?`<span>${num(a.dls)} téléchargements au total</span>`:""}${a.plat.length?`<span>${esc(a.plat.join(" · "))}</span>`:""}${a.updated?`<span>Mis à jour le ${new Date(a.updated).toLocaleDateString("fr-FR")}</span>`:""}</div>
+      <div class="meta"><span>${esc(a.cat)}</span>${a.all?`<span>Version actuelle : ${num(a.dls)} téléchargements · toutes versions : ${num(a.all)}</span>`:""}<span class="site-dl" hidden></span>${a.plat.length?`<span>${esc(a.plat.join(" · "))}</span>`:""}${a.updated?`<span>Mis à jour le ${new Date(a.updated).toLocaleDateString("fr-FR")}</span>`:""}</div>
     </div></div>`;
   dlg.querySelector(".x").onclick=()=>dlg.close();
   dlg.querySelectorAll(".thumbs button").forEach(b=>b.onclick=()=>{$("#big",dlg).src=imgs[b.dataset.i];dlg.querySelectorAll(".thumbs button").forEach(x=>x.setAttribute("aria-current",x===b))});
   dlg.showModal();
+  fetch(`${AB}/get/${NS}/dl-${a.id.replace(/[^A-Za-z0-9_.-]/g,"_")}`).then(r=>r.ok?r.json():null).then(d=>{
+    const el=$(".site-dl",dlg);if(d&&el){el.textContent=`Téléchargé ${num(d.value)} fois depuis ce site`;el.hidden=false}}).catch(()=>{});
   history.replaceState(null,"","#"+encodeURIComponent(a.id));
 }
 
+const AB="https://abacus.jasoncameron.dev",NS="janintibo-art-github-io";
+// Compte chaque clic sur un lien de téléchargement du site (une fois par appli et par session).
+document.addEventListener("click",e=>{
+  const l=e.target.closest('a[href*="/releases/"],a[href$=".zip"]');if(!l)return;
+  const host=l.closest("[data-id]")||$("#dlg");const id=host?.dataset?.id||host?.dataset?.app;if(!id)return;
+  const k="dl-"+id.replace(/[^A-Za-z0-9_.-]/g,"_");if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");
+  fetch(`${AB}/hit/${NS}/${k}`,{keepalive:true}).catch(()=>{});
+});
 // Compteur de visites (abacus.jasoncameron.dev : gratuit, sans compte, sans cookie).
 // Une visite = une session de navigateur, pour ne pas compter chaque rechargement.
 (async()=>{
-  const base="https://abacus.jasoncameron.dev",ns="janintibo-art-github-io",key="visites";
+  const base=AB,ns=NS,key="visites";
   try{
     const seen=sessionStorage.getItem("jv");
     const r=await fetch(`${base}/${seen?"get":"hit"}/${ns}/${key}`);
