@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-09T18:42:31.065Z",
+  "generated": "2026-12-09T19:01:51.246Z",
   "repos": [
     {
       "name": "ile-manga",
@@ -18,6 +18,7 @@
       "fork": false,
       "stars": 1,
       "updated": "2026-12-09T18:10:59Z",
+      "downloads": 795,
       "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
       "release": {
         "tag": "v264",
@@ -27,22 +28,26 @@
           {
             "name": "Les_Mondes_de_Travers_Installation_v264.exe",
             "url": "https://github.com/janintibo-art/ile-manga/releases/download/v264/Les_Mondes_de_Travers_Installation_v264.exe",
-            "size": 1354360901
+            "size": 1354360901,
+            "count": 0
           },
           {
             "name": "Les_Mondes_de_Travers_PC_v264.exe",
             "url": "https://github.com/janintibo-art/ile-manga/releases/download/v264/Les_Mondes_de_Travers_PC_v264.exe",
-            "size": 1941757992
+            "size": 1941757992,
+            "count": 0
           },
           {
             "name": "Les_Mondes_de_Travers_VR_Installation_v264.exe",
             "url": "https://github.com/janintibo-art/ile-manga/releases/download/v264/Les_Mondes_de_Travers_VR_Installation_v264.exe",
-            "size": 1354361179
+            "size": 1354361179,
+            "count": 0
           },
           {
             "name": "Les_Mondes_de_Travers_VR_v264.exe",
             "url": "https://github.com/janintibo-art/ile-manga/releases/download/v264/Les_Mondes_de_Travers_VR_v264.exe",
-            "size": 1941758040
+            "size": 1941758040,
+            "count": 0
           }
         ]
       }
@@ -57,6 +62,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T21:49:17Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/jeu-vr-tir/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
@@ -66,17 +72,20 @@
           {
             "name": "Installer_CHARNIER.exe",
             "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/Installer_CHARNIER.exe",
-            "size": 53523422
+            "size": 53523422,
+            "count": 0
           },
           {
             "name": "jeu_vr_tir.exe",
             "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir.exe",
-            "size": 148229584
+            "size": 148229584,
+            "count": 0
           },
           {
             "name": "jeu_vr_tir_quest3.apk",
             "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir_quest3.apk",
-            "size": 116433914
+            "size": 116433914,
+            "count": 0
           }
         ]
       }
@@ -91,6 +100,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:23:25Z",
+      "downloads": 1,
       "zip": "https://github.com/janintibo-art/drm16-android/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-ae51b52",
@@ -100,7 +110,8 @@
           {
             "name": "DRM16-installeur-windows.zip",
             "url": "https://github.com/janintibo-art/drm16-android/releases/download/v2026.12.08-ae51b52/DRM16-installeur-windows.zip",
-            "size": 7088964
+            "size": 7088964,
+            "count": 1
           }
         ]
       }
@@ -115,6 +126,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:15:54Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/tibrecord/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-a02bdbb",
@@ -124,12 +136,14 @@
           {
             "name": "tibrecord-0.1.0-arm64-v8a-debug.apk",
             "url": "https://github.com/janintibo-art/tibrecord/releases/download/v2026.12.08-a02bdbb/tibrecord-0.1.0-arm64-v8a-debug.apk",
-            "size": 19884780
+            "size": 19884780,
+            "count": 3
           },
           {
             "name": "Tibrecord-windows.zip",
             "url": "https://github.com/janintibo-art/tibrecord/releases/download/v2026.12.08-a02bdbb/Tibrecord-windows.zip",
-            "size": 22258473
+            "size": 22258473,
+            "count": 1
           }
         ]
       }
@@ -144,6 +158,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:13:48Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/music-organizer/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-bbd86ba",
@@ -153,12 +168,14 @@
           {
             "name": "MusicOrganizer-Windows.zip",
             "url": "https://github.com/janintibo-art/music-organizer/releases/download/v2026.12.08-bbd86ba/MusicOrganizer-Windows.zip",
-            "size": 13137447
+            "size": 13137447,
+            "count": 1
           },
           {
             "name": "MusicOrganizer.apk",
             "url": "https://github.com/janintibo-art/music-organizer/releases/download/v2026.12.08-bbd86ba/MusicOrganizer.apk",
-            "size": 55275359
+            "size": 55275359,
+            "count": 3
           }
         ]
       }
@@ -173,6 +190,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:13:43Z",
+      "downloads": 9,
       "zip": "https://github.com/janintibo-art/btc-miner-fun/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-cfaaa5c",
@@ -182,32 +200,38 @@
           {
             "name": "app-arm64-v8a-release.apk",
             "url": "https://github.com/janintibo-art/btc-miner-fun/releases/download/v2026.12.08-cfaaa5c/app-arm64-v8a-release.apk",
-            "size": 21476313
+            "size": 21476313,
+            "count": 4
           },
           {
             "name": "app-armeabi-v7a-release.apk",
             "url": "https://github.com/janintibo-art/btc-miner-fun/releases/download/v2026.12.08-cfaaa5c/app-armeabi-v7a-release.apk",
-            "size": 19751637
+            "size": 19751637,
+            "count": 1
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/janintibo-art/btc-miner-fun/releases/download/v2026.12.08-cfaaa5c/app-release.apk",
-            "size": 61362195
+            "size": 61362195,
+            "count": 1
           },
           {
             "name": "app-x86_64-release.apk",
             "url": "https://github.com/janintibo-art/btc-miner-fun/releases/download/v2026.12.08-cfaaa5c/app-x86_64-release.apk",
-            "size": 22842797
+            "size": 22842797,
+            "count": 1
           },
           {
             "name": "BTCMinerFun-Installation-0.44.0-windows.zip",
             "url": "https://github.com/janintibo-art/btc-miner-fun/releases/download/v2026.12.08-cfaaa5c/BTCMinerFun-Installation-0.44.0-windows.zip",
-            "size": 11745153
+            "size": 11745153,
+            "count": 1
           },
           {
             "name": "BTCMinerFun-windows.zip",
             "url": "https://github.com/janintibo-art/btc-miner-fun/releases/download/v2026.12.08-cfaaa5c/BTCMinerFun-windows.zip",
-            "size": 13924458
+            "size": 13924458,
+            "count": 1
           }
         ]
       }
@@ -222,6 +246,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:12:28Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/media-organizer/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-e18edb8",
@@ -231,12 +256,14 @@
           {
             "name": "MediaOrganizer-Windows.zip",
             "url": "https://github.com/janintibo-art/media-organizer/releases/download/v2026.12.08-e18edb8/MediaOrganizer-Windows.zip",
-            "size": 34449459
+            "size": 34449459,
+            "count": 1
           },
           {
             "name": "MediaOrganizer.apk",
             "url": "https://github.com/janintibo-art/media-organizer/releases/download/v2026.12.08-e18edb8/MediaOrganizer.apk",
-            "size": 98424192
+            "size": 98424192,
+            "count": 3
           }
         ]
       }
@@ -251,6 +278,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:09:57Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/world-radio/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-3873954",
@@ -260,12 +288,14 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/world-radio/releases/download/v2026.12.08-3873954/app-debug.apk",
-            "size": 12020802
+            "size": 12020802,
+            "count": 3
           },
           {
             "name": "app-release-unsigned.apk",
             "url": "https://github.com/janintibo-art/world-radio/releases/download/v2026.12.08-3873954/app-release-unsigned.apk",
-            "size": 9976143
+            "size": 9976143,
+            "count": 1
           }
         ]
       }
@@ -280,6 +310,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:09:40Z",
+      "downloads": 1,
       "zip": "https://github.com/janintibo-art/telefind/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-a8e81f2",
@@ -289,7 +320,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/telefind/releases/download/v2026.12.08-a8e81f2/app-debug.apk",
-            "size": 8761383
+            "size": 8761383,
+            "count": 1
           }
         ]
       }
@@ -304,6 +336,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:07:49Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/pagaille/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-500241b",
@@ -313,12 +346,14 @@
           {
             "name": "app-release.apk",
             "url": "https://github.com/janintibo-art/pagaille/releases/download/v2026.12.08-500241b/app-release.apk",
-            "size": 47883526
+            "size": 47883526,
+            "count": 3
           },
           {
             "name": "pagaille-windows.zip",
             "url": "https://github.com/janintibo-art/pagaille/releases/download/v2026.12.08-500241b/pagaille-windows.zip",
-            "size": 13172020
+            "size": 13172020,
+            "count": 1
           }
         ]
       }
@@ -333,6 +368,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:07:48Z",
+      "downloads": 6,
       "zip": "https://github.com/janintibo-art/all-organizer/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-2b54727",
@@ -342,17 +378,20 @@
           {
             "name": "AllOrganizer-Setup-1.18.0-windows.zip",
             "url": "https://github.com/janintibo-art/all-organizer/releases/download/v2026.12.08-2b54727/AllOrganizer-Setup-1.18.0-windows.zip",
-            "size": 26737129
+            "size": 26737129,
+            "count": 1
           },
           {
             "name": "AllOrganizer-Windows-portable.zip",
             "url": "https://github.com/janintibo-art/all-organizer/releases/download/v2026.12.08-2b54727/AllOrganizer-Windows-portable.zip",
-            "size": 35807479
+            "size": 35807479,
+            "count": 1
           },
           {
             "name": "AllOrganizer.apk",
             "url": "https://github.com/janintibo-art/all-organizer/releases/download/v2026.12.08-2b54727/AllOrganizer.apk",
-            "size": 102605928
+            "size": 102605928,
+            "count": 4
           }
         ]
       }
@@ -367,6 +406,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:07:28Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/pliage-machine/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-970d857",
@@ -376,12 +416,14 @@
           {
             "name": "Pliage-Machine-v25-windows.zip",
             "url": "https://github.com/janintibo-art/pliage-machine/releases/download/v2026.12.08-970d857/Pliage-Machine-v25-windows.zip",
-            "size": 92321397
+            "size": 92321397,
+            "count": 1
           },
           {
             "name": "Pliage-Machine-v25.apk",
             "url": "https://github.com/janintibo-art/pliage-machine/releases/download/v2026.12.08-970d857/Pliage-Machine-v25.apk",
-            "size": 125764
+            "size": 125764,
+            "count": 3
           }
         ]
       }
@@ -396,6 +438,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:07:25Z",
+      "downloads": 5,
       "zip": "https://github.com/janintibo-art/tibo-narvalo/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-2929ad3",
@@ -405,7 +448,8 @@
           {
             "name": "tibo-narvalo.apk",
             "url": "https://github.com/janintibo-art/tibo-narvalo/releases/download/v2026.12.08-2929ad3/tibo-narvalo.apk",
-            "size": 174803252
+            "size": 174803252,
+            "count": 5
           }
         ]
       }
@@ -420,6 +464,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:07:13Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/hardtek-world-radio/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-edfdba1",
@@ -429,12 +474,14 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/hardtek-world-radio/releases/download/v2026.12.08-edfdba1/app-debug.apk",
-            "size": 10063176
+            "size": 10063176,
+            "count": 3
           },
           {
             "name": "app-release-unsigned.apk",
             "url": "https://github.com/janintibo-art/hardtek-world-radio/releases/download/v2026.12.08-edfdba1/app-release-unsigned.apk",
-            "size": 8118362
+            "size": 8118362,
+            "count": 1
           }
         ]
       }
@@ -449,6 +496,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:07:10Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/usb-explorer/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-ccc75e8",
@@ -458,7 +506,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/usb-explorer/releases/download/v2026.12.08-ccc75e8/app-debug.apk",
-            "size": 22625774
+            "size": 22625774,
+            "count": 4
           }
         ]
       }
@@ -473,6 +522,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:06:31Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/voxelcraft/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-655d2bf",
@@ -482,7 +532,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/voxelcraft/releases/download/v2026.12.08-655d2bf/app-debug.apk",
-            "size": 14945751
+            "size": 14945751,
+            "count": 4
           }
         ]
       }
@@ -497,6 +548,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:06:30Z",
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/pinball3d/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-9dad62b",
@@ -506,7 +558,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/pinball3d/releases/download/v2026.12.08-9dad62b/app-debug.apk",
-            "size": 7869869
+            "size": 7869869,
+            "count": 2
           }
         ]
       }
@@ -521,6 +574,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:06:28Z",
+      "downloads": 1,
       "zip": "https://github.com/janintibo-art/midi-tape/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-95bc2e4",
@@ -530,7 +584,8 @@
           {
             "name": "app-release.apk",
             "url": "https://github.com/janintibo-art/midi-tape/releases/download/v2026.12.08-95bc2e4/app-release.apk",
-            "size": 7012800
+            "size": 7012800,
+            "count": 1
           }
         ]
       }
@@ -545,6 +600,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:05:47Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/nexus-beat-lab/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-39521eb",
@@ -554,7 +610,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/nexus-beat-lab/releases/download/v2026.12.08-39521eb/app-debug.apk",
-            "size": 5333250
+            "size": 5333250,
+            "count": 3
           }
         ]
       }
@@ -569,6 +626,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:04:53Z",
+      "downloads": 7,
       "zip": "https://github.com/janintibo-art/beat-maker-teensy/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-7a65290",
@@ -578,22 +636,26 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/beat-maker-teensy/releases/download/v2026.12.08-7a65290/app-debug.apk",
-            "size": 3974537
+            "size": 3974537,
+            "count": 4
           },
           {
             "name": "Beat.Maker.Teensy-windows.zip",
             "url": "https://github.com/janintibo-art/beat-maker-teensy/releases/download/v2026.12.08-7a65290/Beat.Maker.Teensy-windows.zip",
-            "size": 112860704
+            "size": 112860704,
+            "count": 1
           },
           {
             "name": "Beat.Maker.Teensy.Setup.1.0.0-windows.zip",
             "url": "https://github.com/janintibo-art/beat-maker-teensy/releases/download/v2026.12.08-7a65290/Beat.Maker.Teensy.Setup.1.0.0-windows.zip",
-            "size": 192283275
+            "size": 192283275,
+            "count": 1
           },
           {
             "name": "elevate-windows.zip",
             "url": "https://github.com/janintibo-art/beat-maker-teensy/releases/download/v2026.12.08-7a65290/elevate-windows.zip",
-            "size": 2306848
+            "size": 2306848,
+            "count": 1
           }
         ]
       }
@@ -608,6 +670,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:04:26Z",
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/tarot-mystique/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-86aba72",
@@ -617,7 +680,8 @@
           {
             "name": "tarot-mystique.apk",
             "url": "https://github.com/janintibo-art/tarot-mystique/releases/download/v2026.12.08-86aba72/tarot-mystique.apk",
-            "size": 3771775
+            "size": 3771775,
+            "count": 2
           }
         ]
       }
@@ -632,6 +696,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:04:12Z",
+      "downloads": 11,
       "zip": "https://github.com/janintibo-art/outil-pliage/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-5d95270",
@@ -641,7 +706,8 @@
           {
             "name": "outil-pliage-v3-debug.apk",
             "url": "https://github.com/janintibo-art/outil-pliage/releases/download/v2026.12.08-5d95270/outil-pliage-v3-debug.apk",
-            "size": 24012
+            "size": 24012,
+            "count": 3
           }
         ]
       }
@@ -656,6 +722,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:04:09Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/geckoview-browser/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-ee78c53",
@@ -665,7 +732,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/geckoview-browser/releases/download/v2026.12.08-ee78c53/app-debug.apk",
-            "size": 524148133
+            "size": 524148133,
+            "count": 4
           }
         ]
       }
@@ -680,6 +748,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:04:03Z",
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/mahjong3d/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-49fc985",
@@ -689,7 +758,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/mahjong3d/releases/download/v2026.12.08-49fc985/app-debug.apk",
-            "size": 1375164
+            "size": 1375164,
+            "count": 2
           }
         ]
       }
@@ -704,6 +774,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:03:47Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/BatteryLab/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-d13a0a9",
@@ -713,7 +784,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/BatteryLab/releases/download/v2026.12.08-d13a0a9/app-debug.apk",
-            "size": 8757113
+            "size": 8757113,
+            "count": 3
           }
         ]
       }
@@ -728,6 +800,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:03:42Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/demineur-3d/archive/refs/heads/master.zip",
       "release": {
         "tag": "v2026.12.08-810b1c3",
@@ -737,7 +810,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/demineur-3d/releases/download/v2026.12.08-810b1c3/app-debug.apk",
-            "size": 8789604
+            "size": 8789604,
+            "count": 4
           }
         ]
       }
@@ -752,6 +826,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:03:41Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/des-du-comptoir/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-f2655c5",
@@ -761,7 +836,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/des-du-comptoir/releases/download/v2026.12.08-f2655c5/app-debug.apk",
-            "size": 57482392
+            "size": 57482392,
+            "count": 3
           }
         ]
       }
@@ -776,6 +852,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:03:28Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/zip2apk/archive/refs/heads/main.zip",
       "release": null
     },
@@ -789,6 +866,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:03:17Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/veracite/archive/refs/heads/main.zip",
       "release": null
     },
@@ -802,6 +880,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:03:14Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/cadi-scanner/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-577578a",
@@ -811,7 +890,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/cadi-scanner/releases/download/v2026.12.08-577578a/app-debug.apk",
-            "size": 68703118
+            "size": 68703118,
+            "count": 4
           }
         ]
       }
@@ -826,6 +906,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:03:01Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/terra/archive/refs/heads/main.zip",
       "release": null
     },
@@ -839,6 +920,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:02:46Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/serveur-organizer/archive/refs/heads/main.zip",
       "release": null
     },
@@ -852,6 +934,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:02:43Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/emulateur-quest-3/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-aafaeb8",
@@ -861,7 +944,8 @@
           {
             "name": "emulateur_quest_3_v3.apk",
             "url": "https://github.com/janintibo-art/emulateur-quest-3/releases/download/v2026.12.08-aafaeb8/emulateur_quest_3_v3.apk",
-            "size": 28267377
+            "size": 28267377,
+            "count": 3
           }
         ]
       }
@@ -876,6 +960,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:02:24Z",
+      "downloads": 6,
       "zip": "https://github.com/janintibo-art/Retrovault/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-f95c061",
@@ -885,7 +970,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/Retrovault/releases/download/v2026.12.08-f95c061/app-debug.apk",
-            "size": 34128222
+            "size": 34128222,
+            "count": 4
           }
         ]
       }
@@ -900,6 +986,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:02:13Z",
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/Lecture-musicale-/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-7ad3619",
@@ -909,12 +996,14 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/Lecture-musicale-/releases/download/v2026.12.08-7ad3619/app-debug.apk",
-            "size": 3332604
+            "size": 3332604,
+            "count": 1
           },
           {
             "name": "app-release-unsigned.apk",
             "url": "https://github.com/janintibo-art/Lecture-musicale-/releases/download/v2026.12.08-7ad3619/app-release-unsigned.apk",
-            "size": 2596547
+            "size": 2596547,
+            "count": 1
           }
         ]
       }
@@ -929,6 +1018,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:02:09Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/sd-organizer/archive/refs/heads/main.zip",
       "release": null
     },
@@ -942,6 +1032,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:02:05Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/rubiks-cube-native/archive/refs/heads/main.zip",
       "release": null
     },
@@ -955,6 +1046,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:02:00Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/rubiks-cube-3d/archive/refs/heads/main.zip",
       "release": null
     },
@@ -968,6 +1060,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:01:47Z",
+      "downloads": 1,
       "zip": "https://github.com/janintibo-art/MineLab3D/archive/refs/heads/master.zip",
       "release": {
         "tag": "v2026.12.08-29af974",
@@ -977,7 +1070,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/MineLab3D/releases/download/v2026.12.08-29af974/app-debug.apk",
-            "size": 116566816
+            "size": 116566816,
+            "count": 1
           }
         ]
       }
@@ -992,6 +1086,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:01:26Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/monstre-/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1005,6 +1100,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:01:20Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/EcranExterne/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-8f525ec",
@@ -1014,7 +1110,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/EcranExterne/releases/download/v2026.12.08-8f525ec/app-debug.apk",
-            "size": 8724418
+            "size": 8724418,
+            "count": 3
           }
         ]
       }
@@ -1029,6 +1126,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:01:15Z",
+      "downloads": 1,
       "zip": "https://github.com/janintibo-art/audiosync-batch/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-70c610c",
@@ -1038,7 +1136,8 @@
           {
             "name": "AudioSync-Batch-windows.zip",
             "url": "https://github.com/janintibo-art/audiosync-batch/releases/download/v2026.12.08-70c610c/AudioSync-Batch-windows.zip",
-            "size": 23684229
+            "size": 23684229,
+            "count": 1
           }
         ]
       }
@@ -1053,6 +1152,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:01:07Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/lien/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1066,6 +1166,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:01:05Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/Tiboson/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-b8ade31",
@@ -1075,7 +1176,8 @@
           {
             "name": "studio-tibo.apk",
             "url": "https://github.com/janintibo-art/Tiboson/releases/download/v2026.12.08-b8ade31/studio-tibo.apk",
-            "size": 1001708
+            "size": 1001708,
+            "count": 3
           }
         ]
       }
@@ -1090,6 +1192,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:01:04Z",
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/SignalFacile/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-d972bab",
@@ -1099,7 +1202,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/SignalFacile/releases/download/v2026.12.08-d972bab/app-debug.apk",
-            "size": 5954070
+            "size": 5954070,
+            "count": 2
           }
         ]
       }
@@ -1114,6 +1218,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:01:03Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/lecteur-de-carte/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1127,6 +1232,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:01:01Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/ZoomLoupe/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-b52233f",
@@ -1136,7 +1242,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/ZoomLoupe/releases/download/v2026.12.08-b52233f/app-debug.apk",
-            "size": 33363
+            "size": 33363,
+            "count": 4
           }
         ]
       }
@@ -1151,6 +1258,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:00:59Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/horloge-rigolote/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1164,6 +1272,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:00:55Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/MiniMixer/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-fedaf5e",
@@ -1173,7 +1282,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/MiniMixer/releases/download/v2026.12.08-fedaf5e/app-debug.apk",
-            "size": 5679778
+            "size": 5679778,
+            "count": 3
           }
         ]
       }
@@ -1188,6 +1298,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:00:55Z",
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/MonDialer/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-3cd34cc",
@@ -1197,7 +1308,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/MonDialer/releases/download/v2026.12.08-3cd34cc/app-debug.apk",
-            "size": 6879408
+            "size": 6879408,
+            "count": 2
           }
         ]
       }
@@ -1212,6 +1324,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:00:46Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/fabkorg/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1225,6 +1338,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:00:25Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/controle-pc-distance/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1238,6 +1352,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:00:12Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/broyeur-idees/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1251,6 +1366,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:00:12Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/ClavierPerso/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-436bd1d",
@@ -1260,7 +1376,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/ClavierPerso/releases/download/v2026.12.08-436bd1d/app-debug.apk",
-            "size": 2741837
+            "size": 2741837,
+            "count": 3
           }
         ]
       }
@@ -1275,6 +1392,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:00:03Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/bd-vr/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1288,6 +1406,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:59:58Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/bataille-neige-vr/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1301,6 +1420,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:59:42Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Ziczic/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1314,6 +1434,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:59:35Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Tamagauchiste-3/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1327,6 +1448,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:59:33Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/KorgManager/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-bca70ba",
@@ -1336,12 +1458,14 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/KorgManager/releases/download/v2026.12.08-bca70ba/app-debug.apk",
-            "size": 6628952
+            "size": 6628952,
+            "count": 3
           },
           {
             "name": "MockTek-Family-Korg-windows.zip",
             "url": "https://github.com/janintibo-art/KorgManager/releases/download/v2026.12.08-bca70ba/MockTek-Family-Korg-windows.zip",
-            "size": 11686844
+            "size": 11686844,
+            "count": 1
           }
         ]
       }
@@ -1356,6 +1480,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:59:25Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Tamagauchiste-2/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1369,6 +1494,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:59:22Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Tamagauchiste-/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1382,6 +1508,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:59:18Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Sylvelinne/archive/refs/heads/master.zip",
       "release": null
     },
@@ -1395,6 +1522,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:59:14Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Super-d-mineurs-/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1408,6 +1536,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:59:10Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Streamall-/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1421,6 +1550,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:58:57Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Netfilter/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1434,6 +1564,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:58:48Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Mod-le-3d/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1447,6 +1578,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:58:32Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Le-son-du-tibo/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1460,6 +1592,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:58:24Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Familyshare/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1473,6 +1606,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:58:16Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Compagnon-3d/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1486,6 +1620,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:58:09Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/ChaudFroid-GPS/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1499,6 +1634,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:58:01Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Apkanalyzer/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1512,6 +1648,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:57:57Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Apk-maker/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1525,6 +1662,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:57:53Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Apk-analyser-/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1538,6 +1676,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:57:48Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/AntiTheft/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1551,6 +1690,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T18:57:44Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/-chiquier-punk/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1564,6 +1704,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T15:38:16Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/ar-sports/archive/refs/heads/main.zip",
       "release": {
         "tag": "latest",
@@ -1573,7 +1714,8 @@
           {
             "name": "ar_sports.apk",
             "url": "https://github.com/janintibo-art/ar-sports/releases/download/latest/ar_sports.apk",
-            "size": 81962025
+            "size": 81962025,
+            "count": 3
           }
         ]
       }
@@ -1588,6 +1730,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-11-28T14:39:11Z",
+      "downloads": 8,
       "zip": "https://github.com/janintibo-art/ile-farfelu/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
@@ -1597,17 +1740,20 @@
           {
             "name": "IleFarfelue.apk",
             "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue.apk",
-            "size": 75176640
+            "size": 75176640,
+            "count": 4
           },
           {
             "name": "IleFarfelue_PC.zip",
             "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue_PC.zip",
-            "size": 32169169
+            "size": 32169169,
+            "count": 1
           },
           {
             "name": "IleFarfelue_Telephone.apk",
             "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue_Telephone.apk",
-            "size": 70134448
+            "size": 70134448,
+            "count": 3
           }
         ]
       }
@@ -1622,6 +1768,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-11-24T16:29:43Z",
+      "downloads": 8,
       "zip": "https://github.com/janintibo-art/Agenda-pratique-/archive/refs/heads/main.zip",
       "release": {
         "tag": "apk-45417748768",
@@ -1631,12 +1778,14 @@
           {
             "name": "mon-agenda.apk",
             "url": "https://github.com/janintibo-art/Agenda-pratique-/releases/download/apk-45417748768/mon-agenda.apk",
-            "size": 21670521
+            "size": 21670521,
+            "count": 8
           },
           {
             "name": "mon-agenda.apk.sha256",
             "url": "https://github.com/janintibo-art/Agenda-pratique-/releases/download/apk-45417748768/mon-agenda.apk.sha256",
-            "size": 81
+            "size": 81,
+            "count": 0
           }
         ]
       }
@@ -1651,6 +1800,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-11-23T17:02:45Z",
+      "downloads": 86,
       "zip": "https://github.com/janintibo-art/kp3-editor/archive/refs/heads/main.zip",
       "release": {
         "tag": "v18.0-45",
@@ -1660,7 +1810,8 @@
           {
             "name": "moktek-kaoss-studio.apk",
             "url": "https://github.com/janintibo-art/kp3-editor/releases/download/v18.0-45/moktek-kaoss-studio.apk",
-            "size": 9643423
+            "size": 9643423,
+            "count": 7
           }
         ]
       }
@@ -1675,6 +1826,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-11-16T11:43:44Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/anarchy-os/archive/refs/heads/main.zip",
       "release": null
     },
@@ -1688,6 +1840,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-11-15T12:51:11Z",
+      "downloads": 56,
       "zip": "https://github.com/janintibo-art/mon-fil-mes-choix/archive/refs/heads/main.zip",
       "release": {
         "tag": "auto-17-1",
@@ -1697,17 +1850,20 @@
           {
             "name": "MonFilMesChoix_DNS.apk",
             "url": "https://github.com/janintibo-art/mon-fil-mes-choix/releases/download/auto-17-1/MonFilMesChoix_DNS.apk",
-            "size": 194430
+            "size": 194430,
+            "count": 5
           },
           {
             "name": "MonFilMesChoix_DNS.exe",
             "url": "https://github.com/janintibo-art/mon-fil-mes-choix/releases/download/auto-17-1/MonFilMesChoix_DNS.exe",
-            "size": 12281258
+            "size": 12281258,
+            "count": 1
           },
           {
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/janintibo-art/mon-fil-mes-choix/releases/download/auto-17-1/SHA256SUMS.txt",
-            "size": 178
+            "size": 178,
+            "count": 1
           }
         ]
       }
@@ -1722,6 +1878,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-11-11T11:28:31Z",
+      "downloads": 200,
       "zip": "https://github.com/janintibo-art/anime-organizer/archive/refs/heads/main.zip",
       "release": {
         "tag": "v1.99.0",
@@ -1731,22 +1888,26 @@
           {
             "name": "AnimeOrganizer-Setup.exe",
             "url": "https://github.com/janintibo-art/anime-organizer/releases/download/v1.99.0/AnimeOrganizer-Setup.exe",
-            "size": 72635428
+            "size": 72635428,
+            "count": 1
           },
           {
             "name": "AnimeOrganizer-Windows-portable.zip",
             "url": "https://github.com/janintibo-art/anime-organizer/releases/download/v1.99.0/AnimeOrganizer-Windows-portable.zip",
-            "size": 93041477
+            "size": 93041477,
+            "count": 1
           },
           {
             "name": "AnimeOrganizer.apk",
             "url": "https://github.com/janintibo-art/anime-organizer/releases/download/v1.99.0/AnimeOrganizer.apk",
-            "size": 102296323
+            "size": 102296323,
+            "count": 4
           },
           {
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/janintibo-art/anime-organizer/releases/download/v1.99.0/SHA256SUMS.txt",
-            "size": 278
+            "size": 278,
+            "count": 1
           }
         ]
       }
@@ -1761,6 +1922,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-11-06T19:56:29Z",
+      "downloads": 14,
       "zip": "https://github.com/janintibo-art/capture-facile/archive/refs/heads/main.zip",
       "release": {
         "tag": "v16",
@@ -1770,7 +1932,8 @@
           {
             "name": "CaptureFacile.exe",
             "url": "https://github.com/janintibo-art/capture-facile/releases/download/v16/CaptureFacile.exe",
-            "size": 64032936
+            "size": 64032936,
+            "count": 2
           }
         ]
       }
@@ -1785,6 +1948,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-10-30T17:35:27Z",
+      "downloads": 6,
       "zip": "https://github.com/janintibo-art/controle-conso/archive/refs/heads/main.zip",
       "release": {
         "tag": "latest",
@@ -1794,12 +1958,14 @@
           {
             "name": "controle-conso.apk",
             "url": "https://github.com/janintibo-art/controle-conso/releases/download/latest/controle-conso.apk",
-            "size": 151883
+            "size": 151883,
+            "count": 5
           },
           {
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/janintibo-art/controle-conso/releases/download/latest/SHA256SUMS.txt",
-            "size": 85
+            "size": 85,
+            "count": 1
           }
         ]
       }
@@ -1814,6 +1980,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-10-18T08:45:43Z",
+      "downloads": 5,
       "zip": "https://github.com/janintibo-art/ilot-peinture/archive/refs/heads/main.zip",
       "release": {
         "tag": "test-latest",
@@ -1823,7 +1990,8 @@
           {
             "name": "ilot-peinture.apk",
             "url": "https://github.com/janintibo-art/ilot-peinture/releases/download/test-latest/ilot-peinture.apk",
-            "size": 54958048
+            "size": 54958048,
+            "count": 5
           }
         ]
       }
@@ -1838,6 +2006,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-10-16T12:01:23Z",
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/hz-studio/archive/refs/heads/main.zip",
       "release": {
         "tag": "v12",
@@ -1847,12 +2016,14 @@
           {
             "name": "hz_studio_android.apk",
             "url": "https://github.com/janintibo-art/hz-studio/releases/download/v12/hz_studio_android.apk",
-            "size": 50171769
+            "size": 50171769,
+            "count": 2
           },
           {
             "name": "hz_studio_windows.zip",
             "url": "https://github.com/janintibo-art/hz-studio/releases/download/v12/hz_studio_windows.zip",
-            "size": 80202444
+            "size": 80202444,
+            "count": 0
           }
         ]
       }
@@ -1867,6 +2038,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-10-11T13:52:28Z",
+      "downloads": 13,
       "zip": "https://github.com/janintibo-art/ia-manager/archive/refs/heads/main.zip",
       "release": {
         "tag": "v1.0.189",
@@ -1876,7 +2048,8 @@
           {
             "name": "ia_manager.exe",
             "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.189/ia_manager.exe",
-            "size": 44157030
+            "size": 44157030,
+            "count": 0
           }
         ]
       }
@@ -1891,6 +2064,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-10-08T16:04:10Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/mandala-vr/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
@@ -1900,7 +2074,8 @@
           {
             "name": "mandala_vr.apk",
             "url": "https://github.com/janintibo-art/mandala-vr/releases/download/derniere-version/mandala_vr.apk",
-            "size": 78979475
+            "size": 78979475,
+            "count": 4
           }
         ]
       }
@@ -1915,6 +2090,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-10-08T15:11:50Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/jeux-societe-vr/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere",
@@ -1924,7 +2100,8 @@
           {
             "name": "salon_des_jeux.apk",
             "url": "https://github.com/janintibo-art/jeux-societe-vr/releases/download/derniere/salon_des_jeux.apk",
-            "size": 83676874
+            "size": 83676874,
+            "count": 3
           }
         ]
       }
@@ -1939,6 +2116,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-09-27T16:36:25Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/galleon-studio/archive/refs/heads/main.zip",
       "release": {
         "tag": "v1.0.2",
@@ -1948,7 +2126,8 @@
           {
             "name": "GalleonStudio-1.0.0.exe",
             "url": "https://github.com/janintibo-art/galleon-studio/releases/download/v1.0.2/GalleonStudio-1.0.0.exe",
-            "size": 77101593
+            "size": 77101593,
+            "count": 0
           }
         ]
       }
@@ -1963,6 +2142,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-09-21T16:12:27Z",
+      "downloads": 15,
       "zip": "https://github.com/janintibo-art/smart-copy/archive/refs/heads/main.zip",
       "release": {
         "tag": "build-5",
@@ -1972,17 +2152,20 @@
           {
             "name": "SmartCopy-5.0.0-installation.exe",
             "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-5/SmartCopy-5.0.0-installation.exe",
-            "size": 71487135
+            "size": 71487135,
+            "count": 1
           },
           {
             "name": "SmartCopy-5.0.0-portable.exe",
             "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-5/SmartCopy-5.0.0-portable.exe",
-            "size": 71259328
+            "size": 71259328,
+            "count": 1
           },
           {
             "name": "SmartCopy-5.apk",
             "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-5/SmartCopy-5.apk",
-            "size": 6574687
+            "size": 6574687,
+            "count": 2
           }
         ]
       }
@@ -1997,6 +2180,7 @@
       "fork": false,
       "stars": 1,
       "updated": "2026-09-10T11:17:11Z",
+      "downloads": 16,
       "zip": "https://github.com/janintibo-art/image2svg/archive/refs/heads/main.zip",
       "release": {
         "tag": "build-12",
@@ -2006,7 +2190,8 @@
           {
             "name": "Image2SVG.exe",
             "url": "https://github.com/janintibo-art/image2svg/releases/download/build-12/Image2SVG.exe",
-            "size": 251169331
+            "size": 251169331,
+            "count": 6
           }
         ]
       }
@@ -2021,6 +2206,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-09-07T06:17:13Z",
+      "downloads": 7,
       "zip": "https://github.com/janintibo-art/iptv-player/archive/refs/heads/main.zip",
       "release": {
         "tag": "v3.0.0",
@@ -2030,22 +2216,26 @@
           {
             "name": "app-arm64-v8a-release.apk",
             "url": "https://github.com/janintibo-art/iptv-player/releases/download/v3.0.0/app-arm64-v8a-release.apk",
-            "size": 33402406
+            "size": 33402406,
+            "count": 3
           },
           {
             "name": "app-armeabi-v7a-release.apk",
             "url": "https://github.com/janintibo-art/iptv-player/releases/download/v3.0.0/app-armeabi-v7a-release.apk",
-            "size": 30043142
+            "size": 30043142,
+            "count": 1
           },
           {
             "name": "app-x86_64-release.apk",
             "url": "https://github.com/janintibo-art/iptv-player/releases/download/v3.0.0/app-x86_64-release.apk",
-            "size": 38241680
+            "size": 38241680,
+            "count": 1
           },
           {
             "name": "iptv-player-windows.zip",
             "url": "https://github.com/janintibo-art/iptv-player/releases/download/v3.0.0/iptv-player-windows.zip",
-            "size": 34449889
+            "size": 34449889,
+            "count": 2
           }
         ]
       }
@@ -2060,6 +2250,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-08-31T04:54:51Z",
+      "downloads": 15,
       "zip": "https://github.com/janintibo-art/ZipMulti/archive/refs/heads/main.zip",
       "release": {
         "tag": "v0.4.0",
@@ -2069,17 +2260,20 @@
           {
             "name": "ZipMulti-Setup.exe",
             "url": "https://github.com/janintibo-art/ZipMulti/releases/download/v0.4.0/ZipMulti-Setup.exe",
-            "size": 10946251
+            "size": 10946251,
+            "count": 2
           },
           {
             "name": "ZipMulti-Windows-Portable.zip",
             "url": "https://github.com/janintibo-art/ZipMulti/releases/download/v0.4.0/ZipMulti-Windows-Portable.zip",
-            "size": 12541066
+            "size": 12541066,
+            "count": 1
           },
           {
             "name": "ZipMulti.apk",
             "url": "https://github.com/janintibo-art/ZipMulti/releases/download/v0.4.0/ZipMulti.apk",
-            "size": 53372428
+            "size": 53372428,
+            "count": 4
           }
         ]
       }
@@ -2101,6 +2295,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-08-27T08:51:15Z",
+      "downloads": 20,
       "zip": "https://github.com/janintibo-art/volca-gain/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2.1.4",
@@ -2110,12 +2305,14 @@
           {
             "name": "MOCTA-BASS-v2.1.4-windows.zip",
             "url": "https://github.com/janintibo-art/volca-gain/releases/download/v2.1.4/MOCTA-BASS-v2.1.4-windows.zip",
-            "size": 42713697
+            "size": 42713697,
+            "count": 5
           },
           {
             "name": "MOCTA-BASS-v2.1.4.apk",
             "url": "https://github.com/janintibo-art/volca-gain/releases/download/v2.1.4/MOCTA-BASS-v2.1.4.apk",
-            "size": 20604154
+            "size": 20604154,
+            "count": 6
           }
         ]
       }
@@ -2130,6 +2327,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-08-07T09:14:17Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/quest-installer/archive/refs/heads/main.zip",
       "release": {
         "tag": "v7",
@@ -2139,7 +2337,8 @@
           {
             "name": "quest-installeur-v7.apk",
             "url": "https://github.com/janintibo-art/quest-installer/releases/download/v7/quest-installeur-v7.apk",
-            "size": 6890386
+            "size": 6890386,
+            "count": 4
           }
         ]
       }
@@ -2154,6 +2353,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-08-01T11:31:14Z",
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/vinylens/archive/refs/heads/main.zip",
       "release": {
         "tag": "build-14",
@@ -2163,7 +2363,8 @@
           {
             "name": "vinylens-14.apk",
             "url": "https://github.com/janintibo-art/vinylens/releases/download/build-14/vinylens-14.apk",
-            "size": 73015231
+            "size": 73015231,
+            "count": 2
           }
         ]
       }
@@ -2178,6 +2379,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-07-21T11:03:24Z",
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/termux-guide/archive/refs/heads/main.zip",
       "release": {
         "tag": "latest",
@@ -2187,7 +2389,8 @@
           {
             "name": "TermuxGuide.apk",
             "url": "https://github.com/janintibo-art/termux-guide/releases/download/latest/TermuxGuide.apk",
-            "size": 118582
+            "size": 118582,
+            "count": 2
           }
         ]
       }
@@ -2202,6 +2405,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-07-12T12:30:16Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/cubenova-privacy/archive/refs/heads/main.zip",
       "release": null
     },
@@ -2215,6 +2419,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-07-11T19:39:42Z",
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/Amaury-ouistiti-/archive/refs/heads/main.zip",
       "release": {
         "tag": "build-5",
@@ -2224,7 +2429,8 @@
           {
             "name": "amaury-ouistiti.apk",
             "url": "https://github.com/janintibo-art/Amaury-ouistiti-/releases/download/build-5/amaury-ouistiti.apk",
-            "size": 3780446
+            "size": 3780446,
+            "count": 2
           }
         ]
       }
@@ -2239,6 +2445,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-07-05T17:18:36Z",
+      "downloads": 1,
       "zip": "https://github.com/janintibo-art/ia-trio/archive/refs/heads/master.zip",
       "release": {
         "tag": "v36",
@@ -2248,7 +2455,8 @@
           {
             "name": "ia-trio.apk",
             "url": "https://github.com/janintibo-art/ia-trio/releases/download/v36/ia-trio.apk",
-            "size": 23781347
+            "size": 23781347,
+            "count": 1
           }
         ]
       }
@@ -2263,6 +2471,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-07-01T20:02:02Z",
+      "downloads": 8,
       "zip": "https://github.com/janintibo-art/houblon-brasseries/archive/refs/heads/main.zip",
       "release": {
         "tag": "build-6",
@@ -2272,7 +2481,8 @@
           {
             "name": "houblon.apk",
             "url": "https://github.com/janintibo-art/houblon-brasseries/releases/download/build-6/houblon.apk",
-            "size": 11841652
+            "size": 11841652,
+            "count": 3
           }
         ]
       }
@@ -2287,6 +2497,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-06-30T13:55:42Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/atelier-fractales/archive/refs/heads/master.zip",
       "release": {
         "tag": "build-6",
@@ -2296,7 +2507,8 @@
           {
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/atelier-fractales/releases/download/build-6/app-debug.apk",
-            "size": 3927369
+            "size": 3927369,
+            "count": 3
           }
         ]
       }
@@ -2311,6 +2523,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-06-24T16:14:44Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Sylveline/archive/refs/heads/main.zip",
       "release": null
     },
@@ -2324,6 +2537,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-06-21T06:47:15Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/Zic/archive/refs/heads/main.zip",
       "release": {
         "tag": "latest",
@@ -2333,7 +2547,8 @@
           {
             "name": "ZicZic.apk",
             "url": "https://github.com/janintibo-art/Zic/releases/download/latest/ZicZic.apk",
-            "size": 14612686
+            "size": 14612686,
+            "count": 3
           }
         ]
       }
@@ -2348,6 +2563,7 @@
       "fork": false,
       "stars": 1,
       "updated": "2026-06-17T20:15:31Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/Studio-tibo/archive/refs/heads/main.zip",
       "release": null
     },
@@ -2361,6 +2577,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-06-01T18:14:01Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/jeux-3d-tibo/archive/refs/heads/main.zip",
       "release": null
     },
@@ -2374,6 +2591,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-04-12T14:33:30Z",
+      "downloads": 0,
       "zip": "https://github.com/janintibo-art/vinylehunter/archive/refs/heads/main.zip",
       "release": null
     }
