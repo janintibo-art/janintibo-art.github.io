@@ -6,11 +6,20 @@ const USER = process.env.GH_USER || "janintibo-art";
 const headers = { Accept: "application/vnd.github+json", "User-Agent": "portfolio-builder" };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
-async function gh(path) {
-  const res = await fetch(`https://api.github.com${path}`, { headers });
-  if (res.status === 404) return null;
-  if (!res.ok) throw new Error(`${path}: ${res.status} ${await res.text()}`);
-  return res.json();
+// Appel à l'API GitHub, avec nouvelles tentatives si GitHub a un raté passager (erreurs 5xx, limite de débit).
+async function gh(path, { optional = false } = {}) {
+  for (let essai = 1; ; essai++) {
+    let res;
+    try { res = await fetch(`https://api.github.com${path}`, { headers }); }
+    catch (e) { res = { ok: false, status: 0, text: async () => String(e) }; }
+    if (res.status === 404) return null;
+    if (res.ok) return res.json();
+    const passager = res.status === 0 || res.status >= 500 || res.status === 429 || res.status === 403;
+    if (passager && essai < 5) { await new Promise((r) => setTimeout(r, 2000 * essai)); continue; }
+    const msg = `${path}: ${res.status} ${await res.text()}`;
+    if (optional) { console.warn("Ignoré :", msg); return null; }
+    throw new Error(msg);
+  }
 }
 
 const repos = [];
@@ -26,11 +35,11 @@ for (const r of repos) {
   if (r.private || r.archived) continue;
   if (r.name.toLowerCase() === `${USER.toLowerCase()}.github.io`) continue; // ce site lui-même
 
-  const rel = await gh(`/repos/${USER}/${r.name}/releases/latest`);
+  const rel = await gh(`/repos/${USER}/${r.name}/releases/latest`, { optional: true });
   // Total des téléchargements, toutes versions confondues (statistiques GitHub)
   let downloads = 0;
   for (let page = 1; ; page++) {
-    const list = await gh(`/repos/${USER}/${r.name}/releases?per_page=100&page=${page}`);
+    const list = await gh(`/repos/${USER}/${r.name}/releases?per_page=100&page=${page}`, { optional: true });
     if (!list || list.length === 0) break;
     for (const x of list) for (const as of x.assets || []) downloads += as.download_count || 0;
     if (list.length < 100) break;
