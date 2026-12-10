@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-09T20:18:31.847Z",
+  "generated": "2026-12-10T12:49:48.945Z",
   "repos": [
     {
       "name": "ile-manga",
@@ -17,36 +17,36 @@
       ],
       "fork": false,
       "stars": 1,
-      "updated": "2026-12-09T18:10:59Z",
-      "downloads": 801,
+      "updated": "2026-12-10T05:06:31Z",
+      "downloads": 803,
       "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v264",
-        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v264",
-        "date": "2026-12-09T18:11:00Z",
+        "tag": "v265",
+        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v265",
+        "date": "2026-12-10T05:06:32Z",
         "assets": [
           {
-            "name": "Les_Mondes_de_Travers_Installation_v264.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v264/Les_Mondes_de_Travers_Installation_v264.exe",
-            "size": 1354360901,
+            "name": "Les_Mondes_de_Travers_Installation_v265.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v265/Les_Mondes_de_Travers_Installation_v265.exe",
+            "size": 1354382743,
+            "count": 0
+          },
+          {
+            "name": "Les_Mondes_de_Travers_PC_v265.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v265/Les_Mondes_de_Travers_PC_v265.exe",
+            "size": 1941788792,
             "count": 1
           },
           {
-            "name": "Les_Mondes_de_Travers_PC_v264.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v264/Les_Mondes_de_Travers_PC_v264.exe",
-            "size": 1941757992,
-            "count": 1
+            "name": "Les_Mondes_de_Travers_VR_Installation_v265.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v265/Les_Mondes_de_Travers_VR_Installation_v265.exe",
+            "size": 1354382890,
+            "count": 0
           },
           {
-            "name": "Les_Mondes_de_Travers_VR_Installation_v264.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v264/Les_Mondes_de_Travers_VR_Installation_v264.exe",
-            "size": 1354361179,
-            "count": 1
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_v264.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v264/Les_Mondes_de_Travers_VR_v264.exe",
-            "size": 1941758040,
+            "name": "Les_Mondes_de_Travers_VR_v265.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v265/Les_Mondes_de_Travers_VR_v265.exe",
+            "size": 1941788840,
             "count": 1
           }
         ]
@@ -1878,7 +1878,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-11-11T11:28:31Z",
-      "downloads": 200,
+      "downloads": 201,
       "zip": "https://github.com/janintibo-art/anime-organizer/archive/refs/heads/main.zip",
       "release": {
         "tag": "v1.99.0",
