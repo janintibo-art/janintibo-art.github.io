@@ -1,21 +1,7 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-11T15:34:12.398Z",
+  "generated": "2026-12-11T15:48:49.510Z",
   "repos": [
-    {
-      "name": "aether",
-      "description": "AETHER - Les Mondes suspendus (Quest 3 + PC)",
-      "url": "https://github.com/janintibo-art/aether",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-11T15:33:08Z",
-      "downloads": 0,
-      "zip": "https://github.com/janintibo-art/aether/archive/refs/heads/main.zip",
-      "release": null
-    },
     {
       "name": "asile-chambre17",
       "description": "",
@@ -25,30 +11,62 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-11T15:27:16Z",
-      "downloads": 0,
+      "updated": "2026-12-11T15:40:43Z",
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.11-84a0a20",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.11-84a0a20",
-        "date": "2026-12-11T15:27:17Z",
+        "tag": "v2026.12.11-2565294",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.11-2565294",
+        "date": "2026-12-11T15:40:43Z",
         "assets": [
           {
             "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-84a0a20/ASILE_Quest.apk",
-            "size": 86134606,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-2565294/ASILE_Quest.apk",
+            "size": 86519458,
             "count": 0
           },
           {
             "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-84a0a20/Installer_ASILE_PC_Ecran.exe",
-            "size": 35649104,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-2565294/Installer_ASILE_PC_Ecran.exe",
+            "size": 36035973,
             "count": 0
           },
           {
             "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-84a0a20/Installer_ASILE_PC_VR.exe",
-            "size": 35652626,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-2565294/Installer_ASILE_PC_VR.exe",
+            "size": 36037045,
+            "count": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "aether",
+      "description": "AETHER - Les Mondes suspendus (Quest 3 + PC)",
+      "url": "https://github.com/janintibo-art/aether",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-11T15:35:27Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/aether/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.11-1dfd4f1",
+        "url": "https://github.com/janintibo-art/aether/releases/tag/v2026.12.11-1dfd4f1",
+        "date": "2026-12-11T15:35:27Z",
+        "assets": [
+          {
+            "name": "AETHER_Quest3.apk",
+            "url": "https://github.com/janintibo-art/aether/releases/download/v2026.12.11-1dfd4f1/AETHER_Quest3.apk",
+            "size": 89968435,
+            "count": 0
+          },
+          {
+            "name": "AETHER_Setup.exe",
+            "url": "https://github.com/janintibo-art/aether/releases/download/v2026.12.11-1dfd4f1/AETHER_Setup.exe",
+            "size": 37548635,
             "count": 0
           }
         ]
