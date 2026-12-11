@@ -1683,6 +1683,31 @@
     "Aucune donnée collectée"
    ],
    "img": []
+  },
+  "asile-chambre17": {
+   "t": "Asile – Le Protocole 17",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Windows",
+    "Meta Quest 3"
+   ],
+   "une": true,
+   "tag": "Escape game horrifique en réalité virtuelle. Chapitre 1 : la chambre 17.",
+   "desc": "Tu te réveilles enfermé dans la chambre 17 d'un vieil asile, une nuit d'orage. Fouille la pièce, déniche les indices cachés, assemble les pièces du puzzle et trouve le code qui ouvre la porte… avant de découvrir ce qui t'attend dans le couloir. Le jeu se joue en réalité virtuelle avec les mains (tiroirs, vis à dévisser au poignet, digicode à taper du doigt) ou sur un simple écran de PC. Premier chapitre en cours de finition, la suite arrive.",
+   "feat": [
+    "Escape game d'horreur en VR, avec de vraies énigmes",
+    "Gestes à la main : tirer, soulever, dévisser, taper un code",
+    "Trois versions : PC VR, PC écran et Quest 3 autonome",
+    "Ambiance sonore d'orage et voix à l'interphone",
+    "Aides progressives et options de confort (mode assis, sans clignotement)"
+   ],
+   "img": [
+    "captures/asile-chambre17-3.webp",
+    "captures/asile-chambre17-1.webp",
+    "captures/asile-chambre17-2.webp",
+    "captures/asile-chambre17-4.webp",
+    "captures/asile-chambre17-5.webp"
+   ]
   }
  }
 }

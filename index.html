@@ -292,7 +292,7 @@ function build(repo,info){
   const plat=new Set(info?.plat||[]);
   assets.forEach(a=>{const k=kind(a.name);if(k==="APK"&&!plat.has("Meta Quest 3"))plat.add("Android");if(k==="QUEST")plat.add("Meta Quest 3");if(k==="EXE"||k==="PC")plat.add("Windows")});
   return{id:repo.name,title:info?.t||pretty(repo.name),cat:info?.cat||"Autres",tag:info?.tag||repo.description||"",
-    desc:info?.desc||repo.description||"",feat:info?.feat||[],img:info?.img||[],plat:[...plat],
+    desc:info?.desc||repo.description||"",feat:info?.feat||[],img:info?.img||[],une:!!info?.une,plat:[...plat],
     url:repo.url,home:repo.homepage&&!/cubenova-privacy/.test(repo.homepage)?repo.homepage:null,zip:repo.zip,
     rel:repo.release,assets,updated:repo.updated,all:repo.downloads||0,
     dls:(repo.release?.assets||[]).reduce((t,x)=>t+(x.count||0),0)};
@@ -311,7 +311,7 @@ function card(a){
   const fresh=a.rel&&Date.now()-new Date(a.rel.date)<1000*60*60*24*30;
   return`<article class="card" data-id="${esc(a.id)}">
    <button class="cover" data-open="${esc(a.id)}" aria-label="Voir la fiche de ${esc(a.title)}">${cover(a)}
-     <span class="n">${fresh?'<span class="tag new">Nouveau</span>':""}${a.img.length>1?`<span class="tag">${a.img.length} photos</span>`:""}</span></button>
+     <span class="n">${a.une?'<span class="tag new">★ À la une</span>':""}${fresh?'<span class="tag new">Nouveau</span>':""}${a.img.length>1?`<span class="tag">${a.img.length} photos</span>`:""}</span></button>
    <div class="body">
      <h3>${esc(a.title)}</h3>
      <p class="tl">${esc(a.tag)}</p>
@@ -385,7 +385,7 @@ document.addEventListener("click",e=>{
     const ix=c=>{const i=order.indexOf(c);return i<0?999:i};
     const cats=[...new Set(apps.map(a=>a.cat))].sort((x,y)=>ix(x)-ix(y));
     // tri dans chaque catégorie : avec photo et téléchargement d'abord
-    const score=a=>(a.img.length?2:0)+(a.assets.length?2:0)+(a.home?1:0);
+    const score=a=>(a.une?10:0)+(a.img.length?2:0)+(a.assets.length?2:0)+(a.home?1:0);
     apps.sort((a,b)=>score(b)-score(a)||new Date(b.updated)-new Date(a.updated));
 
     $("#sApps").textContent=apps.length;
