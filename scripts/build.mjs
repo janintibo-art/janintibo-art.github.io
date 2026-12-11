@@ -101,7 +101,7 @@ const ld = {
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "WebSite", name: "Janintibo Art", url: SITE, inLanguage: "fr" },
-    { "@type": "Person", name: "Janintibo Art", url: SITE, sameAs: [`https://github.com/${USER}`] },
+    { "@type": "Person", name: "Janintibo Art", url: SITE, sameAs: [`https://github.com/${USER}`, "https://www.facebook.com/janintiboart"] },
     { "@type": "ItemList", name: "Applications de Janintibo Art", itemListElement: shown.map((r, i) => ({
       "@type": "ListItem", position: i + 1,
       item: {
