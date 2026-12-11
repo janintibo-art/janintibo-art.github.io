@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-11T15:48:49.510Z",
+  "generated": "2026-12-11T16:54:53.996Z",
   "repos": [
     {
       "name": "asile-chambre17",
@@ -11,31 +11,31 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-11T15:40:43Z",
-      "downloads": 3,
+      "updated": "2026-12-11T16:13:56Z",
+      "downloads": 12,
       "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.11-2565294",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.11-2565294",
-        "date": "2026-12-11T15:40:43Z",
+        "tag": "v2026.12.11-d4a08bc",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.11-d4a08bc",
+        "date": "2026-12-11T16:13:57Z",
         "assets": [
           {
             "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-2565294/ASILE_Quest.apk",
-            "size": 86519458,
-            "count": 0
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-d4a08bc/ASILE_Quest.apk",
+            "size": 87006834,
+            "count": 1
           },
           {
             "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-2565294/Installer_ASILE_PC_Ecran.exe",
-            "size": 36035973,
-            "count": 0
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-d4a08bc/Installer_ASILE_PC_Ecran.exe",
+            "size": 36414289,
+            "count": 1
           },
           {
             "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-2565294/Installer_ASILE_PC_VR.exe",
-            "size": 36037045,
-            "count": 0
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-d4a08bc/Installer_ASILE_PC_VR.exe",
+            "size": 36415895,
+            "count": 1
           }
         ]
       }
@@ -50,7 +50,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-11T15:35:27Z",
-      "downloads": 0,
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/aether/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.11-1dfd4f1",
@@ -61,13 +61,13 @@
             "name": "AETHER_Quest3.apk",
             "url": "https://github.com/janintibo-art/aether/releases/download/v2026.12.11-1dfd4f1/AETHER_Quest3.apk",
             "size": 89968435,
-            "count": 0
+            "count": 1
           },
           {
             "name": "AETHER_Setup.exe",
             "url": "https://github.com/janintibo-art/aether/releases/download/v2026.12.11-1dfd4f1/AETHER_Setup.exe",
             "size": 37548635,
-            "count": 0
+            "count": 1
           }
         ]
       }
