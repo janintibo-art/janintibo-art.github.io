@@ -1708,6 +1708,55 @@
     "captures/asile-chambre17-4.webp",
     "captures/asile-chambre17-5.webp"
    ]
+  },
+  "aether": {
+   "t": "AETHER – Les Mondes suspendus",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Windows",
+    "Meta Quest 3"
+   ],
+   "tag": "Aventure VR à pouvoirs dans cinq mondes suspendus.",
+   "desc": "Tu te réveilles dans un sanctuaire flottant, guidé par une voix mystérieuse. Avec tes pouvoirs (télékinésie, lame et bouclier d'énergie, ralentissement du temps), traverse cinq mondes : les Jardins célestes, la Cité silencieuse et ses portails, les Profondeurs de cristal où la gravité bascule, le Désert inversé où l'on marche au plafond, et le Cœur de l'Aether. Énigmes, drones, sentinelles, et trois fins au choix. Jouable en VR sur Quest 3 ou au clavier et à la souris sur PC.",
+   "feat": [
+    "Cinq mondes très différents, trois fins au choix",
+    "Télékinésie, lame, bouclier et ralentissement du temps",
+    "Portails, gravité inversée et énigmes physiques",
+    "Confort VR : téléportation, rotation par crans, mode assis",
+    "Installateur Windows et APK Quest 3"
+   ],
+   "img": [
+    "captures/aether-1.webp",
+    "captures/aether-2.webp",
+    "captures/aether-3.webp",
+    "captures/aether-4.webp",
+    "captures/aether-5.webp",
+    "captures/aether-6.webp"
+   ]
+  },
+  "parallaxe": {
+   "t": "PARALLAXE – Les architectes de l'ombre",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Windows",
+    "Meta Quest 3"
+   ],
+   "tag": "Casse-tête 3D : une construction, plusieurs ombres.",
+   "desc": "Un jeu de réflexion en 3D où une seule construction doit projeter plusieurs silhouettes à la fois : de face, de côté et de dessus. Pose, pousse, tourne et bascule les pièces, joue avec la gravité, les pièces de verre et les plaques pivotantes. Les murs montrent l'ombre en direct : cyan si c'est juste, rouge si c'est en trop. 50 niveaux répartis en cinq univers, tous vérifiés par un solveur, avec des étoiles pour les solutions parfaites. En VR sur Quest 3 ou à la souris sur PC.",
+   "feat": [
+    "50 niveaux en cinq univers, tous résolubles",
+    "Ombres projetées en temps réel sur trois murs",
+    "Gravité orientable, pièces de verre, plaques pivotantes",
+    "Indices, annulation, étoiles et sauvegarde",
+    "Version Quest 3 et version PC"
+   ],
+   "img": [
+    "captures/parallaxe-1.webp",
+    "captures/parallaxe-2.webp",
+    "captures/parallaxe-3.webp",
+    "captures/parallaxe-4.webp",
+    "captures/parallaxe-5.webp"
+   ]
   }
  }
 }
