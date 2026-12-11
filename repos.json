@@ -1,7 +1,21 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-11T15:24:58.523Z",
+  "generated": "2026-12-11T15:34:12.398Z",
   "repos": [
+    {
+      "name": "aether",
+      "description": "AETHER - Les Mondes suspendus (Quest 3 + PC)",
+      "url": "https://github.com/janintibo-art/aether",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-11T15:33:08Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/aether/archive/refs/heads/main.zip",
+      "release": null
+    },
     {
       "name": "asile-chambre17",
       "description": "",
@@ -11,10 +25,34 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-11T15:23:36Z",
+      "updated": "2026-12-11T15:27:16Z",
       "downloads": 0,
       "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
-      "release": null
+      "release": {
+        "tag": "v2026.12.11-84a0a20",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.11-84a0a20",
+        "date": "2026-12-11T15:27:17Z",
+        "assets": [
+          {
+            "name": "ASILE_Quest.apk",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-84a0a20/ASILE_Quest.apk",
+            "size": 86134606,
+            "count": 0
+          },
+          {
+            "name": "Installer_ASILE_PC_Ecran.exe",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-84a0a20/Installer_ASILE_PC_Ecran.exe",
+            "size": 35649104,
+            "count": 0
+          },
+          {
+            "name": "Installer_ASILE_PC_VR.exe",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-84a0a20/Installer_ASILE_PC_VR.exe",
+            "size": 35652626,
+            "count": 0
+          }
+        ]
+      }
     },
     {
       "name": "jeux-societe-vr",
@@ -256,6 +294,152 @@
             "url": "https://github.com/janintibo-art/ile-manga/releases/download/v265/Les_Mondes_de_Travers_VR_v265.exe",
             "size": 1941788840,
             "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "parallaxe",
+      "description": "",
+      "url": "https://github.com/janintibo-art/parallaxe",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-10T12:30:02Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/parallaxe/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "build-7",
+        "url": "https://github.com/janintibo-art/parallaxe/releases/tag/build-7",
+        "date": "2026-12-10T12:30:03Z",
+        "assets": [
+          {
+            "name": "01_niveau1_depart.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/01_niveau1_depart.png",
+            "size": 429110,
+            "count": 0
+          },
+          {
+            "name": "02_niveau5_en_cours.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/02_niveau5_en_cours.png",
+            "size": 480003,
+            "count": 0
+          },
+          {
+            "name": "03_niveau7_vue_joueur.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/03_niveau7_vue_joueur.png",
+            "size": 386695,
+            "count": 0
+          },
+          {
+            "name": "04_niveau9_piliers.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/04_niveau9_piliers.png",
+            "size": 497779,
+            "count": 0
+          },
+          {
+            "name": "05_niveau10_resolu.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/05_niveau10_resolu.png",
+            "size": 533854,
+            "count": 0
+          },
+          {
+            "name": "06_menu.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/06_menu.png",
+            "size": 493869,
+            "count": 0
+          },
+          {
+            "name": "07_inversion_suspendu.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/07_inversion_suspendu.png",
+            "size": 478025,
+            "count": 0
+          },
+          {
+            "name": "08_inversion_tiroir.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/08_inversion_tiroir.png",
+            "size": 476315,
+            "count": 0
+          },
+          {
+            "name": "09_inversion_resolu.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/09_inversion_resolu.png",
+            "size": 442511,
+            "count": 0
+          },
+          {
+            "name": "10_miroir_tour_de_cristal.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/10_miroir_tour_de_cristal.png",
+            "size": 484144,
+            "count": 0
+          },
+          {
+            "name": "11_miroir_vitrail.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/11_miroir_vitrail.png",
+            "size": 505691,
+            "count": 0
+          },
+          {
+            "name": "12_miroir_resolu.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/12_miroir_resolu.png",
+            "size": 537550,
+            "count": 0
+          },
+          {
+            "name": "13_labyrinthe_plaque.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/13_labyrinthe_plaque.png",
+            "size": 434656,
+            "count": 0
+          },
+          {
+            "name": "14_labyrinthe_impasse.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/14_labyrinthe_impasse.png",
+            "size": 440370,
+            "count": 0
+          },
+          {
+            "name": "15_labyrinthe_resolu.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/15_labyrinthe_resolu.png",
+            "size": 430867,
+            "count": 0
+          },
+          {
+            "name": "16_infini_pont_de_verre.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/16_infini_pont_de_verre.png",
+            "size": 459502,
+            "count": 0
+          },
+          {
+            "name": "17_infini_dedale_suspendu.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/17_infini_dedale_suspendu.png",
+            "size": 439269,
+            "count": 0
+          },
+          {
+            "name": "18_infini_final.png",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/18_infini_final.png",
+            "size": 531877,
+            "count": 0
+          },
+          {
+            "name": "parallaxe.exe",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/parallaxe.exe",
+            "size": 84548368,
+            "count": 0
+          },
+          {
+            "name": "parallaxe_quest3.apk",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/parallaxe_quest3.apk",
+            "size": 67517583,
+            "count": 0
+          },
+          {
+            "name": "rapport_tests.txt",
+            "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/rapport_tests.txt",
+            "size": 1637,
+            "count": 0
           }
         ]
       }
