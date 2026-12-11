@@ -1,7 +1,215 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-10T14:33:57.157Z",
+  "generated": "2026-12-11T09:17:39.840Z",
   "repos": [
+    {
+      "name": "asile-chambre17",
+      "description": "",
+      "url": "https://github.com/janintibo-art/asile-chambre17",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-11T08:41:18Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "jeux-societe-vr",
+      "description": "",
+      "url": "https://github.com/janintibo-art/jeux-societe-vr",
+      "homepage": "https://janintibo-art.github.io/jeux-societe-vr/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-11T07:38:37Z",
+      "downloads": 1,
+      "zip": "https://github.com/janintibo-art/jeux-societe-vr/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere",
+        "url": "https://github.com/janintibo-art/jeux-societe-vr/releases/tag/derniere",
+        "date": "2026-12-11T07:38:37Z",
+        "assets": [
+          {
+            "name": "salon_des_jeux.apk",
+            "url": "https://github.com/janintibo-art/jeux-societe-vr/releases/download/derniere/salon_des_jeux.apk",
+            "size": 83672786,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "ile-farfelu",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ile-farfelu",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-11T07:34:25Z",
+      "downloads": 3,
+      "zip": "https://github.com/janintibo-art/ile-farfelu/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/ile-farfelu/releases/tag/derniere-version",
+        "date": "2026-12-11T07:34:25Z",
+        "assets": [
+          {
+            "name": "IleFarfelue.apk",
+            "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue.apk",
+            "size": 75275732,
+            "count": 1
+          },
+          {
+            "name": "IleFarfelue_PC.zip",
+            "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue_PC.zip",
+            "size": 32267112,
+            "count": 1
+          },
+          {
+            "name": "IleFarfelue_Telephone.apk",
+            "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue_Telephone.apk",
+            "size": 70233636,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "ar-sports",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ar-sports",
+      "homepage": "https://janintibo-art.github.io/ar-sports/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-11T07:33:48Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/ar-sports/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "latest",
+        "url": "https://github.com/janintibo-art/ar-sports/releases/tag/latest",
+        "date": "2026-12-08T13:48:44Z",
+        "assets": [
+          {
+            "name": "ar_sports.apk",
+            "url": "https://github.com/janintibo-art/ar-sports/releases/download/latest/ar_sports.apk",
+            "size": 81957929,
+            "count": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "rubiks-cube-native",
+      "description": "",
+      "url": "https://github.com/janintibo-art/rubiks-cube-native",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-11T07:33:43Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/rubiks-cube-native/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "ia-trio",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ia-trio",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-11T07:30:37Z",
+      "downloads": 22,
+      "zip": "https://github.com/janintibo-art/ia-trio/archive/refs/heads/master.zip",
+      "release": {
+        "tag": "v37",
+        "url": "https://github.com/janintibo-art/ia-trio/releases/tag/v37",
+        "date": "2026-12-11T07:30:38Z",
+        "assets": [
+          {
+            "name": "ia-trio.apk",
+            "url": "https://github.com/janintibo-art/ia-trio/releases/download/v37/ia-trio.apk",
+            "size": 23780995,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "midi-tape",
+      "description": "",
+      "url": "https://github.com/janintibo-art/midi-tape",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-11T07:30:18Z",
+      "downloads": 2,
+      "zip": "https://github.com/janintibo-art/midi-tape/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.11-a99ab10",
+        "url": "https://github.com/janintibo-art/midi-tape/releases/tag/v2026.12.11-a99ab10",
+        "date": "2026-12-11T07:30:19Z",
+        "assets": [
+          {
+            "name": "app-release.apk",
+            "url": "https://github.com/janintibo-art/midi-tape/releases/download/v2026.12.11-a99ab10/app-release.apk",
+            "size": 7012800,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "smart-copy",
+      "description": "",
+      "url": "https://github.com/janintibo-art/smart-copy",
+      "homepage": null,
+      "language": "Kotlin",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-11T07:28:01Z",
+      "downloads": 33,
+      "zip": "https://github.com/janintibo-art/smart-copy/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "build-6",
+        "url": "https://github.com/janintibo-art/smart-copy/releases/tag/build-6",
+        "date": "2026-12-11T07:28:02Z",
+        "assets": [
+          {
+            "name": "SmartCopy-5.0.0-installation.exe",
+            "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-6/SmartCopy-5.0.0-installation.exe",
+            "size": 71487133,
+            "count": 1
+          },
+          {
+            "name": "SmartCopy-5.0.0-portable.exe",
+            "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-6/SmartCopy-5.0.0-portable.exe",
+            "size": 71259330,
+            "count": 1
+          },
+          {
+            "name": "SmartCopy-6.apk",
+            "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-6/SmartCopy-6.apk",
+            "size": 6574687,
+            "count": 1
+          }
+        ]
+      }
+    },
     {
       "name": "ile-manga",
       "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
@@ -17,7 +225,7 @@
       ],
       "fork": false,
       "stars": 1,
-      "updated": "2026-12-10T13:56:19Z",
+      "updated": "2026-12-10T19:40:55Z",
       "downloads": 803,
       "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
       "release": {
@@ -565,32 +773,6 @@
       }
     },
     {
-      "name": "midi-tape",
-      "description": "",
-      "url": "https://github.com/janintibo-art/midi-tape",
-      "homepage": null,
-      "language": "Kotlin",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-08T19:06:28Z",
-      "downloads": 1,
-      "zip": "https://github.com/janintibo-art/midi-tape/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.08-95bc2e4",
-        "url": "https://github.com/janintibo-art/midi-tape/releases/tag/v2026.12.08-95bc2e4",
-        "date": "2026-12-08T19:06:28Z",
-        "assets": [
-          {
-            "name": "app-release.apk",
-            "url": "https://github.com/janintibo-art/midi-tape/releases/download/v2026.12.08-95bc2e4/app-release.apk",
-            "size": 7012800,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
       "name": "nexus-beat-lab",
       "description": "Sampler boîte à rythme ",
       "url": "https://github.com/janintibo-art/nexus-beat-lab",
@@ -1020,20 +1202,6 @@
       "updated": "2026-12-08T19:02:09Z",
       "downloads": 0,
       "zip": "https://github.com/janintibo-art/sd-organizer/archive/refs/heads/main.zip",
-      "release": null
-    },
-    {
-      "name": "rubiks-cube-native",
-      "description": "",
-      "url": "https://github.com/janintibo-art/rubiks-cube-native",
-      "homepage": null,
-      "language": "Kotlin",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-08T19:02:05Z",
-      "downloads": 0,
-      "zip": "https://github.com/janintibo-art/rubiks-cube-native/archive/refs/heads/main.zip",
       "release": null
     },
     {
@@ -1695,70 +1863,6 @@
       "release": null
     },
     {
-      "name": "ar-sports",
-      "description": "",
-      "url": "https://github.com/janintibo-art/ar-sports",
-      "homepage": "https://janintibo-art.github.io/ar-sports/",
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-08T15:38:16Z",
-      "downloads": 3,
-      "zip": "https://github.com/janintibo-art/ar-sports/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "latest",
-        "url": "https://github.com/janintibo-art/ar-sports/releases/tag/latest",
-        "date": "2026-12-08T13:48:44Z",
-        "assets": [
-          {
-            "name": "ar_sports.apk",
-            "url": "https://github.com/janintibo-art/ar-sports/releases/download/latest/ar_sports.apk",
-            "size": 81962025,
-            "count": 3
-          }
-        ]
-      }
-    },
-    {
-      "name": "ile-farfelu",
-      "description": "",
-      "url": "https://github.com/janintibo-art/ile-farfelu",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-11-28T14:39:11Z",
-      "downloads": 8,
-      "zip": "https://github.com/janintibo-art/ile-farfelu/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "derniere-version",
-        "url": "https://github.com/janintibo-art/ile-farfelu/releases/tag/derniere-version",
-        "date": "2026-11-28T13:15:29Z",
-        "assets": [
-          {
-            "name": "IleFarfelue.apk",
-            "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue.apk",
-            "size": 75176640,
-            "count": 4
-          },
-          {
-            "name": "IleFarfelue_PC.zip",
-            "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue_PC.zip",
-            "size": 32169169,
-            "count": 1
-          },
-          {
-            "name": "IleFarfelue_Telephone.apk",
-            "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue_Telephone.apk",
-            "size": 70134448,
-            "count": 3
-          }
-        ]
-      }
-    },
-    {
       "name": "Agenda-pratique-",
       "description": "Agenda",
       "url": "https://github.com/janintibo-art/Agenda-pratique-",
@@ -2081,32 +2185,6 @@
       }
     },
     {
-      "name": "jeux-societe-vr",
-      "description": "",
-      "url": "https://github.com/janintibo-art/jeux-societe-vr",
-      "homepage": "https://janintibo-art.github.io/jeux-societe-vr/",
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-10-08T15:11:50Z",
-      "downloads": 3,
-      "zip": "https://github.com/janintibo-art/jeux-societe-vr/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "derniere",
-        "url": "https://github.com/janintibo-art/jeux-societe-vr/releases/tag/derniere",
-        "date": "2026-10-08T15:11:51Z",
-        "assets": [
-          {
-            "name": "salon_des_jeux.apk",
-            "url": "https://github.com/janintibo-art/jeux-societe-vr/releases/download/derniere/salon_des_jeux.apk",
-            "size": 83676874,
-            "count": 3
-          }
-        ]
-      }
-    },
-    {
       "name": "galleon-studio",
       "description": "",
       "url": "https://github.com/janintibo-art/galleon-studio",
@@ -2128,44 +2206,6 @@
             "url": "https://github.com/janintibo-art/galleon-studio/releases/download/v1.0.2/GalleonStudio-1.0.0.exe",
             "size": 77101593,
             "count": 0
-          }
-        ]
-      }
-    },
-    {
-      "name": "smart-copy",
-      "description": "",
-      "url": "https://github.com/janintibo-art/smart-copy",
-      "homepage": null,
-      "language": "Kotlin",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-09-21T16:12:27Z",
-      "downloads": 15,
-      "zip": "https://github.com/janintibo-art/smart-copy/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "build-5",
-        "url": "https://github.com/janintibo-art/smart-copy/releases/tag/build-5",
-        "date": "2026-09-21T16:12:27Z",
-        "assets": [
-          {
-            "name": "SmartCopy-5.0.0-installation.exe",
-            "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-5/SmartCopy-5.0.0-installation.exe",
-            "size": 71487135,
-            "count": 1
-          },
-          {
-            "name": "SmartCopy-5.0.0-portable.exe",
-            "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-5/SmartCopy-5.0.0-portable.exe",
-            "size": 71259328,
-            "count": 1
-          },
-          {
-            "name": "SmartCopy-5.apk",
-            "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-5/SmartCopy-5.apk",
-            "size": 6574687,
-            "count": 2
           }
         ]
       }
@@ -2431,32 +2471,6 @@
             "url": "https://github.com/janintibo-art/Amaury-ouistiti-/releases/download/build-5/amaury-ouistiti.apk",
             "size": 3780446,
             "count": 2
-          }
-        ]
-      }
-    },
-    {
-      "name": "ia-trio",
-      "description": "",
-      "url": "https://github.com/janintibo-art/ia-trio",
-      "homepage": null,
-      "language": "Kotlin",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-07-05T17:18:36Z",
-      "downloads": 1,
-      "zip": "https://github.com/janintibo-art/ia-trio/archive/refs/heads/master.zip",
-      "release": {
-        "tag": "v36",
-        "url": "https://github.com/janintibo-art/ia-trio/releases/tag/v36",
-        "date": "2026-07-05T17:18:36Z",
-        "assets": [
-          {
-            "name": "ia-trio.apk",
-            "url": "https://github.com/janintibo-art/ia-trio/releases/download/v36/ia-trio.apk",
-            "size": 23781347,
-            "count": 1
           }
         ]
       }
