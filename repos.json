@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-11T16:54:53.996Z",
+  "generated": "2026-12-12T05:56:00.012Z",
   "repos": [
     {
       "name": "asile-chambre17",
@@ -11,30 +11,30 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-11T16:13:56Z",
-      "downloads": 12,
+      "updated": "2026-12-11T23:59:59Z",
+      "downloads": 15,
       "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.11-d4a08bc",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.11-d4a08bc",
-        "date": "2026-12-11T16:13:57Z",
+        "tag": "v2026.12.11-b087c14",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.11-b087c14",
+        "date": "2026-12-11T23:59:59Z",
         "assets": [
           {
             "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-d4a08bc/ASILE_Quest.apk",
-            "size": 87006834,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-b087c14/ASILE_Quest.apk",
+            "size": 87515097,
             "count": 1
           },
           {
             "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-d4a08bc/Installer_ASILE_PC_Ecran.exe",
-            "size": 36414289,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-b087c14/Installer_ASILE_PC_Ecran.exe",
+            "size": 36886770,
             "count": 1
           },
           {
             "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-d4a08bc/Installer_ASILE_PC_VR.exe",
-            "size": 36415895,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-b087c14/Installer_ASILE_PC_VR.exe",
+            "size": 36886727,
             "count": 1
           }
         ]
