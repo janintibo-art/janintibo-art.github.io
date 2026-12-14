@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-13T13:33:35.543Z",
+  "generated": "2026-12-14T08:01:19.949Z",
   "repos": [
     {
       "name": "asile-chambre17",
@@ -11,31 +11,81 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-11T23:59:59Z",
-      "downloads": 15,
+      "updated": "2026-12-14T07:46:50Z",
+      "downloads": 24,
       "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.11-b087c14",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.11-b087c14",
-        "date": "2026-12-11T23:59:59Z",
+        "tag": "v2026.12.14-816837a",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.14-816837a",
+        "date": "2026-12-14T07:46:50Z",
         "assets": [
           {
             "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-b087c14/ASILE_Quest.apk",
-            "size": 87515097,
-            "count": 1
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.14-816837a/ASILE_Quest.apk",
+            "size": 89022881,
+            "count": 0
           },
           {
             "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-b087c14/Installer_ASILE_PC_Ecran.exe",
-            "size": 36886770,
-            "count": 1
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.14-816837a/Installer_ASILE_PC_Ecran.exe",
+            "size": 38332245,
+            "count": 0
           },
           {
             "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.11-b087c14/Installer_ASILE_PC_VR.exe",
-            "size": 36886727,
-            "count": 1
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.14-816837a/Installer_ASILE_PC_VR.exe",
+            "size": 38329347,
+            "count": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "ile-manga",
+      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
+      "url": "https://github.com/janintibo-art/ile-manga",
+      "homepage": "https://janintibo-art.github.io/ile-manga/",
+      "language": "GDScript",
+      "topics": [
+        "aventure",
+        "godot",
+        "jeu",
+        "quest3",
+        "vr"
+      ],
+      "fork": false,
+      "stars": 1,
+      "updated": "2026-12-14T07:43:38Z",
+      "downloads": 803,
+      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v268",
+        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v268",
+        "date": "2026-12-14T07:43:39Z",
+        "assets": [
+          {
+            "name": "Les_Mondes_de_Travers_Installation_v268.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v268/Les_Mondes_de_Travers_Installation_v268.exe",
+            "size": 1355273389,
+            "count": 0
+          },
+          {
+            "name": "Les_Mondes_de_Travers_PC_v268.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v268/Les_Mondes_de_Travers_PC_v268.exe",
+            "size": 1942705216,
+            "count": 0
+          },
+          {
+            "name": "Les_Mondes_de_Travers_VR_Installation_v268.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v268/Les_Mondes_de_Travers_VR_Installation_v268.exe",
+            "size": 1355273624,
+            "count": 0
+          },
+          {
+            "name": "Les_Mondes_de_Travers_VR_v268.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v268/Les_Mondes_de_Travers_VR_v268.exe",
+            "size": 1942705264,
+            "count": 0
           }
         ]
       }
@@ -261,56 +311,6 @@
             "name": "SmartCopy-6.apk",
             "url": "https://github.com/janintibo-art/smart-copy/releases/download/build-6/SmartCopy-6.apk",
             "size": 6574687,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "ile-manga",
-      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
-      "url": "https://github.com/janintibo-art/ile-manga",
-      "homepage": "https://janintibo-art.github.io/ile-manga/",
-      "language": "GDScript",
-      "topics": [
-        "aventure",
-        "godot",
-        "jeu",
-        "quest3",
-        "vr"
-      ],
-      "fork": false,
-      "stars": 1,
-      "updated": "2026-12-10T19:40:55Z",
-      "downloads": 803,
-      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v265",
-        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v265",
-        "date": "2026-12-10T05:06:32Z",
-        "assets": [
-          {
-            "name": "Les_Mondes_de_Travers_Installation_v265.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v265/Les_Mondes_de_Travers_Installation_v265.exe",
-            "size": 1354382743,
-            "count": 0
-          },
-          {
-            "name": "Les_Mondes_de_Travers_PC_v265.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v265/Les_Mondes_de_Travers_PC_v265.exe",
-            "size": 1941788792,
-            "count": 1
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_Installation_v265.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v265/Les_Mondes_de_Travers_VR_Installation_v265.exe",
-            "size": 1354382890,
-            "count": 0
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_v265.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v265/Les_Mondes_de_Travers_VR_v265.exe",
-            "size": 1941788840,
             "count": 1
           }
         ]
