@@ -1,44 +1,58 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-14T08:01:19.949Z",
+  "generated": "2026-12-15T10:08:55.169Z",
   "repos": [
     {
       "name": "asile-chambre17",
       "description": "",
       "url": "https://github.com/janintibo-art/asile-chambre17",
-      "homepage": null,
+      "homepage": "https://janintibo-art.github.io/asile-chambre17/",
       "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-14T07:46:50Z",
-      "downloads": 24,
+      "updated": "2026-12-15T09:59:44Z",
+      "downloads": 74,
       "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.14-816837a",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.14-816837a",
-        "date": "2026-12-14T07:46:50Z",
+        "tag": "v2026.12.15-a7f9717",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.15-a7f9717",
+        "date": "2026-12-15T07:36:09Z",
         "assets": [
           {
             "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.14-816837a/ASILE_Quest.apk",
-            "size": 89022881,
-            "count": 0
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.15-a7f9717/ASILE_Quest.apk",
+            "size": 90764467,
+            "count": 1
           },
           {
             "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.14-816837a/Installer_ASILE_PC_Ecran.exe",
-            "size": 38332245,
-            "count": 0
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.15-a7f9717/Installer_ASILE_PC_Ecran.exe",
+            "size": 40004095,
+            "count": 1
           },
           {
             "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.14-816837a/Installer_ASILE_PC_VR.exe",
-            "size": 38329347,
-            "count": 0
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.15-a7f9717/Installer_ASILE_PC_VR.exe",
+            "size": 40004231,
+            "count": 1
           }
         ]
       }
+    },
+    {
+      "name": "jeux-vaisseau-hd-vr",
+      "description": "",
+      "url": "https://github.com/janintibo-art/jeux-vaisseau-hd-vr",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-15T06:04:59Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/jeux-vaisseau-hd-vr/archive/refs/heads/main.zip",
+      "release": null
     },
     {
       "name": "ile-manga",
@@ -55,40 +69,54 @@
       ],
       "fork": false,
       "stars": 1,
-      "updated": "2026-12-14T07:43:38Z",
-      "downloads": 803,
+      "updated": "2026-12-15T05:11:59Z",
+      "downloads": 825,
       "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v268",
-        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v268",
-        "date": "2026-12-14T07:43:39Z",
+        "tag": "v272",
+        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v272",
+        "date": "2026-12-15T05:11:59Z",
         "assets": [
           {
-            "name": "Les_Mondes_de_Travers_Installation_v268.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v268/Les_Mondes_de_Travers_Installation_v268.exe",
-            "size": 1355273389,
-            "count": 0
+            "name": "Les_Mondes_de_Travers_Installation_v272.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v272/Les_Mondes_de_Travers_Installation_v272.exe",
+            "size": 1356042262,
+            "count": 1
           },
           {
-            "name": "Les_Mondes_de_Travers_PC_v268.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v268/Les_Mondes_de_Travers_PC_v268.exe",
-            "size": 1942705216,
-            "count": 0
+            "name": "Les_Mondes_de_Travers_PC_v272.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v272/Les_Mondes_de_Travers_PC_v272.exe",
+            "size": 1943769200,
+            "count": 1
           },
           {
-            "name": "Les_Mondes_de_Travers_VR_Installation_v268.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v268/Les_Mondes_de_Travers_VR_Installation_v268.exe",
-            "size": 1355273624,
-            "count": 0
+            "name": "Les_Mondes_de_Travers_VR_Installation_v272.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v272/Les_Mondes_de_Travers_VR_Installation_v272.exe",
+            "size": 1356042499,
+            "count": 1
           },
           {
-            "name": "Les_Mondes_de_Travers_VR_v268.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v268/Les_Mondes_de_Travers_VR_v268.exe",
-            "size": 1942705264,
-            "count": 0
+            "name": "Les_Mondes_de_Travers_VR_v272.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v272/Les_Mondes_de_Travers_VR_v272.exe",
+            "size": 1943769248,
+            "count": 1
           }
         ]
       }
+    },
+    {
+      "name": "flipper-vr",
+      "description": "",
+      "url": "https://github.com/janintibo-art/flipper-vr",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-14T21:24:22Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/flipper-vr/archive/refs/heads/main.zip",
+      "release": null
     },
     {
       "name": "aether",
