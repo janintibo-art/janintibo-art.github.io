@@ -1,57 +1,33 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-15T10:08:55.169Z",
+  "generated": "2026-12-16T06:00:00.720Z",
   "repos": [
     {
-      "name": "asile-chambre17",
-      "description": "",
-      "url": "https://github.com/janintibo-art/asile-chambre17",
-      "homepage": "https://janintibo-art.github.io/asile-chambre17/",
+      "name": "operation-ni-vu-ni-connu",
+      "description": "Jeu PC et PC VR Godot",
+      "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu",
+      "homepage": null,
       "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-15T09:59:44Z",
-      "downloads": 74,
-      "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.15-a7f9717",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.15-a7f9717",
-        "date": "2026-12-15T07:36:09Z",
-        "assets": [
-          {
-            "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.15-a7f9717/ASILE_Quest.apk",
-            "size": 90764467,
-            "count": 1
-          },
-          {
-            "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.15-a7f9717/Installer_ASILE_PC_Ecran.exe",
-            "size": 40004095,
-            "count": 1
-          },
-          {
-            "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.15-a7f9717/Installer_ASILE_PC_VR.exe",
-            "size": 40004231,
-            "count": 1
-          }
-        ]
-      }
+      "updated": "2026-12-16T05:35:26Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
+      "release": null
     },
     {
-      "name": "jeux-vaisseau-hd-vr",
+      "name": "flipper-vr",
       "description": "",
-      "url": "https://github.com/janintibo-art/jeux-vaisseau-hd-vr",
+      "url": "https://github.com/janintibo-art/flipper-vr",
       "homepage": null,
-      "language": null,
+      "language": "Python",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-15T06:04:59Z",
+      "updated": "2026-12-16T05:22:12Z",
       "downloads": 0,
-      "zip": "https://github.com/janintibo-art/jeux-vaisseau-hd-vr/archive/refs/heads/main.zip",
+      "zip": "https://github.com/janintibo-art/flipper-vr/archive/refs/heads/main.zip",
       "release": null
     },
     {
@@ -69,54 +45,116 @@
       ],
       "fork": false,
       "stars": 1,
-      "updated": "2026-12-15T05:11:59Z",
-      "downloads": 825,
+      "updated": "2026-12-15T21:12:21Z",
+      "downloads": 835,
       "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v272",
-        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v272",
-        "date": "2026-12-15T05:11:59Z",
+        "tag": "v275",
+        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v275",
+        "date": "2026-12-15T21:12:21Z",
         "assets": [
           {
-            "name": "Les_Mondes_de_Travers_Installation_v272.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v272/Les_Mondes_de_Travers_Installation_v272.exe",
-            "size": 1356042262,
+            "name": "Les_Mondes_de_Travers_Installation_v275.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v275/Les_Mondes_de_Travers_Installation_v275.exe",
+            "size": 1356119198,
+            "count": 0
+          },
+          {
+            "name": "Les_Mondes_de_Travers_PC_v275.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v275/Les_Mondes_de_Travers_PC_v275.exe",
+            "size": 1943881104,
             "count": 1
           },
           {
-            "name": "Les_Mondes_de_Travers_PC_v272.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v272/Les_Mondes_de_Travers_PC_v272.exe",
-            "size": 1943769200,
-            "count": 1
+            "name": "Les_Mondes_de_Travers_VR_Installation_v275.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v275/Les_Mondes_de_Travers_VR_Installation_v275.exe",
+            "size": 1356118866,
+            "count": 0
           },
           {
-            "name": "Les_Mondes_de_Travers_VR_Installation_v272.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v272/Les_Mondes_de_Travers_VR_Installation_v272.exe",
-            "size": 1356042499,
-            "count": 1
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_v272.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v272/Les_Mondes_de_Travers_VR_v272.exe",
-            "size": 1943769248,
+            "name": "Les_Mondes_de_Travers_VR_v275.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v275/Les_Mondes_de_Travers_VR_v275.exe",
+            "size": 1943881152,
             "count": 1
           }
         ]
       }
     },
     {
-      "name": "flipper-vr",
+      "name": "asile-chambre17",
       "description": "",
-      "url": "https://github.com/janintibo-art/flipper-vr",
-      "homepage": null,
-      "language": "Python",
+      "url": "https://github.com/janintibo-art/asile-chambre17",
+      "homepage": "https://janintibo-art.github.io/asile-chambre17/",
+      "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-14T21:24:22Z",
-      "downloads": 0,
-      "zip": "https://github.com/janintibo-art/flipper-vr/archive/refs/heads/main.zip",
-      "release": null
+      "updated": "2026-12-15T19:55:50Z",
+      "downloads": 92,
+      "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.15-930f8aa",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.15-930f8aa",
+        "date": "2026-12-15T19:55:50Z",
+        "assets": [
+          {
+            "name": "ASILE_Quest.apk",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.15-930f8aa/ASILE_Quest.apk",
+            "size": 90955405,
+            "count": 1
+          },
+          {
+            "name": "Installer_ASILE_PC_Ecran.exe",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.15-930f8aa/Installer_ASILE_PC_Ecran.exe",
+            "size": 40193612,
+            "count": 1
+          },
+          {
+            "name": "Installer_ASILE_PC_VR.exe",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.15-930f8aa/Installer_ASILE_PC_VR.exe",
+            "size": 40193796,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "nova-strike",
+      "description": "",
+      "url": "https://github.com/janintibo-art/nova-strike",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-15T19:33:09Z",
+      "downloads": 3,
+      "zip": "https://github.com/janintibo-art/nova-strike/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "dernier",
+        "url": "https://github.com/janintibo-art/nova-strike/releases/tag/dernier",
+        "date": "2026-12-15T19:33:09Z",
+        "assets": [
+          {
+            "name": "NovaStrike.apk",
+            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike.apk",
+            "size": 33115183,
+            "count": 1
+          },
+          {
+            "name": "NovaStrike_Quest.apk",
+            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Quest.apk",
+            "size": 87539259,
+            "count": 1
+          },
+          {
+            "name": "NovaStrike_Windows.zip",
+            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Windows.zip",
+            "size": 42895741,
+            "count": 1
+          }
+        ]
+      }
     },
     {
       "name": "aether",
@@ -538,7 +576,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:23:25Z",
-      "downloads": 1,
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/drm16-android/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-ae51b52",
@@ -549,7 +587,7 @@
             "name": "DRM16-installeur-windows.zip",
             "url": "https://github.com/janintibo-art/drm16-android/releases/download/v2026.12.08-ae51b52/DRM16-installeur-windows.zip",
             "size": 7088964,
-            "count": 1
+            "count": 2
           }
         ]
       }
