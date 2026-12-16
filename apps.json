@@ -1757,6 +1757,83 @@
     "captures/parallaxe-4.webp",
     "captures/parallaxe-5.webp"
    ]
+  },
+  "nova-strike": {
+   "t": "Nova Strike",
+   "cat": "Jeux",
+   "plat": [
+    "Windows",
+    "Android",
+    "Meta Quest 3"
+   ],
+   "tag": "Shoot'em up spatial en 3D, sur PC, téléphone et en VR.",
+   "desc": "Pilote un chasseur à travers les galaxies et détruis des vagues d'ennemis, des créatures et un vaisseau amiral, jusqu'au boss final Oméga. Fais monter ton arme avec les bonus, déclenche le super tir quand la jauge est pleine, esquive d'un tonneau et choisis ton arme spéciale (laser, bombe, drones, miroir). Entre deux galaxies, plonge dans un trou de ver façon grand huit. Il y a aussi un mode course. Jouable au clavier ou à la manette sur PC, au doigt sur téléphone, et en réalité virtuelle avec un mode Confort et un mode Extrême.",
+   "feat": [
+    "Vagues d'ennemis, boss et vaisseau amiral",
+    "Super tir, tonneau et armes spéciales",
+    "Trou de ver, monde d'Élysion et mode course",
+    "PC, Android et VR (PC VR et Quest autonome)",
+    "Mode Confort ou Extrême en VR, vue cockpit"
+   ],
+   "img": [
+    "captures/nova-strike-1.webp",
+    "captures/nova-strike-2.webp",
+    "captures/nova-strike-3.webp",
+    "captures/nova-strike-4.webp",
+    "captures/nova-strike-5.webp",
+    "captures/nova-strike-6.webp"
+   ]
+  },
+  "flipper-vr": {
+   "t": "Flipper VR – Stellar Forge",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Windows",
+    "Meta Quest 3"
+   ],
+   "tag": "Des flippers de bar en réalité virtuelle, six tables à thème.",
+   "desc": "Approche-toi d'un vrai flipper de bar, en VR ou sur l'écran du PC. Six tables originales, chacune avec son décor, ses règles, son écran à points et ses sons : Stellar Forge (l'espace), L'Or du Kraken (les pirates), Neon Circuit, Sakura Strike (manga), Machu Picchu et Pixel Quest (arcade rétro). Rampes, bumpers, trous LOCK, multibille, jackpots et extra balls, avec une physique fine des billes. En VR, les battes se jouent aux gâchettes et le lanceur au bouton A.",
+   "feat": [
+    "6 tables à thème (d'autres arrivent)",
+    "Multibille, jackpots, rampes et extra balls",
+    "Écran à points couleur et sons propres à chaque table",
+    "Quest 3 autonome, PC VR et version PC classique",
+    "Installateur Windows"
+   ],
+   "img": [
+    "captures/flipper-vr-1.webp",
+    "captures/flipper-vr-2.webp",
+    "captures/flipper-vr-3.webp",
+    "captures/flipper-vr-4.webp",
+    "captures/flipper-vr-5.webp",
+    "captures/flipper-vr-6.webp",
+    "captures/flipper-vr-7.webp"
+   ]
+  },
+  "operation-ni-vu-ni-connu": {
+   "t": "Opération : Ni vu, ni connu !",
+   "cat": "Jeux",
+   "plat": [
+    "Windows"
+   ],
+   "tag": "Aventure d'espionnage burlesque en 1944, sur PC et PC VR.",
+   "desc": "1944, Stalag 47-B, un camp de prisonniers imaginaire. Tu es Julo, régisseur de théâtre, et tu rejoins un réseau secret caché sous le baraquement 6. Ruse, indices, énigmes et dialogues : déjoue la bureaucratie du sergent Kranz et de ses formulaires, sans aucun combat obligatoire. Une comédie d'infiltration à la première personne, à jouer à l'écran ou en VR avec un casque branché au PC. Le jeu en est à ses débuts : la première mission est jouable et le camp se construit petit à petit.",
+   "feat": [
+    "Comédie d'infiltration, sans combat obligatoire",
+    "Indices, carnet, énigmes et aide en trois paliers",
+    "Personnages hauts en couleur et dialogues à choix",
+    "PC au clavier, souris ou manette, et PC VR",
+    "En développement : première mission jouable"
+   ],
+   "img": [
+    "captures/operation-ni-vu-ni-connu-1.webp",
+    "captures/operation-ni-vu-ni-connu-2.webp",
+    "captures/operation-ni-vu-ni-connu-3.webp",
+    "captures/operation-ni-vu-ni-connu-4.webp",
+    "captures/operation-ni-vu-ni-connu-5.webp",
+    "captures/operation-ni-vu-ni-connu-6.webp",
+    "captures/operation-ni-vu-ni-connu-7.webp"
+   ]
   }
  }
 }
