@@ -1,21 +1,7 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-16T17:55:19.990Z",
+  "generated": "2026-12-17T00:12:56.846Z",
   "repos": [
-    {
-      "name": "operation-ni-vu-ni-connu",
-      "description": "Jeu PC et PC VR Godot",
-      "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-16T17:54:16Z",
-      "downloads": 0,
-      "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
-      "release": null
-    },
     {
       "name": "flipper-vr",
       "description": "",
@@ -25,10 +11,142 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-16T17:54:14Z",
-      "downloads": 0,
+      "updated": "2026-12-16T21:07:39Z",
+      "downloads": 6,
       "zip": "https://github.com/janintibo-art/flipper-vr/archive/refs/heads/main.zip",
-      "release": null
+      "release": {
+        "tag": "v2026.12.16-713d8ce",
+        "url": "https://github.com/janintibo-art/flipper-vr/releases/tag/v2026.12.16-713d8ce",
+        "date": "2026-12-16T21:07:39Z",
+        "assets": [
+          {
+            "name": "flipper_vr.apk",
+            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.16-713d8ce/flipper_vr.apk",
+            "size": 192260263,
+            "count": 1
+          },
+          {
+            "name": "StellarForge_Installation_0.19.exe",
+            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.16-713d8ce/StellarForge_Installation_0.19.exe",
+            "size": 261356961,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "ile-manga",
+      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
+      "url": "https://github.com/janintibo-art/ile-manga",
+      "homepage": "https://janintibo-art.github.io/ile-manga/",
+      "language": "GDScript",
+      "topics": [
+        "aventure",
+        "godot",
+        "jeu",
+        "quest3",
+        "vr"
+      ],
+      "fork": false,
+      "stars": 1,
+      "updated": "2026-12-16T20:10:09Z",
+      "downloads": 846,
+      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v277",
+        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v277",
+        "date": "2026-12-16T20:10:10Z",
+        "assets": [
+          {
+            "name": "Les_Mondes_de_Travers_Installation_v277.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v277/Les_Mondes_de_Travers_Installation_v277.exe",
+            "size": 1356163411,
+            "count": 1
+          },
+          {
+            "name": "Les_Mondes_de_Travers_PC_v277.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v277/Les_Mondes_de_Travers_PC_v277.exe",
+            "size": 1943951896,
+            "count": 1
+          },
+          {
+            "name": "Les_Mondes_de_Travers_VR_Installation_v277.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v277/Les_Mondes_de_Travers_VR_Installation_v277.exe",
+            "size": 1356163519,
+            "count": 1
+          },
+          {
+            "name": "Les_Mondes_de_Travers_VR_v277.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v277/Les_Mondes_de_Travers_VR_v277.exe",
+            "size": 1943951944,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "nova-strike",
+      "description": "",
+      "url": "https://github.com/janintibo-art/nova-strike",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-16T19:17:33Z",
+      "downloads": 3,
+      "zip": "https://github.com/janintibo-art/nova-strike/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "dernier",
+        "url": "https://github.com/janintibo-art/nova-strike/releases/tag/dernier",
+        "date": "2026-12-16T19:17:33Z",
+        "assets": [
+          {
+            "name": "NovaStrike.apk",
+            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike.apk",
+            "size": 33947086,
+            "count": 1
+          },
+          {
+            "name": "NovaStrike_Quest.apk",
+            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Quest.apk",
+            "size": 88371980,
+            "count": 1
+          },
+          {
+            "name": "NovaStrike_Windows.zip",
+            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Windows.zip",
+            "size": 43724635,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "operation-ni-vu-ni-connu",
+      "description": "Jeu PC et PC VR Godot",
+      "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-16T17:57:15Z",
+      "downloads": 1,
+      "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.16-f6fb292",
+        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.16-f6fb292",
+        "date": "2026-12-16T17:57:16Z",
+        "assets": [
+          {
+            "name": "operation_ni_vu_ni_connu.exe",
+            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.16-f6fb292/operation_ni_vu_ni_connu.exe",
+            "size": 199132792,
+            "count": 1
+          }
+        ]
+      }
     },
     {
       "name": "asile-chambre17",
@@ -63,94 +181,6 @@
             "name": "Installer_ASILE_PC_VR.exe",
             "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.16-2909c8b/Installer_ASILE_PC_VR.exe",
             "size": 40342086,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "ile-manga",
-      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
-      "url": "https://github.com/janintibo-art/ile-manga",
-      "homepage": "https://janintibo-art.github.io/ile-manga/",
-      "language": "GDScript",
-      "topics": [
-        "aventure",
-        "godot",
-        "jeu",
-        "quest3",
-        "vr"
-      ],
-      "fork": false,
-      "stars": 1,
-      "updated": "2026-12-16T11:43:52Z",
-      "downloads": 839,
-      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v276",
-        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v276",
-        "date": "2026-12-16T11:43:52Z",
-        "assets": [
-          {
-            "name": "Les_Mondes_de_Travers_Installation_v276.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v276/Les_Mondes_de_Travers_Installation_v276.exe",
-            "size": 1356153412,
-            "count": 0
-          },
-          {
-            "name": "Les_Mondes_de_Travers_PC_v276.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v276/Les_Mondes_de_Travers_PC_v276.exe",
-            "size": 1943923616,
-            "count": 1
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_Installation_v276.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v276/Les_Mondes_de_Travers_VR_Installation_v276.exe",
-            "size": 1356153717,
-            "count": 0
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_v276.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v276/Les_Mondes_de_Travers_VR_v276.exe",
-            "size": 1943923664,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "nova-strike",
-      "description": "",
-      "url": "https://github.com/janintibo-art/nova-strike",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-16T06:11:16Z",
-      "downloads": 3,
-      "zip": "https://github.com/janintibo-art/nova-strike/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "dernier",
-        "url": "https://github.com/janintibo-art/nova-strike/releases/tag/dernier",
-        "date": "2026-12-16T06:11:16Z",
-        "assets": [
-          {
-            "name": "NovaStrike.apk",
-            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike.apk",
-            "size": 33943000,
-            "count": 1
-          },
-          {
-            "name": "NovaStrike_Quest.apk",
-            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Quest.apk",
-            "size": 88369464,
-            "count": 1
-          },
-          {
-            "name": "NovaStrike_Windows.zip",
-            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Windows.zip",
-            "size": 43722155,
             "count": 1
           }
         ]
