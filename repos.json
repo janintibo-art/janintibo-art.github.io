@@ -1,7 +1,39 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-17T13:17:20.539Z",
+  "generated": "2026-12-17T22:11:06.767Z",
   "repos": [
+    {
+      "name": "flipper-vr",
+      "description": "",
+      "url": "https://github.com/janintibo-art/flipper-vr",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-17T17:35:15Z",
+      "downloads": 12,
+      "zip": "https://github.com/janintibo-art/flipper-vr/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.17-c0f9c4f",
+        "url": "https://github.com/janintibo-art/flipper-vr/releases/tag/v2026.12.17-c0f9c4f",
+        "date": "2026-12-17T17:35:15Z",
+        "assets": [
+          {
+            "name": "flipper_vr.apk",
+            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.17-c0f9c4f/flipper_vr.apk",
+            "size": 208014967,
+            "count": 0
+          },
+          {
+            "name": "StellarForge_Installation_0.24.exe",
+            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.17-c0f9c4f/StellarForge_Installation_0.24.exe",
+            "size": 291659003,
+            "count": 0
+          }
+        ]
+      }
+    },
     {
       "name": "operation-ni-vu-ni-connu",
       "description": "Jeu PC et PC VR Godot",
@@ -23,38 +55,6 @@
             "name": "operation_ni_vu_ni_connu.exe",
             "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.17-52dc2d2/operation_ni_vu_ni_connu.exe",
             "size": 232085024,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "flipper-vr",
-      "description": "",
-      "url": "https://github.com/janintibo-art/flipper-vr",
-      "homepage": null,
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-17T12:05:00Z",
-      "downloads": 8,
-      "zip": "https://github.com/janintibo-art/flipper-vr/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.17-75f452c",
-        "url": "https://github.com/janintibo-art/flipper-vr/releases/tag/v2026.12.17-75f452c",
-        "date": "2026-12-17T12:05:00Z",
-        "assets": [
-          {
-            "name": "flipper_vr.apk",
-            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.17-75f452c/flipper_vr.apk",
-            "size": 192582179,
-            "count": 1
-          },
-          {
-            "name": "StellarForge_Installation_0.21.exe",
-            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.17-75f452c/StellarForge_Installation_0.21.exe",
-            "size": 261911118,
             "count": 1
           }
         ]
