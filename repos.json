@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-19T21:26:00.489Z",
+  "generated": "2026-12-20T05:11:17.182Z",
   "repos": [
     {
       "name": "corps-interieur",
@@ -2480,7 +2480,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-10-08T16:04:10Z",
-      "downloads": 4,
+      "downloads": 5,
       "zip": "https://github.com/janintibo-art/mandala-vr/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
@@ -2491,7 +2491,7 @@
             "name": "mandala_vr.apk",
             "url": "https://github.com/janintibo-art/mandala-vr/releases/download/derniere-version/mandala_vr.apk",
             "size": 78979475,
-            "count": 4
+            "count": 5
           }
         ]
       }
