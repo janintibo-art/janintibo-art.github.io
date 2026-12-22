@@ -1,7 +1,51 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-22T06:57:19.794Z",
+  "generated": "2026-12-22T14:13:02.837Z",
   "repos": [
+    {
+      "name": "angers-anime",
+      "description": "",
+      "url": "https://github.com/janintibo-art/angers-anime",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-22T11:39:16Z",
+      "downloads": 4,
+      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
+        "date": "2026-12-22T11:39:17Z",
+        "assets": [
+          {
+            "name": "AngersAnime.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
+            "size": 70982000,
+            "count": 1
+          },
+          {
+            "name": "AngersAnime.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
+            "size": 172384672,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeQuest.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
+            "size": 125684356,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeVR.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
+            "size": 172384704,
+            "count": 1
+          }
+        ]
+      }
+    },
     {
       "name": "demineur-vr",
       "description": "",
@@ -11,10 +55,28 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-22T06:56:00Z",
-      "downloads": 0,
+      "updated": "2026-12-22T07:06:55Z",
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/demineur-vr/archive/refs/heads/main.zip",
-      "release": null
+      "release": {
+        "tag": "v2026.12.22-be348fd",
+        "url": "https://github.com/janintibo-art/demineur-vr/releases/tag/v2026.12.22-be348fd",
+        "date": "2026-12-22T07:06:55Z",
+        "assets": [
+          {
+            "name": "DemineurVR.exe",
+            "url": "https://github.com/janintibo-art/demineur-vr/releases/download/v2026.12.22-be348fd/DemineurVR.exe",
+            "size": 104876288,
+            "count": 1
+          },
+          {
+            "name": "demineur_vr.apk",
+            "url": "https://github.com/janintibo-art/demineur-vr/releases/download/v2026.12.22-be348fd/demineur_vr.apk",
+            "size": 79482454,
+            "count": 1
+          }
+        ]
+      }
     },
     {
       "name": "corps-interieur",
@@ -56,50 +118,6 @@
             "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.22-9d4bdfe/CorpsInterieurVR.exe",
             "size": 161579552,
             "count": 0
-          }
-        ]
-      }
-    },
-    {
-      "name": "angers-anime",
-      "description": "",
-      "url": "https://github.com/janintibo-art/angers-anime",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-22T06:07:43Z",
-      "downloads": 4,
-      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "derniere-version",
-        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
-        "date": "2026-12-22T06:07:44Z",
-        "assets": [
-          {
-            "name": "AngersAnime.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
-            "size": 57014785,
-            "count": 1
-          },
-          {
-            "name": "AngersAnime.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
-            "size": 157083808,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeQuest.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
-            "size": 111658865,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeVR.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
-            "size": 157083840,
-            "count": 1
           }
         ]
       }
