@@ -1,7 +1,21 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-22T06:49:32.728Z",
+  "generated": "2026-12-22T06:57:19.794Z",
   "repos": [
+    {
+      "name": "demineur-vr",
+      "description": "",
+      "url": "https://github.com/janintibo-art/demineur-vr",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-22T06:56:00Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/demineur-vr/archive/refs/heads/main.zip",
+      "release": null
+    },
     {
       "name": "corps-interieur",
       "description": "",
@@ -11,10 +25,40 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-22T06:48:10Z",
+      "updated": "2026-12-22T06:51:45Z",
       "downloads": 0,
       "zip": "https://github.com/janintibo-art/corps-interieur/archive/refs/heads/main.zip",
-      "release": null
+      "release": {
+        "tag": "v2026.12.22-9d4bdfe",
+        "url": "https://github.com/janintibo-art/corps-interieur/releases/tag/v2026.12.22-9d4bdfe",
+        "date": "2026-12-22T06:51:46Z",
+        "assets": [
+          {
+            "name": "CorpsInterieur.apk",
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.22-9d4bdfe/CorpsInterieur.apk",
+            "size": 74558451,
+            "count": 0
+          },
+          {
+            "name": "CorpsInterieur.exe",
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.22-9d4bdfe/CorpsInterieur.exe",
+            "size": 161579520,
+            "count": 0
+          },
+          {
+            "name": "CorpsInterieurVR.apk",
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.22-9d4bdfe/CorpsInterieurVR.apk",
+            "size": 130369403,
+            "count": 0
+          },
+          {
+            "name": "CorpsInterieurVR.exe",
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.22-9d4bdfe/CorpsInterieurVR.exe",
+            "size": 161579552,
+            "count": 0
+          }
+        ]
+      }
     },
     {
       "name": "angers-anime",
@@ -155,20 +199,6 @@
           }
         ]
       }
-    },
-    {
-      "name": "demineur-vr",
-      "description": "",
-      "url": "https://github.com/janintibo-art/demineur-vr",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-17T12:42:41Z",
-      "downloads": 0,
-      "zip": "https://github.com/janintibo-art/demineur-vr/archive/refs/heads/main.zip",
-      "release": null
     },
     {
       "name": "ile-manga",
