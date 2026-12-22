@@ -1886,6 +1886,32 @@
     "captures/corps-interieur-4.webp",
     "captures/corps-interieur-5.webp"
    ]
+  },
+  "demineur-vr": {
+   "t": "Démineur VR",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Windows",
+    "Meta Quest 3"
+   ],
+   "tag": "Un démineur géant où l'on casse les cases à la pioche.",
+   "desc": "Tu es debout sur un plateau de démineur géant, au-dessus d'une mer de nuages. Casse les cases d'un coup de pioche ou au marteau-piqueur, plante des drapeaux sur les mines… et gare à l'explosion en chaîne si une mine saute ! Quatre difficultés, quatre décors (crépuscule, volcan, banquise, nuit) avec leur musique, et un mode Labyrinthe où chaque passage est bouché par un mur-démineur à résoudre pour atteindre la sortie. Sur Quest 3 en autonome, en PC VR, ou à la souris sans casque.",
+   "feat": [
+    "Plateau géant : pioche, marteau-piqueur, drapeaux",
+    "Mode Labyrinthe avec murs-démineurs, jusqu'à 17×17 salles",
+    "4 difficultés, 4 décors et leurs musiques",
+    "Téléportation, mode assis et anti-nausée",
+    "Quest 3, PC VR et PC sans casque"
+   ],
+   "img": [
+    "captures/demineur-vr-1.webp",
+    "captures/demineur-vr-2.webp",
+    "captures/demineur-vr-3.webp",
+    "captures/demineur-vr-4.webp",
+    "captures/demineur-vr-5.webp",
+    "captures/demineur-vr-6.webp",
+    "captures/demineur-vr-7.webp"
+   ]
   }
  }
 }
