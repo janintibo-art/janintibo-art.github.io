@@ -1760,7 +1760,7 @@
   },
   "nova-strike": {
    "t": "Nova Strike",
-   "cat": "Jeux",
+   "cat": "Réalité virtuelle",
    "plat": [
     "Windows",
     "Android",
@@ -1812,9 +1812,10 @@
   },
   "operation-ni-vu-ni-connu": {
    "t": "Opération : Ni vu, ni connu !",
-   "cat": "Jeux",
+   "cat": "Réalité virtuelle",
    "plat": [
-    "Windows"
+    "Windows",
+    "Meta Quest 3"
    ],
    "tag": "Aventure d'espionnage burlesque en 1944, sur PC et PC VR.",
    "desc": "1944, Stalag 47-B, un camp de prisonniers imaginaire. Tu es Julo, régisseur de théâtre, et tu rejoins un réseau secret caché sous le baraquement 6. Ruse, indices, énigmes et dialogues : déjoue la bureaucratie du sergent Kranz et de ses formulaires, sans aucun combat obligatoire. Une comédie d'infiltration à la première personne, à jouer à l'écran ou en VR avec un casque branché au PC. Le jeu en est à ses débuts : la première mission est jouable et le camp se construit petit à petit.",
@@ -1822,7 +1823,7 @@
     "Comédie d'infiltration, sans combat obligatoire",
     "Indices, carnet, énigmes et aide en trois paliers",
     "Personnages hauts en couleur et dialogues à choix",
-    "PC au clavier, souris ou manette, et PC VR",
+    "PC à l'écran ou PC VR (Quest 3 par Link, SteamVR)",
     "En développement : première mission jouable"
    ],
    "img": [
@@ -1833,6 +1834,57 @@
     "captures/operation-ni-vu-ni-connu-5.webp",
     "captures/operation-ni-vu-ni-connu-6.webp",
     "captures/operation-ni-vu-ni-connu-7.webp"
+   ]
+  },
+  "angers-anime": {
+   "t": "Angers Anime",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Windows",
+    "Android",
+    "Meta Quest 3"
+   ],
+   "tag": "Le centre-ville d'Angers en 3D, style dessin animé japonais.",
+   "desc": "Balade-toi dans le vrai centre-ville d'Angers recréé en 3D façon anime : le château et ses tours rayées, la cathédrale Saint-Maurice, la place du Ralliement, le Grand Théâtre, la Maine et ses ponts, le tram. Plus de 7 500 bâtiments tirés du plan réel (OpenStreetMap), des passants, des boutiques et des intérieurs à visiter. Pour l'instant c'est la ville à explorer, le jeu viendra ensuite. Sur PC, en PC VR, sur Android et sur Quest 3, avec un niveau de qualité adapté à chaque appareil.",
+   "feat": [
+    "Le vrai plan d'Angers : château, cathédrale, Ralliement, la Maine",
+    "Style anime : aplats, contours noirs, ciel dessiné",
+    "Passants, voitures, tram, jour et nuit",
+    "Intérieurs à visiter (cathédrale, boutiques)",
+    "PC, PC VR, Android et Quest 3"
+   ],
+   "img": [
+    "captures/angers-anime-1.webp",
+    "captures/angers-anime-2.webp",
+    "captures/angers-anime-3.webp",
+    "captures/angers-anime-4.webp",
+    "captures/angers-anime-5.webp",
+    "captures/angers-anime-6.webp"
+   ]
+  },
+  "corps-interieur": {
+   "t": "Corps Intérieur",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Windows",
+    "Android",
+    "Meta Quest 3"
+   ],
+   "tag": "Atlas 3D du corps humain, à l'écran et en VR.",
+   "desc": "Une encyclopédie interactive du corps humain en français. Affiche la peau, les muscles, le squelette, les organes ou les vaisseaux, retire les couches une à une, coupe le corps en tranches et tourne autour en 3D. 577 fiches dont les 206 os du squelette, plus de 550 modèles anatomiques détaillés (BodyParts3D), une recherche, des favoris et un quiz 3D. Sur PC, Android, PC VR et Quest 3. Outil de découverte, pas un outil médical.",
+   "feat": [
+    "Peau, muscles, squelette, organes, vaisseaux",
+    "577 fiches, dont les 206 os",
+    "Couches, coupes, vues face, dos et profil",
+    "Recherche, favoris et quiz 3D",
+    "PC, Android, PC VR et Quest 3"
+   ],
+   "img": [
+    "captures/corps-interieur-1.webp",
+    "captures/corps-interieur-2.webp",
+    "captures/corps-interieur-3.webp",
+    "captures/corps-interieur-4.webp",
+    "captures/corps-interieur-5.webp"
    ]
   }
  }
