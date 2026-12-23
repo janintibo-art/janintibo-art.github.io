@@ -1,17 +1,55 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-23T20:39:54.317Z",
+  "generated": "2026-12-23T23:05:28.088Z",
   "repos": [
     {
-      "name": "angers-anime",
+      "name": "asile-chambre17",
       "description": "",
-      "url": "https://github.com/janintibo-art/angers-anime",
-      "homepage": null,
+      "url": "https://github.com/janintibo-art/asile-chambre17",
+      "homepage": "https://janintibo-art.github.io/asile-chambre17/",
       "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-23T19:28:43Z",
+      "updated": "2026-12-23T22:19:11Z",
+      "downloads": 130,
+      "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.23-f7cd21e",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.23-f7cd21e",
+        "date": "2026-12-23T22:19:11Z",
+        "assets": [
+          {
+            "name": "ASILE_Quest.apk",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.23-f7cd21e/ASILE_Quest.apk",
+            "size": 91629412,
+            "count": 1
+          },
+          {
+            "name": "Installer_ASILE_PC_Ecran.exe",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.23-f7cd21e/Installer_ASILE_PC_Ecran.exe",
+            "size": 40850826,
+            "count": 1
+          },
+          {
+            "name": "Installer_ASILE_PC_VR.exe",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.23-f7cd21e/Installer_ASILE_PC_VR.exe",
+            "size": 40851764,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "angers-anime",
+      "description": "",
+      "url": "https://github.com/janintibo-art/angers-anime",
+      "homepage": "https://janintibo-art.github.io/angers-anime/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-23T22:16:54Z",
       "downloads": 4,
       "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
       "release": {
@@ -42,6 +80,64 @@
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
             "size": 381295336,
             "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "flipper-vr",
+      "description": "",
+      "url": "https://github.com/janintibo-art/flipper-vr",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-23T22:10:03Z",
+      "downloads": 16,
+      "zip": "https://github.com/janintibo-art/flipper-vr/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.23-63680fa",
+        "url": "https://github.com/janintibo-art/flipper-vr/releases/tag/v2026.12.23-63680fa",
+        "date": "2026-12-23T22:10:04Z",
+        "assets": [
+          {
+            "name": "flipper_vr.apk",
+            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.23-63680fa/flipper_vr.apk",
+            "size": 273309661,
+            "count": 1
+          },
+          {
+            "name": "StellarForge_Installation_0.25.exe",
+            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.23-63680fa/StellarForge_Installation_0.25.exe",
+            "size": 421598647,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "operation-ni-vu-ni-connu",
+      "description": "Jeu PC et PC VR Godot",
+      "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-23T21:48:28Z",
+      "downloads": 6,
+      "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.23-9d9a0ad",
+        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.23-9d9a0ad",
+        "date": "2026-12-23T21:48:29Z",
+        "assets": [
+          {
+            "name": "operation_ni_vu_ni_connu.exe",
+            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.23-9d9a0ad/operation_ni_vu_ni_connu.exe",
+            "size": 251967568,
+            "count": 2
           }
         ]
       }
@@ -117,102 +213,6 @@
             "name": "CorpsInterieurVR.exe",
             "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.22-9d4bdfe/CorpsInterieurVR.exe",
             "size": 161579552,
-            "count": 0
-          }
-        ]
-      }
-    },
-    {
-      "name": "operation-ni-vu-ni-connu",
-      "description": "Jeu PC et PC VR Godot",
-      "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-18T05:41:10Z",
-      "downloads": 4,
-      "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.18-c0fe029",
-        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.18-c0fe029",
-        "date": "2026-12-18T05:41:10Z",
-        "assets": [
-          {
-            "name": "operation_ni_vu_ni_connu.exe",
-            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.18-c0fe029/operation_ni_vu_ni_connu.exe",
-            "size": 236014752,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "asile-chambre17",
-      "description": "",
-      "url": "https://github.com/janintibo-art/asile-chambre17",
-      "homepage": "https://janintibo-art.github.io/asile-chambre17/",
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-18T05:13:12Z",
-      "downloads": 127,
-      "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.17-a62163e",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.17-a62163e",
-        "date": "2026-12-17T22:48:39Z",
-        "assets": [
-          {
-            "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.17-a62163e/ASILE_Quest.apk",
-            "size": 91498041,
-            "count": 1
-          },
-          {
-            "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.17-a62163e/Installer_ASILE_PC_Ecran.exe",
-            "size": 40723533,
-            "count": 1
-          },
-          {
-            "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.17-a62163e/Installer_ASILE_PC_VR.exe",
-            "size": 40719939,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "flipper-vr",
-      "description": "",
-      "url": "https://github.com/janintibo-art/flipper-vr",
-      "homepage": null,
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-17T17:35:15Z",
-      "downloads": 12,
-      "zip": "https://github.com/janintibo-art/flipper-vr/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.17-c0f9c4f",
-        "url": "https://github.com/janintibo-art/flipper-vr/releases/tag/v2026.12.17-c0f9c4f",
-        "date": "2026-12-17T17:35:15Z",
-        "assets": [
-          {
-            "name": "flipper_vr.apk",
-            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.17-c0f9c4f/flipper_vr.apk",
-            "size": 208014967,
-            "count": 0
-          },
-          {
-            "name": "StellarForge_Installation_0.24.exe",
-            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.17-c0f9c4f/StellarForge_Installation_0.24.exe",
-            "size": 291659003,
             "count": 0
           }
         ]
