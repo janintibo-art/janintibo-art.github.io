@@ -1,46 +1,46 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-23T13:57:17.085Z",
+  "generated": "2026-12-23T20:39:54.317Z",
   "repos": [
     {
       "name": "angers-anime",
       "description": "",
       "url": "https://github.com/janintibo-art/angers-anime",
       "homepage": null,
-      "language": "Python",
+      "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-23T11:18:08Z",
+      "updated": "2026-12-23T19:28:43Z",
       "downloads": 4,
       "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
         "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
-        "date": "2026-12-23T11:18:09Z",
+        "date": "2026-12-23T19:28:44Z",
         "assets": [
           {
             "name": "AngersAnime.apk",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
-            "size": 232901434,
+            "size": 269891152,
             "count": 1
           },
           {
             "name": "AngersAnime.exe",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
-            "size": 342641904,
+            "size": 381295288,
             "count": 1
           },
           {
             "name": "AngersAnimeQuest.apk",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
-            "size": 279209070,
+            "size": 308066728,
             "count": 1
           },
           {
             "name": "AngersAnimeVR.exe",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
-            "size": 342641952,
+            "size": 381295336,
             "count": 1
           }
         ]
@@ -1818,7 +1818,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:01:01Z",
-      "downloads": 4,
+      "downloads": 6,
       "zip": "https://github.com/janintibo-art/ZoomLoupe/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-b52233f",
@@ -1829,7 +1829,7 @@
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/ZoomLoupe/releases/download/v2026.12.08-b52233f/app-debug.apk",
             "size": 33363,
-            "count": 4
+            "count": 6
           }
         ]
       }
