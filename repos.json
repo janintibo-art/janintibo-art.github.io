@@ -1,7 +1,77 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-24T14:05:15.596Z",
+  "generated": "2026-12-24T23:01:11.862Z",
   "repos": [
+    {
+      "name": "ia-manager",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ia-manager",
+      "homepage": "https://janintibo-art.github.io/ia-manager/",
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-24T22:06:50Z",
+      "downloads": 183,
+      "zip": "https://github.com/janintibo-art/ia-manager/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v1.0.194",
+        "url": "https://github.com/janintibo-art/ia-manager/releases/tag/v1.0.194",
+        "date": "2026-12-24T22:06:50Z",
+        "assets": [
+          {
+            "name": "ia_manager.exe",
+            "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.194/ia_manager.exe",
+            "size": 44438782,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "angers-anime",
+      "description": "",
+      "url": "https://github.com/janintibo-art/angers-anime",
+      "homepage": "https://janintibo-art.github.io/angers-anime/",
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-24T20:11:33Z",
+      "downloads": 4,
+      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
+        "date": "2026-12-24T20:11:33Z",
+        "assets": [
+          {
+            "name": "AngersAnime.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
+            "size": 461645067,
+            "count": 1
+          },
+          {
+            "name": "AngersAnime.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
+            "size": 583526216,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeQuest.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
+            "size": 500611071,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeVR.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
+            "size": 583526264,
+            "count": 1
+          }
+        ]
+      }
+    },
     {
       "name": "asile-chambre17",
       "description": "",
@@ -11,57 +81,31 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-24T14:02:20Z",
-      "downloads": 152,
+      "updated": "2026-12-24T18:56:27Z",
+      "downloads": 167,
       "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.24-663b193",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.24-663b193",
-        "date": "2026-12-24T14:02:20Z",
+        "tag": "v2026.12.24-0dd79d9",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.24-0dd79d9",
+        "date": "2026-12-24T18:56:27Z",
         "assets": [
           {
             "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-663b193/ASILE_Quest.apk",
-            "size": 103744439,
-            "count": 0
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-0dd79d9/ASILE_Quest.apk",
+            "size": 114130609,
+            "count": 1
           },
           {
             "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-663b193/Installer_ASILE_PC_Ecran.exe",
-            "size": 50077317,
-            "count": 0
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-0dd79d9/Installer_ASILE_PC_Ecran.exe",
+            "size": 60433982,
+            "count": 1
           },
           {
             "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-663b193/Installer_ASILE_PC_VR.exe",
-            "size": 50075347,
-            "count": 0
-          }
-        ]
-      }
-    },
-    {
-      "name": "tibo-narvalo",
-      "description": "",
-      "url": "https://github.com/janintibo-art/tibo-narvalo",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-24T13:58:58Z",
-      "downloads": 10,
-      "zip": "https://github.com/janintibo-art/tibo-narvalo/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.24-b317f55",
-        "url": "https://github.com/janintibo-art/tibo-narvalo/releases/tag/v2026.12.24-b317f55",
-        "date": "2026-12-24T13:58:59Z",
-        "assets": [
-          {
-            "name": "tibo-narvalo.apk",
-            "url": "https://github.com/janintibo-art/tibo-narvalo/releases/download/v2026.12.24-b317f55/tibo-narvalo.apk",
-            "size": 122951057,
-            "count": 0
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-0dd79d9/Installer_ASILE_PC_VR.exe",
+            "size": 60433518,
+            "count": 1
           }
         ]
       }
@@ -81,36 +125,36 @@
       ],
       "fork": false,
       "stars": 1,
-      "updated": "2026-12-24T13:37:46Z",
-      "downloads": 853,
+      "updated": "2026-12-24T18:14:28Z",
+      "downloads": 857,
       "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v279",
-        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v279",
-        "date": "2026-12-24T13:37:46Z",
+        "tag": "v280",
+        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v280",
+        "date": "2026-12-24T18:14:29Z",
         "assets": [
           {
-            "name": "Les_Mondes_de_Travers_Installation_v279.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v279/Les_Mondes_de_Travers_Installation_v279.exe",
-            "size": 1356201509,
+            "name": "Les_Mondes_de_Travers_Installation_v280.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v280/Les_Mondes_de_Travers_Installation_v280.exe",
+            "size": 1356216283,
             "count": 0
           },
           {
-            "name": "Les_Mondes_de_Travers_PC_v279.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v279/Les_Mondes_de_Travers_PC_v279.exe",
-            "size": 1944026160,
+            "name": "Les_Mondes_de_Travers_PC_v280.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v280/Les_Mondes_de_Travers_PC_v280.exe",
+            "size": 1944026544,
             "count": 1
           },
           {
-            "name": "Les_Mondes_de_Travers_VR_Installation_v279.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v279/Les_Mondes_de_Travers_VR_Installation_v279.exe",
-            "size": 1356201959,
+            "name": "Les_Mondes_de_Travers_VR_Installation_v280.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v280/Les_Mondes_de_Travers_VR_Installation_v280.exe",
+            "size": 1356216388,
             "count": 1
           },
           {
-            "name": "Les_Mondes_de_Travers_VR_v279.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v279/Les_Mondes_de_Travers_VR_v279.exe",
-            "size": 1944026208,
+            "name": "Les_Mondes_de_Travers_VR_v280.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v280/Les_Mondes_de_Travers_VR_v280.exe",
+            "size": 1944026592,
             "count": 1
           }
         ]
@@ -125,18 +169,18 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-24T13:06:24Z",
-      "downloads": 14,
+      "updated": "2026-12-24T17:16:37Z",
+      "downloads": 15,
       "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.24-fe14404",
-        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.24-fe14404",
-        "date": "2026-12-24T13:06:24Z",
+        "tag": "v2026.12.24-ed141f1",
+        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.24-ed141f1",
+        "date": "2026-12-24T17:16:37Z",
         "assets": [
           {
             "name": "operation_ni_vu_ni_connu.exe",
-            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.24-fe14404/operation_ni_vu_ni_connu.exe",
-            "size": 283256496,
+            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.24-ed141f1/operation_ni_vu_ni_connu.exe",
+            "size": 283284656,
             "count": 1
           }
         ]
@@ -151,100 +195,30 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-24T12:54:47Z",
+      "updated": "2026-12-24T16:32:01Z",
       "downloads": 3,
       "zip": "https://github.com/janintibo-art/nova-strike/archive/refs/heads/main.zip",
       "release": {
         "tag": "dernier",
         "url": "https://github.com/janintibo-art/nova-strike/releases/tag/dernier",
-        "date": "2026-12-24T12:54:48Z",
+        "date": "2026-12-24T16:32:01Z",
         "assets": [
           {
             "name": "NovaStrike.apk",
             "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike.apk",
-            "size": 46788953,
+            "size": 77892269,
             "count": 1
           },
           {
             "name": "NovaStrike_Quest.apk",
             "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Quest.apk",
-            "size": 101221067,
+            "size": 132334951,
             "count": 1
           },
           {
             "name": "NovaStrike_Windows.zip",
             "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Windows.zip",
-            "size": 56531198,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "angers-anime",
-      "description": "",
-      "url": "https://github.com/janintibo-art/angers-anime",
-      "homepage": "https://janintibo-art.github.io/angers-anime/",
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-24T12:37:16Z",
-      "downloads": 4,
-      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "derniere-version",
-        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
-        "date": "2026-12-24T12:37:16Z",
-        "assets": [
-          {
-            "name": "AngersAnime.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
-            "size": 383615463,
-            "count": 1
-          },
-          {
-            "name": "AngersAnime.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
-            "size": 499411168,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeQuest.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
-            "size": 421272215,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeVR.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
-            "size": 499411216,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "ia-manager",
-      "description": "",
-      "url": "https://github.com/janintibo-art/ia-manager",
-      "homepage": "https://janintibo-art.github.io/ia-manager/",
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-24T12:35:46Z",
-      "downloads": 180,
-      "zip": "https://github.com/janintibo-art/ia-manager/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v1.0.190",
-        "url": "https://github.com/janintibo-art/ia-manager/releases/tag/v1.0.190",
-        "date": "2026-12-24T03:47:41Z",
-        "assets": [
-          {
-            "name": "ia_manager.exe",
-            "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.190/ia_manager.exe",
-            "size": 44216013,
+            "size": 87540260,
             "count": 1
           }
         ]
@@ -259,7 +233,7 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-24T12:08:05Z",
+      "updated": "2026-12-24T16:27:01Z",
       "downloads": 4,
       "zip": "https://github.com/janintibo-art/demineur-vr/archive/refs/heads/main.zip",
       "release": {
@@ -277,6 +251,70 @@
             "name": "demineur_vr.apk",
             "url": "https://github.com/janintibo-art/demineur-vr/releases/download/v2026.12.22-be348fd/demineur_vr.apk",
             "size": 79482454,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "jeu-vr-tir",
+      "description": "",
+      "url": "https://github.com/janintibo-art/jeu-vr-tir",
+      "homepage": "https://janintibo-art.github.io/jeu-vr-tir/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-24T14:52:12Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/jeu-vr-tir/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/tag/derniere-version",
+        "date": "2026-12-07T17:58:03Z",
+        "assets": [
+          {
+            "name": "Installer_CHARNIER.exe",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/Installer_CHARNIER.exe",
+            "size": 60158417,
+            "count": 0
+          },
+          {
+            "name": "jeu_vr_tir.exe",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir.exe",
+            "size": 158767896,
+            "count": 0
+          },
+          {
+            "name": "jeu_vr_tir_quest3.apk",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir_quest3.apk",
+            "size": 123757565,
+            "count": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "tibo-narvalo",
+      "description": "",
+      "url": "https://github.com/janintibo-art/tibo-narvalo",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-24T13:58:58Z",
+      "downloads": 13,
+      "zip": "https://github.com/janintibo-art/tibo-narvalo/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.24-b317f55",
+        "url": "https://github.com/janintibo-art/tibo-narvalo/releases/tag/v2026.12.24-b317f55",
+        "date": "2026-12-24T13:58:59Z",
+        "assets": [
+          {
+            "name": "tibo-narvalo.apk",
+            "url": "https://github.com/janintibo-art/tibo-narvalo/releases/download/v2026.12.24-b317f55/tibo-narvalo.apk",
+            "size": 122951057,
             "count": 1
           }
         ]
@@ -725,44 +763,6 @@
             "name": "rapport_tests.txt",
             "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/rapport_tests.txt",
             "size": 1637,
-            "count": 0
-          }
-        ]
-      }
-    },
-    {
-      "name": "jeu-vr-tir",
-      "description": "",
-      "url": "https://github.com/janintibo-art/jeu-vr-tir",
-      "homepage": "https://janintibo-art.github.io/jeu-vr-tir/",
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-08T21:49:17Z",
-      "downloads": 0,
-      "zip": "https://github.com/janintibo-art/jeu-vr-tir/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "derniere-version",
-        "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/tag/derniere-version",
-        "date": "2026-12-07T17:58:03Z",
-        "assets": [
-          {
-            "name": "Installer_CHARNIER.exe",
-            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/Installer_CHARNIER.exe",
-            "size": 53523422,
-            "count": 0
-          },
-          {
-            "name": "jeu_vr_tir.exe",
-            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir.exe",
-            "size": 148229584,
-            "count": 0
-          },
-          {
-            "name": "jeu_vr_tir_quest3.apk",
-            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir_quest3.apk",
-            "size": 116433914,
             "count": 0
           }
         ]
