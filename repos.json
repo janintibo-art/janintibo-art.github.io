@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-23T23:05:28.088Z",
+  "generated": "2026-12-24T06:15:37.894Z",
   "repos": [
     {
       "name": "asile-chambre17",
@@ -11,30 +11,30 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-23T22:19:11Z",
-      "downloads": 130,
+      "updated": "2026-12-24T05:53:44Z",
+      "downloads": 140,
       "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.23-f7cd21e",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.23-f7cd21e",
-        "date": "2026-12-23T22:19:11Z",
+        "tag": "v2026.12.24-e74aef1",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.24-e74aef1",
+        "date": "2026-12-24T05:53:45Z",
         "assets": [
           {
             "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.23-f7cd21e/ASILE_Quest.apk",
-            "size": 91629412,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-e74aef1/ASILE_Quest.apk",
+            "size": 98381011,
             "count": 1
           },
           {
             "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.23-f7cd21e/Installer_ASILE_PC_Ecran.exe",
-            "size": 40850826,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-e74aef1/Installer_ASILE_PC_Ecran.exe",
+            "size": 46846241,
             "count": 1
           },
           {
             "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.23-f7cd21e/Installer_ASILE_PC_VR.exe",
-            "size": 40851764,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-e74aef1/Installer_ASILE_PC_VR.exe",
+            "size": 46846478,
             "count": 1
           }
         ]
@@ -45,72 +45,40 @@
       "description": "",
       "url": "https://github.com/janintibo-art/angers-anime",
       "homepage": "https://janintibo-art.github.io/angers-anime/",
-      "language": "GDScript",
+      "language": "Python",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-23T22:16:54Z",
+      "updated": "2026-12-24T05:47:12Z",
       "downloads": 4,
       "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
         "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
-        "date": "2026-12-23T19:28:44Z",
+        "date": "2026-12-24T05:47:12Z",
         "assets": [
           {
             "name": "AngersAnime.apk",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
-            "size": 269891152,
+            "size": 319388639,
             "count": 1
           },
           {
             "name": "AngersAnime.exe",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
-            "size": 381295288,
+            "size": 432230192,
             "count": 1
           },
           {
             "name": "AngersAnimeQuest.apk",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
-            "size": 308066728,
+            "size": 356661903,
             "count": 1
           },
           {
             "name": "AngersAnimeVR.exe",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
-            "size": 381295336,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "flipper-vr",
-      "description": "",
-      "url": "https://github.com/janintibo-art/flipper-vr",
-      "homepage": null,
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-23T22:10:03Z",
-      "downloads": 16,
-      "zip": "https://github.com/janintibo-art/flipper-vr/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.23-63680fa",
-        "url": "https://github.com/janintibo-art/flipper-vr/releases/tag/v2026.12.23-63680fa",
-        "date": "2026-12-23T22:10:04Z",
-        "assets": [
-          {
-            "name": "flipper_vr.apk",
-            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.23-63680fa/flipper_vr.apk",
-            "size": 273309661,
-            "count": 1
-          },
-          {
-            "name": "StellarForge_Installation_0.25.exe",
-            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.23-63680fa/StellarForge_Installation_0.25.exe",
-            "size": 421598647,
+            "size": 432230224,
             "count": 1
           }
         ]
@@ -125,19 +93,77 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-23T21:48:28Z",
-      "downloads": 6,
+      "updated": "2026-12-24T05:42:14Z",
+      "downloads": 9,
       "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.23-9d9a0ad",
-        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.23-9d9a0ad",
-        "date": "2026-12-23T21:48:29Z",
+        "tag": "v2026.12.24-e7c2ef3",
+        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.24-e7c2ef3",
+        "date": "2026-12-24T05:42:15Z",
         "assets": [
           {
             "name": "operation_ni_vu_ni_connu.exe",
-            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.23-9d9a0ad/operation_ni_vu_ni_connu.exe",
-            "size": 251967568,
+            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.24-e7c2ef3/operation_ni_vu_ni_connu.exe",
+            "size": 278277064,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "ia-manager",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ia-manager",
+      "homepage": "https://janintibo-art.github.io/ia-manager/",
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-24T03:47:41Z",
+      "downloads": 180,
+      "zip": "https://github.com/janintibo-art/ia-manager/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v1.0.190",
+        "url": "https://github.com/janintibo-art/ia-manager/releases/tag/v1.0.190",
+        "date": "2026-12-24T03:47:41Z",
+        "assets": [
+          {
+            "name": "ia_manager.exe",
+            "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.190/ia_manager.exe",
+            "size": 44216013,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "flipper-vr",
+      "description": "",
+      "url": "https://github.com/janintibo-art/flipper-vr",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-24T00:49:56Z",
+      "downloads": 19,
+      "zip": "https://github.com/janintibo-art/flipper-vr/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.24-44001e4",
+        "url": "https://github.com/janintibo-art/flipper-vr/releases/tag/v2026.12.24-44001e4",
+        "date": "2026-12-24T00:49:57Z",
+        "assets": [
+          {
+            "name": "flipper_vr.apk",
+            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.24-44001e4/flipper_vr.apk",
+            "size": 286086412,
             "count": 2
+          },
+          {
+            "name": "StellarForge_Installation_0.26.exe",
+            "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.24-44001e4/StellarForge_Installation_0.26.exe",
+            "size": 446347860,
+            "count": 1
           }
         ]
       }
@@ -184,7 +210,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-22T06:51:45Z",
-      "downloads": 0,
+      "downloads": 1,
       "zip": "https://github.com/janintibo-art/corps-interieur/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.22-9d4bdfe",
@@ -207,7 +233,7 @@
             "name": "CorpsInterieurVR.apk",
             "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.22-9d4bdfe/CorpsInterieurVR.apk",
             "size": 130369403,
-            "count": 0
+            "count": 1
           },
           {
             "name": "CorpsInterieurVR.exe",
@@ -316,7 +342,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-11T15:35:27Z",
-      "downloads": 2,
+      "downloads": 3,
       "zip": "https://github.com/janintibo-art/aether/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.11-1dfd4f1",
@@ -327,7 +353,7 @@
             "name": "AETHER_Quest3.apk",
             "url": "https://github.com/janintibo-art/aether/releases/download/v2026.12.11-1dfd4f1/AETHER_Quest3.apk",
             "size": 89968435,
-            "count": 1
+            "count": 2
           },
           {
             "name": "AETHER_Setup.exe",
@@ -348,7 +374,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-11T07:38:37Z",
-      "downloads": 1,
+      "downloads": 2,
       "zip": "https://github.com/janintibo-art/jeux-societe-vr/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere",
@@ -359,7 +385,7 @@
             "name": "salon_des_jeux.apk",
             "url": "https://github.com/janintibo-art/jeux-societe-vr/releases/download/derniere/salon_des_jeux.apk",
             "size": 83672786,
-            "count": 1
+            "count": 2
           }
         ]
       }
@@ -374,7 +400,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-11T07:34:25Z",
-      "downloads": 3,
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/ile-farfelu/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
@@ -385,7 +411,7 @@
             "name": "IleFarfelue.apk",
             "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue.apk",
             "size": 75275732,
-            "count": 1
+            "count": 2
           },
           {
             "name": "IleFarfelue_PC.zip",
@@ -542,7 +568,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-10T12:30:02Z",
-      "downloads": 0,
+      "downloads": 1,
       "zip": "https://github.com/janintibo-art/parallaxe/archive/refs/heads/main.zip",
       "release": {
         "tag": "build-7",
@@ -667,7 +693,7 @@
             "name": "parallaxe_quest3.apk",
             "url": "https://github.com/janintibo-art/parallaxe/releases/download/build-7/parallaxe_quest3.apk",
             "size": 67517583,
-            "count": 0
+            "count": 1
           },
           {
             "name": "rapport_tests.txt",
@@ -1064,7 +1090,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:07:25Z",
-      "downloads": 5,
+      "downloads": 6,
       "zip": "https://github.com/janintibo-art/tibo-narvalo/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-2929ad3",
@@ -1075,7 +1101,7 @@
             "name": "tibo-narvalo.apk",
             "url": "https://github.com/janintibo-art/tibo-narvalo/releases/download/v2026.12.08-2929ad3/tibo-narvalo.apk",
             "size": 174803252,
-            "count": 5
+            "count": 6
           }
         ]
       }
@@ -1534,7 +1560,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:02:43Z",
-      "downloads": 3,
+      "downloads": 4,
       "zip": "https://github.com/janintibo-art/emulateur-quest-3/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-aafaeb8",
@@ -1545,7 +1571,7 @@
             "name": "emulateur_quest_3_v3.apk",
             "url": "https://github.com/janintibo-art/emulateur-quest-3/releases/download/v2026.12.08-aafaeb8/emulateur_quest_3_v3.apk",
             "size": 28267377,
-            "count": 3
+            "count": 4
           }
         ]
       }
@@ -2545,32 +2571,6 @@
             "name": "hz_studio_windows.zip",
             "url": "https://github.com/janintibo-art/hz-studio/releases/download/v12/hz_studio_windows.zip",
             "size": 80202444,
-            "count": 0
-          }
-        ]
-      }
-    },
-    {
-      "name": "ia-manager",
-      "description": "",
-      "url": "https://github.com/janintibo-art/ia-manager",
-      "homepage": "https://janintibo-art.github.io/ia-manager/",
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-10-11T13:52:28Z",
-      "downloads": 13,
-      "zip": "https://github.com/janintibo-art/ia-manager/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v1.0.189",
-        "url": "https://github.com/janintibo-art/ia-manager/releases/tag/v1.0.189",
-        "date": "2026-10-11T13:52:28Z",
-        "assets": [
-          {
-            "name": "ia_manager.exe",
-            "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.189/ia_manager.exe",
-            "size": 44157030,
             "count": 0
           }
         ]
