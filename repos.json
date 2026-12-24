@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-24T06:15:37.894Z",
+  "generated": "2026-12-24T14:05:15.596Z",
   "repos": [
     {
       "name": "asile-chambre17",
@@ -11,74 +11,106 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-24T05:53:44Z",
-      "downloads": 140,
+      "updated": "2026-12-24T14:02:20Z",
+      "downloads": 152,
       "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.24-e74aef1",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.24-e74aef1",
-        "date": "2026-12-24T05:53:45Z",
+        "tag": "v2026.12.24-663b193",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.24-663b193",
+        "date": "2026-12-24T14:02:20Z",
         "assets": [
           {
             "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-e74aef1/ASILE_Quest.apk",
-            "size": 98381011,
-            "count": 1
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-663b193/ASILE_Quest.apk",
+            "size": 103744439,
+            "count": 0
           },
           {
             "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-e74aef1/Installer_ASILE_PC_Ecran.exe",
-            "size": 46846241,
-            "count": 1
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-663b193/Installer_ASILE_PC_Ecran.exe",
+            "size": 50077317,
+            "count": 0
           },
           {
             "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-e74aef1/Installer_ASILE_PC_VR.exe",
-            "size": 46846478,
-            "count": 1
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.24-663b193/Installer_ASILE_PC_VR.exe",
+            "size": 50075347,
+            "count": 0
           }
         ]
       }
     },
     {
-      "name": "angers-anime",
+      "name": "tibo-narvalo",
       "description": "",
-      "url": "https://github.com/janintibo-art/angers-anime",
-      "homepage": "https://janintibo-art.github.io/angers-anime/",
-      "language": "Python",
+      "url": "https://github.com/janintibo-art/tibo-narvalo",
+      "homepage": null,
+      "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-24T05:47:12Z",
-      "downloads": 4,
-      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
+      "updated": "2026-12-24T13:58:58Z",
+      "downloads": 10,
+      "zip": "https://github.com/janintibo-art/tibo-narvalo/archive/refs/heads/main.zip",
       "release": {
-        "tag": "derniere-version",
-        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
-        "date": "2026-12-24T05:47:12Z",
+        "tag": "v2026.12.24-b317f55",
+        "url": "https://github.com/janintibo-art/tibo-narvalo/releases/tag/v2026.12.24-b317f55",
+        "date": "2026-12-24T13:58:59Z",
         "assets": [
           {
-            "name": "AngersAnime.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
-            "size": 319388639,
+            "name": "tibo-narvalo.apk",
+            "url": "https://github.com/janintibo-art/tibo-narvalo/releases/download/v2026.12.24-b317f55/tibo-narvalo.apk",
+            "size": 122951057,
+            "count": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "ile-manga",
+      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
+      "url": "https://github.com/janintibo-art/ile-manga",
+      "homepage": "https://janintibo-art.github.io/ile-manga/",
+      "language": "GDScript",
+      "topics": [
+        "aventure",
+        "godot",
+        "jeu",
+        "quest3",
+        "vr"
+      ],
+      "fork": false,
+      "stars": 1,
+      "updated": "2026-12-24T13:37:46Z",
+      "downloads": 853,
+      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v279",
+        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v279",
+        "date": "2026-12-24T13:37:46Z",
+        "assets": [
+          {
+            "name": "Les_Mondes_de_Travers_Installation_v279.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v279/Les_Mondes_de_Travers_Installation_v279.exe",
+            "size": 1356201509,
+            "count": 0
+          },
+          {
+            "name": "Les_Mondes_de_Travers_PC_v279.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v279/Les_Mondes_de_Travers_PC_v279.exe",
+            "size": 1944026160,
             "count": 1
           },
           {
-            "name": "AngersAnime.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
-            "size": 432230192,
+            "name": "Les_Mondes_de_Travers_VR_Installation_v279.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v279/Les_Mondes_de_Travers_VR_Installation_v279.exe",
+            "size": 1356201959,
             "count": 1
           },
           {
-            "name": "AngersAnimeQuest.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
-            "size": 356661903,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeVR.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
-            "size": 432230224,
+            "name": "Les_Mondes_de_Travers_VR_v279.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v279/Les_Mondes_de_Travers_VR_v279.exe",
+            "size": 1944026208,
             "count": 1
           }
         ]
@@ -93,18 +125,100 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-24T05:42:14Z",
-      "downloads": 9,
+      "updated": "2026-12-24T13:06:24Z",
+      "downloads": 14,
       "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.24-e7c2ef3",
-        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.24-e7c2ef3",
-        "date": "2026-12-24T05:42:15Z",
+        "tag": "v2026.12.24-fe14404",
+        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.24-fe14404",
+        "date": "2026-12-24T13:06:24Z",
         "assets": [
           {
             "name": "operation_ni_vu_ni_connu.exe",
-            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.24-e7c2ef3/operation_ni_vu_ni_connu.exe",
-            "size": 278277064,
+            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.24-fe14404/operation_ni_vu_ni_connu.exe",
+            "size": 283256496,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "nova-strike",
+      "description": "",
+      "url": "https://github.com/janintibo-art/nova-strike",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-24T12:54:47Z",
+      "downloads": 3,
+      "zip": "https://github.com/janintibo-art/nova-strike/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "dernier",
+        "url": "https://github.com/janintibo-art/nova-strike/releases/tag/dernier",
+        "date": "2026-12-24T12:54:48Z",
+        "assets": [
+          {
+            "name": "NovaStrike.apk",
+            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike.apk",
+            "size": 46788953,
+            "count": 1
+          },
+          {
+            "name": "NovaStrike_Quest.apk",
+            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Quest.apk",
+            "size": 101221067,
+            "count": 1
+          },
+          {
+            "name": "NovaStrike_Windows.zip",
+            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Windows.zip",
+            "size": 56531198,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "angers-anime",
+      "description": "",
+      "url": "https://github.com/janintibo-art/angers-anime",
+      "homepage": "https://janintibo-art.github.io/angers-anime/",
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-24T12:37:16Z",
+      "downloads": 4,
+      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
+        "date": "2026-12-24T12:37:16Z",
+        "assets": [
+          {
+            "name": "AngersAnime.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
+            "size": 383615463,
+            "count": 1
+          },
+          {
+            "name": "AngersAnime.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
+            "size": 499411168,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeQuest.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
+            "size": 421272215,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeVR.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
+            "size": 499411216,
             "count": 1
           }
         ]
@@ -119,7 +233,7 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-24T03:47:41Z",
+      "updated": "2026-12-24T12:35:46Z",
       "downloads": 180,
       "zip": "https://github.com/janintibo-art/ia-manager/archive/refs/heads/main.zip",
       "release": {
@@ -131,6 +245,38 @@
             "name": "ia_manager.exe",
             "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.190/ia_manager.exe",
             "size": 44216013,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "demineur-vr",
+      "description": "",
+      "url": "https://github.com/janintibo-art/demineur-vr",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-24T12:08:05Z",
+      "downloads": 4,
+      "zip": "https://github.com/janintibo-art/demineur-vr/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.22-be348fd",
+        "url": "https://github.com/janintibo-art/demineur-vr/releases/tag/v2026.12.22-be348fd",
+        "date": "2026-12-22T07:06:55Z",
+        "assets": [
+          {
+            "name": "DemineurVR.exe",
+            "url": "https://github.com/janintibo-art/demineur-vr/releases/download/v2026.12.22-be348fd/DemineurVR.exe",
+            "size": 104876288,
+            "count": 1
+          },
+          {
+            "name": "demineur_vr.apk",
+            "url": "https://github.com/janintibo-art/demineur-vr/releases/download/v2026.12.22-be348fd/demineur_vr.apk",
+            "size": 79482454,
             "count": 1
           }
         ]
@@ -163,38 +309,6 @@
             "name": "StellarForge_Installation_0.26.exe",
             "url": "https://github.com/janintibo-art/flipper-vr/releases/download/v2026.12.24-44001e4/StellarForge_Installation_0.26.exe",
             "size": 446347860,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "demineur-vr",
-      "description": "",
-      "url": "https://github.com/janintibo-art/demineur-vr",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-22T07:06:55Z",
-      "downloads": 4,
-      "zip": "https://github.com/janintibo-art/demineur-vr/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.22-be348fd",
-        "url": "https://github.com/janintibo-art/demineur-vr/releases/tag/v2026.12.22-be348fd",
-        "date": "2026-12-22T07:06:55Z",
-        "assets": [
-          {
-            "name": "DemineurVR.exe",
-            "url": "https://github.com/janintibo-art/demineur-vr/releases/download/v2026.12.22-be348fd/DemineurVR.exe",
-            "size": 104876288,
-            "count": 1
-          },
-          {
-            "name": "demineur_vr.apk",
-            "url": "https://github.com/janintibo-art/demineur-vr/releases/download/v2026.12.22-be348fd/demineur_vr.apk",
-            "size": 79482454,
             "count": 1
           }
         ]
@@ -240,94 +354,6 @@
             "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.22-9d4bdfe/CorpsInterieurVR.exe",
             "size": 161579552,
             "count": 0
-          }
-        ]
-      }
-    },
-    {
-      "name": "ile-manga",
-      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
-      "url": "https://github.com/janintibo-art/ile-manga",
-      "homepage": "https://janintibo-art.github.io/ile-manga/",
-      "language": "GDScript",
-      "topics": [
-        "aventure",
-        "godot",
-        "jeu",
-        "quest3",
-        "vr"
-      ],
-      "fork": false,
-      "stars": 1,
-      "updated": "2026-12-16T20:10:09Z",
-      "downloads": 846,
-      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v277",
-        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v277",
-        "date": "2026-12-16T20:10:10Z",
-        "assets": [
-          {
-            "name": "Les_Mondes_de_Travers_Installation_v277.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v277/Les_Mondes_de_Travers_Installation_v277.exe",
-            "size": 1356163411,
-            "count": 1
-          },
-          {
-            "name": "Les_Mondes_de_Travers_PC_v277.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v277/Les_Mondes_de_Travers_PC_v277.exe",
-            "size": 1943951896,
-            "count": 1
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_Installation_v277.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v277/Les_Mondes_de_Travers_VR_Installation_v277.exe",
-            "size": 1356163519,
-            "count": 1
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_v277.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v277/Les_Mondes_de_Travers_VR_v277.exe",
-            "size": 1943951944,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "nova-strike",
-      "description": "",
-      "url": "https://github.com/janintibo-art/nova-strike",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-16T19:17:33Z",
-      "downloads": 3,
-      "zip": "https://github.com/janintibo-art/nova-strike/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "dernier",
-        "url": "https://github.com/janintibo-art/nova-strike/releases/tag/dernier",
-        "date": "2026-12-16T19:17:33Z",
-        "assets": [
-          {
-            "name": "NovaStrike.apk",
-            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike.apk",
-            "size": 33947086,
-            "count": 1
-          },
-          {
-            "name": "NovaStrike_Quest.apk",
-            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Quest.apk",
-            "size": 88371980,
-            "count": 1
-          },
-          {
-            "name": "NovaStrike_Windows.zip",
-            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Windows.zip",
-            "size": 43724635,
-            "count": 1
           }
         ]
       }
@@ -1076,32 +1102,6 @@
             "url": "https://github.com/janintibo-art/pliage-machine/releases/download/v2026.12.08-970d857/Pliage-Machine-v25.apk",
             "size": 125764,
             "count": 3
-          }
-        ]
-      }
-    },
-    {
-      "name": "tibo-narvalo",
-      "description": "",
-      "url": "https://github.com/janintibo-art/tibo-narvalo",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-08T19:07:25Z",
-      "downloads": 6,
-      "zip": "https://github.com/janintibo-art/tibo-narvalo/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.08-2929ad3",
-        "url": "https://github.com/janintibo-art/tibo-narvalo/releases/tag/v2026.12.08-2929ad3",
-        "date": "2026-12-08T19:07:25Z",
-        "assets": [
-          {
-            "name": "tibo-narvalo.apk",
-            "url": "https://github.com/janintibo-art/tibo-narvalo/releases/download/v2026.12.08-2929ad3/tibo-narvalo.apk",
-            "size": 174803252,
-            "count": 6
           }
         ]
       }
