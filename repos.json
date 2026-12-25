@@ -1,7 +1,59 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-25T13:58:42.892Z",
+  "generated": "2026-12-25T15:07:12.888Z",
   "repos": [
+    {
+      "name": "operation-ni-vu-ni-connu",
+      "description": "Jeu PC et PC VR Godot",
+      "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-25T14:16:11Z",
+      "downloads": 16,
+      "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.25-90d7379",
+        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.25-90d7379",
+        "date": "2026-12-25T14:16:11Z",
+        "assets": [
+          {
+            "name": "operation_ni_vu_ni_connu.exe",
+            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.25-90d7379/operation_ni_vu_ni_connu.exe",
+            "size": 350724808,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "ia-manager",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ia-manager",
+      "homepage": "https://janintibo-art.github.io/ia-manager/",
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-25T14:09:30Z",
+      "downloads": 185,
+      "zip": "https://github.com/janintibo-art/ia-manager/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v1.0.196",
+        "url": "https://github.com/janintibo-art/ia-manager/releases/tag/v1.0.196",
+        "date": "2026-12-25T14:09:31Z",
+        "assets": [
+          {
+            "name": "ia_manager.exe",
+            "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.196/ia_manager.exe",
+            "size": 44635617,
+            "count": 1
+          }
+        ]
+      }
+    },
     {
       "name": "turbo-toupie",
       "description": "Turbo Toupie : un jeu de karts en jouets, pour PC, PC VR et Meta Quest 3",
@@ -12,7 +64,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-25T13:48:58Z",
-      "downloads": 0,
+      "downloads": 6,
       "zip": "https://github.com/janintibo-art/turbo-toupie/archive/refs/heads/main.zip",
       "release": {
         "tag": "dernier",
@@ -23,19 +75,19 @@
             "name": "TurboToupie_PC.zip",
             "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_PC.zip",
             "size": 69966132,
-            "count": 0
+            "count": 2
           },
           {
             "name": "TurboToupie_PC_VR.zip",
             "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_PC_VR.zip",
             "size": 69966152,
-            "count": 0
+            "count": 2
           },
           {
             "name": "TurboToupie_Quest3.apk",
             "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_Quest3.apk",
             "size": 114793706,
-            "count": 0
+            "count": 2
           }
         ]
       }
@@ -85,32 +137,6 @@
       }
     },
     {
-      "name": "operation-ni-vu-ni-connu",
-      "description": "Jeu PC et PC VR Godot",
-      "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-25T10:38:28Z",
-      "downloads": 15,
-      "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.24-ed141f1",
-        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.24-ed141f1",
-        "date": "2026-12-24T17:16:37Z",
-        "assets": [
-          {
-            "name": "operation_ni_vu_ni_connu.exe",
-            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.24-ed141f1/operation_ni_vu_ni_connu.exe",
-            "size": 283284656,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
       "name": "jeu-vr-tir",
       "description": "",
       "url": "https://github.com/janintibo-art/jeu-vr-tir",
@@ -143,32 +169,6 @@
             "name": "jeu_vr_tir_quest3.apk",
             "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir_quest3.apk",
             "size": 128389452,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "ia-manager",
-      "description": "",
-      "url": "https://github.com/janintibo-art/ia-manager",
-      "homepage": "https://janintibo-art.github.io/ia-manager/",
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-25T07:37:23Z",
-      "downloads": 184,
-      "zip": "https://github.com/janintibo-art/ia-manager/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v1.0.195",
-        "url": "https://github.com/janintibo-art/ia-manager/releases/tag/v1.0.195",
-        "date": "2026-12-25T07:37:24Z",
-        "assets": [
-          {
-            "name": "ia_manager.exe",
-            "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.195/ia_manager.exe",
-            "size": 44509981,
             "count": 1
           }
         ]
