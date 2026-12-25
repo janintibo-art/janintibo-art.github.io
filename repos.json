@@ -1,29 +1,41 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-25T06:13:53.352Z",
+  "generated": "2026-12-25T13:58:42.892Z",
   "repos": [
     {
-      "name": "ia-manager",
-      "description": "",
-      "url": "https://github.com/janintibo-art/ia-manager",
-      "homepage": "https://janintibo-art.github.io/ia-manager/",
-      "language": "Python",
+      "name": "turbo-toupie",
+      "description": "Turbo Toupie : un jeu de karts en jouets, pour PC, PC VR et Meta Quest 3",
+      "url": "https://github.com/janintibo-art/turbo-toupie",
+      "homepage": null,
+      "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-24T22:06:50Z",
-      "downloads": 183,
-      "zip": "https://github.com/janintibo-art/ia-manager/archive/refs/heads/main.zip",
+      "updated": "2026-12-25T13:48:58Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/turbo-toupie/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v1.0.194",
-        "url": "https://github.com/janintibo-art/ia-manager/releases/tag/v1.0.194",
-        "date": "2026-12-24T22:06:50Z",
+        "tag": "dernier",
+        "url": "https://github.com/janintibo-art/turbo-toupie/releases/tag/dernier",
+        "date": "2026-12-25T13:48:59Z",
         "assets": [
           {
-            "name": "ia_manager.exe",
-            "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.194/ia_manager.exe",
-            "size": 44438782,
-            "count": 1
+            "name": "TurboToupie_PC.zip",
+            "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_PC.zip",
+            "size": 69966132,
+            "count": 0
+          },
+          {
+            "name": "TurboToupie_PC_VR.zip",
+            "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_PC_VR.zip",
+            "size": 69966152,
+            "count": 0
+          },
+          {
+            "name": "TurboToupie_Quest3.apk",
+            "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_Quest3.apk",
+            "size": 114793706,
+            "count": 0
           }
         ]
       }
@@ -37,36 +49,126 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-24T20:11:33Z",
+      "updated": "2026-12-25T13:26:09Z",
       "downloads": 4,
       "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
         "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
-        "date": "2026-12-24T20:11:33Z",
+        "date": "2026-12-25T13:26:09Z",
         "assets": [
           {
             "name": "AngersAnime.apk",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
-            "size": 461645067,
+            "size": 563230493,
             "count": 1
           },
           {
             "name": "AngersAnime.exe",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
-            "size": 583526216,
+            "size": 693067384,
             "count": 1
           },
           {
             "name": "AngersAnimeQuest.apk",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
-            "size": 500611071,
+            "size": 603941941,
             "count": 1
           },
           {
             "name": "AngersAnimeVR.exe",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
-            "size": 583526264,
+            "size": 693067432,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "operation-ni-vu-ni-connu",
+      "description": "Jeu PC et PC VR Godot",
+      "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-25T10:38:28Z",
+      "downloads": 15,
+      "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.24-ed141f1",
+        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.24-ed141f1",
+        "date": "2026-12-24T17:16:37Z",
+        "assets": [
+          {
+            "name": "operation_ni_vu_ni_connu.exe",
+            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.24-ed141f1/operation_ni_vu_ni_connu.exe",
+            "size": 283284656,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "jeu-vr-tir",
+      "description": "",
+      "url": "https://github.com/janintibo-art/jeu-vr-tir",
+      "homepage": "https://janintibo-art.github.io/jeu-vr-tir/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-25T09:23:06Z",
+      "downloads": 1,
+      "zip": "https://github.com/janintibo-art/jeu-vr-tir/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/tag/derniere-version",
+        "date": "2026-12-07T17:58:03Z",
+        "assets": [
+          {
+            "name": "Installer_CHARNIER.exe",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/Installer_CHARNIER.exe",
+            "size": 64317064,
+            "count": 0
+          },
+          {
+            "name": "jeu_vr_tir.exe",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir.exe",
+            "size": 164986160,
+            "count": 0
+          },
+          {
+            "name": "jeu_vr_tir_quest3.apk",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir_quest3.apk",
+            "size": 128389452,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "ia-manager",
+      "description": "",
+      "url": "https://github.com/janintibo-art/ia-manager",
+      "homepage": "https://janintibo-art.github.io/ia-manager/",
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-25T07:37:23Z",
+      "downloads": 184,
+      "zip": "https://github.com/janintibo-art/ia-manager/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v1.0.195",
+        "url": "https://github.com/janintibo-art/ia-manager/releases/tag/v1.0.195",
+        "date": "2026-12-25T07:37:24Z",
+        "assets": [
+          {
+            "name": "ia_manager.exe",
+            "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.195/ia_manager.exe",
+            "size": 44509981,
             "count": 1
           }
         ]
@@ -161,32 +263,6 @@
       }
     },
     {
-      "name": "operation-ni-vu-ni-connu",
-      "description": "Jeu PC et PC VR Godot",
-      "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-24T17:16:37Z",
-      "downloads": 15,
-      "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.24-ed141f1",
-        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.24-ed141f1",
-        "date": "2026-12-24T17:16:37Z",
-        "assets": [
-          {
-            "name": "operation_ni_vu_ni_connu.exe",
-            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.24-ed141f1/operation_ni_vu_ni_connu.exe",
-            "size": 283284656,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
       "name": "nova-strike",
       "description": "",
       "url": "https://github.com/janintibo-art/nova-strike",
@@ -252,44 +328,6 @@
             "url": "https://github.com/janintibo-art/demineur-vr/releases/download/v2026.12.22-be348fd/demineur_vr.apk",
             "size": 79482454,
             "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "jeu-vr-tir",
-      "description": "",
-      "url": "https://github.com/janintibo-art/jeu-vr-tir",
-      "homepage": "https://janintibo-art.github.io/jeu-vr-tir/",
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-24T14:52:12Z",
-      "downloads": 0,
-      "zip": "https://github.com/janintibo-art/jeu-vr-tir/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "derniere-version",
-        "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/tag/derniere-version",
-        "date": "2026-12-07T17:58:03Z",
-        "assets": [
-          {
-            "name": "Installer_CHARNIER.exe",
-            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/Installer_CHARNIER.exe",
-            "size": 60158417,
-            "count": 0
-          },
-          {
-            "name": "jeu_vr_tir.exe",
-            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir.exe",
-            "size": 158767896,
-            "count": 0
-          },
-          {
-            "name": "jeu_vr_tir_quest3.apk",
-            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir_quest3.apk",
-            "size": 123757565,
-            "count": 0
           }
         ]
       }
@@ -1148,7 +1186,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:07:10Z",
-      "downloads": 4,
+      "downloads": 5,
       "zip": "https://github.com/janintibo-art/usb-explorer/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-ccc75e8",
@@ -1159,7 +1197,7 @@
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/usb-explorer/releases/download/v2026.12.08-ccc75e8/app-debug.apk",
             "size": 22625774,
-            "count": 4
+            "count": 5
           }
         ]
       }
