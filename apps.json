@@ -1912,6 +1912,32 @@
     "captures/demineur-vr-6.webp",
     "captures/demineur-vr-7.webp"
    ]
+  },
+  "turbo-toupie": {
+   "t": "Turbo Toupie",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Windows",
+    "Meta Quest 3"
+   ],
+   "tag": "Course de karts jouets, sur PC, en PC VR et sur Quest 3.",
+   "desc": "Prends le volant d'un kart jouet et fonce sur 19 circuits fous : grand huit avec loopings, piste de bobsleigh, pont qui s'écroule, tuyau dont on fait tout le tour… Huit pilotes avec chacun son coup spécial, des dérapages qui donnent des mini-turbos, des objets farfelus et des coups d'épaule. Grand Prix en quatre coupes, course libre, élimination, contre la montre contre ton fantôme, bagarre dans trois arènes et jeu à plusieurs. Personnalise ton kart au garage avec les pièces gagnées. Sur l'écran du PC, en VR avec un volant à deux mains, ou directement sur Quest 3.",
+   "feat": [
+    "19 circuits, 3 arènes et 4 coupes",
+    "8 pilotes, chacun son coup spécial",
+    "Dérapages, turbos, objets et coups d'épaule",
+    "Bagarre, contre la montre, jeu à plusieurs",
+    "PC, PC VR (volant à deux mains) et Quest 3"
+   ],
+   "img": [
+    "captures/turbo-toupie-1.webp",
+    "captures/turbo-toupie-2.webp",
+    "captures/turbo-toupie-3.webp",
+    "captures/turbo-toupie-4.webp",
+    "captures/turbo-toupie-5.webp",
+    "captures/turbo-toupie-6.webp",
+    "captures/turbo-toupie-7.webp"
+   ]
   }
  }
 }
