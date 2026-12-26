@@ -1,21 +1,7 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-25T23:00:32.235Z",
+  "generated": "2026-12-26T06:01:17.874Z",
   "repos": [
-    {
-      "name": "veilleurs-obsidienne",
-      "description": "",
-      "url": "https://github.com/janintibo-art/veilleurs-obsidienne",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-25T21:13:08Z",
-      "downloads": 0,
-      "zip": "https://github.com/janintibo-art/veilleurs-obsidienne/archive/refs/heads/main.zip",
-      "release": null
-    },
     {
       "name": "asile-chambre17",
       "description": "",
@@ -25,30 +11,222 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-25T20:52:29Z",
-      "downloads": 185,
+      "updated": "2026-12-26T05:58:13Z",
+      "downloads": 191,
       "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.25-25dfa49",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.25-25dfa49",
-        "date": "2026-12-25T20:52:29Z",
+        "tag": "v2026.12.26-c63c326",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.26-c63c326",
+        "date": "2026-12-26T05:58:14Z",
         "assets": [
           {
             "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.25-25dfa49/ASILE_Quest.apk",
-            "size": 120309999,
-            "count": 1
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-c63c326/ASILE_Quest.apk",
+            "size": 122093144,
+            "count": 0
           },
           {
             "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.25-25dfa49/Installer_ASILE_PC_Ecran.exe",
-            "size": 65947442,
-            "count": 1
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-c63c326/Installer_ASILE_PC_Ecran.exe",
+            "size": 67683223,
+            "count": 0
           },
           {
             "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.25-25dfa49/Installer_ASILE_PC_VR.exe",
-            "size": 65945643,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-c63c326/Installer_ASILE_PC_VR.exe",
+            "size": 67683614,
+            "count": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "veilleurs-obsidienne",
+      "description": "",
+      "url": "https://github.com/janintibo-art/veilleurs-obsidienne",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-26T05:50:24Z",
+      "downloads": 0,
+      "zip": "https://github.com/janintibo-art/veilleurs-obsidienne/archive/refs/heads/main.zip",
+      "release": null
+    },
+    {
+      "name": "liberte",
+      "description": "",
+      "url": "https://github.com/janintibo-art/liberte",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-26T05:08:40Z",
+      "downloads": 4,
+      "zip": "https://github.com/janintibo-art/liberte/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v1.0.2",
+        "url": "https://github.com/janintibo-art/liberte/releases/tag/v1.0.2",
+        "date": "2026-12-26T05:08:40Z",
+        "assets": [
+          {
+            "name": "liberte.exe",
+            "url": "https://github.com/janintibo-art/liberte/releases/download/v1.0.2/liberte.exe",
+            "size": 38683076,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "jeu-vr-tir",
+      "description": "",
+      "url": "https://github.com/janintibo-art/jeu-vr-tir",
+      "homepage": "https://janintibo-art.github.io/jeu-vr-tir/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-26T04:50:16Z",
+      "downloads": 3,
+      "zip": "https://github.com/janintibo-art/jeu-vr-tir/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/tag/derniere-version",
+        "date": "2026-12-07T17:58:03Z",
+        "assets": [
+          {
+            "name": "Installer_CHARNIER.exe",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/Installer_CHARNIER.exe",
+            "size": 100100904,
+            "count": 1
+          },
+          {
+            "name": "jeu_vr_tir.exe",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir.exe",
+            "size": 218621080,
+            "count": 1
+          },
+          {
+            "name": "jeu_vr_tir_quest3.apk",
+            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir_quest3.apk",
+            "size": 167749768,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "angers-anime",
+      "description": "",
+      "url": "https://github.com/janintibo-art/angers-anime",
+      "homepage": "https://janintibo-art.github.io/angers-anime/",
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-26T03:21:07Z",
+      "downloads": 4,
+      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
+        "date": "2026-12-26T03:21:08Z",
+        "assets": [
+          {
+            "name": "AngersAnime.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
+            "size": 577293095,
+            "count": 1
+          },
+          {
+            "name": "AngersAnime.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
+            "size": 707503600,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeQuest.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
+            "size": 616963979,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeVR.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
+            "size": 707503648,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "operation-ni-vu-ni-connu",
+      "description": "Jeu PC et PC VR Godot",
+      "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-26T03:17:40Z",
+      "downloads": 17,
+      "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.26-1355ba7",
+        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.26-1355ba7",
+        "date": "2026-12-26T03:17:41Z",
+        "assets": [
+          {
+            "name": "operation_ni_vu_ni_connu.exe",
+            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.26-1355ba7/operation_ni_vu_ni_connu.exe",
+            "size": 354110008,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "corps-interieur",
+      "description": "",
+      "url": "https://github.com/janintibo-art/corps-interieur",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-26T03:16:39Z",
+      "downloads": 34,
+      "zip": "https://github.com/janintibo-art/corps-interieur/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.26-e5aea9e",
+        "url": "https://github.com/janintibo-art/corps-interieur/releases/tag/v2026.12.26-e5aea9e",
+        "date": "2026-12-26T03:16:39Z",
+        "assets": [
+          {
+            "name": "CorpsInterieur.apk",
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-e5aea9e/CorpsInterieur.apk",
+            "size": 151837031,
+            "count": 1
+          },
+          {
+            "name": "CorpsInterieur.exe",
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-e5aea9e/CorpsInterieur.exe",
+            "size": 468981632,
+            "count": 2
+          },
+          {
+            "name": "CorpsInterieurVR.apk",
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-e5aea9e/CorpsInterieurVR.apk",
+            "size": 207408315,
+            "count": 1
+          },
+          {
+            "name": "CorpsInterieurVR.exe",
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-e5aea9e/CorpsInterieurVR.exe",
+            "size": 239089216,
             "count": 1
           }
         ]
@@ -75,158 +253,6 @@
             "name": "ia_manager.exe",
             "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.196/ia_manager.exe",
             "size": 44635617,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "corps-interieur",
-      "description": "",
-      "url": "https://github.com/janintibo-art/corps-interieur",
-      "homepage": null,
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-25T20:30:40Z",
-      "downloads": 28,
-      "zip": "https://github.com/janintibo-art/corps-interieur/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.25-3321b76",
-        "url": "https://github.com/janintibo-art/corps-interieur/releases/tag/v2026.12.25-3321b76",
-        "date": "2026-12-25T20:16:12Z",
-        "assets": [
-          {
-            "name": "CorpsInterieur.apk",
-            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.25-3321b76/CorpsInterieur.apk",
-            "size": 150899047,
-            "count": 1
-          },
-          {
-            "name": "CorpsInterieur.exe",
-            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.25-3321b76/CorpsInterieur.exe",
-            "size": 383615328,
-            "count": 1
-          },
-          {
-            "name": "CorpsInterieurVR.apk",
-            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.25-3321b76/CorpsInterieurVR.apk",
-            "size": 206471663,
-            "count": 1
-          },
-          {
-            "name": "CorpsInterieurVR.exe",
-            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.25-3321b76/CorpsInterieurVR.exe",
-            "size": 238151888,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "jeu-vr-tir",
-      "description": "",
-      "url": "https://github.com/janintibo-art/jeu-vr-tir",
-      "homepage": "https://janintibo-art.github.io/jeu-vr-tir/",
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-25T18:43:47Z",
-      "downloads": 3,
-      "zip": "https://github.com/janintibo-art/jeu-vr-tir/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "derniere-version",
-        "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/tag/derniere-version",
-        "date": "2026-12-07T17:58:03Z",
-        "assets": [
-          {
-            "name": "Installer_CHARNIER.exe",
-            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/Installer_CHARNIER.exe",
-            "size": 79311732,
-            "count": 1
-          },
-          {
-            "name": "jeu_vr_tir.exe",
-            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir.exe",
-            "size": 187626168,
-            "count": 1
-          },
-          {
-            "name": "jeu_vr_tir_quest3.apk",
-            "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir_quest3.apk",
-            "size": 145151744,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "angers-anime",
-      "description": "",
-      "url": "https://github.com/janintibo-art/angers-anime",
-      "homepage": "https://janintibo-art.github.io/angers-anime/",
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-25T17:58:32Z",
-      "downloads": 4,
-      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "derniere-version",
-        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
-        "date": "2026-12-25T17:58:33Z",
-        "assets": [
-          {
-            "name": "AngersAnime.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
-            "size": 570631245,
-            "count": 1
-          },
-          {
-            "name": "AngersAnime.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
-            "size": 700677480,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeQuest.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
-            "size": 610775229,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeVR.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
-            "size": 700677528,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "operation-ni-vu-ni-connu",
-      "description": "Jeu PC et PC VR Godot",
-      "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-25T14:16:11Z",
-      "downloads": 16,
-      "zip": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.25-90d7379",
-        "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/tag/v2026.12.25-90d7379",
-        "date": "2026-12-25T14:16:11Z",
-        "assets": [
-          {
-            "name": "operation_ni_vu_ni_connu.exe",
-            "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.25-90d7379/operation_ni_vu_ni_connu.exe",
-            "size": 350724808,
             "count": 1
           }
         ]
