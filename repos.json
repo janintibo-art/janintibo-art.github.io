@@ -1,28 +1,46 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-26T13:16:18.417Z",
+  "generated": "2026-12-26T21:57:30.677Z",
   "repos": [
     {
-      "name": "liberte",
+      "name": "corps-interieur",
       "description": "",
-      "url": "https://github.com/janintibo-art/liberte",
+      "url": "https://github.com/janintibo-art/corps-interieur",
       "homepage": null,
       "language": "Python",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-26T13:14:53Z",
-      "downloads": 6,
-      "zip": "https://github.com/janintibo-art/liberte/archive/refs/heads/main.zip",
+      "updated": "2026-12-26T21:13:56Z",
+      "downloads": 103,
+      "zip": "https://github.com/janintibo-art/corps-interieur/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v1.0.4",
-        "url": "https://github.com/janintibo-art/liberte/releases/tag/v1.0.4",
-        "date": "2026-12-26T08:57:11Z",
+        "tag": "v2026.12.26-f3cb5da",
+        "url": "https://github.com/janintibo-art/corps-interieur/releases/tag/v2026.12.26-f3cb5da",
+        "date": "2026-12-26T21:13:57Z",
         "assets": [
           {
-            "name": "liberte.exe",
-            "url": "https://github.com/janintibo-art/liberte/releases/download/v1.0.4/liberte.exe",
-            "size": 38786567,
+            "name": "CorpsInterieur.apk",
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-f3cb5da/CorpsInterieur.apk",
+            "size": 190991389,
+            "count": 1
+          },
+          {
+            "name": "CorpsInterieur.exe",
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-f3cb5da/CorpsInterieur.exe",
+            "size": 514586304,
+            "count": 1
+          },
+          {
+            "name": "CorpsInterieurVR.apk",
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-f3cb5da/CorpsInterieurVR.apk",
+            "size": 246463193,
+            "count": 1
+          },
+          {
+            "name": "CorpsInterieurVR.exe",
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-f3cb5da/CorpsInterieurVR.exe",
+            "size": 278551856,
             "count": 1
           }
         ]
@@ -37,63 +55,119 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-26T13:13:50Z",
-      "downloads": 3,
+      "updated": "2026-12-26T20:31:36Z",
+      "downloads": 5,
       "zip": "https://github.com/janintibo-art/boucherie-foraine/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2",
-        "url": "https://github.com/janintibo-art/boucherie-foraine/releases/tag/v2",
-        "date": "2026-12-26T11:55:43Z",
+        "tag": "v5",
+        "url": "https://github.com/janintibo-art/boucherie-foraine/releases/tag/v5",
+        "date": "2026-12-26T20:31:37Z",
         "assets": [
           {
-            "name": "boucherie_foraine_v2.zip",
-            "url": "https://github.com/janintibo-art/boucherie-foraine/releases/download/v2/boucherie_foraine_v2.zip",
-            "size": 150360595,
-            "count": 2
+            "name": "boucherie_foraine_v5.zip",
+            "url": "https://github.com/janintibo-art/boucherie-foraine/releases/download/v5/boucherie_foraine_v5.zip",
+            "size": 210132629,
+            "count": 1
           }
         ]
       }
     },
     {
-      "name": "corps-interieur",
-      "description": "",
-      "url": "https://github.com/janintibo-art/corps-interieur",
+      "name": "planetatium",
+      "description": "Planétarium interactif et éducatif en français",
+      "url": "https://github.com/janintibo-art/planetatium",
       "homepage": null,
-      "language": "Python",
+      "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-26T12:52:44Z",
-      "downloads": 53,
-      "zip": "https://github.com/janintibo-art/corps-interieur/archive/refs/heads/main.zip",
+      "updated": "2026-12-26T20:23:28Z",
+      "downloads": 7,
+      "zip": "https://github.com/janintibo-art/planetatium/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.26-62d5dcb",
-        "url": "https://github.com/janintibo-art/corps-interieur/releases/tag/v2026.12.26-62d5dcb",
-        "date": "2026-12-26T12:52:44Z",
+        "tag": "v5.0",
+        "url": "https://github.com/janintibo-art/planetatium/releases/tag/v5.0",
+        "date": "2026-12-26T20:06:32Z",
         "assets": [
           {
-            "name": "CorpsInterieur.apk",
-            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-62d5dcb/CorpsInterieur.apk",
-            "size": 159031048,
+            "name": "LICENCES.md",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v5.0/LICENCES.md",
+            "size": 2545,
             "count": 0
           },
           {
-            "name": "CorpsInterieur.exe",
-            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-62d5dcb/CorpsInterieur.exe",
-            "size": 482427040,
-            "count": 0
+            "name": "Planetatium_Android.apk",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v5.0/Planetatium_Android.apk",
+            "size": 195376500,
+            "count": 4
           },
           {
-            "name": "CorpsInterieurVR.apk",
-            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-62d5dcb/CorpsInterieurVR.apk",
-            "size": 214572852,
-            "count": 0
+            "name": "planetatium_pc_v5.zip",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v5.0/planetatium_pc_v5.zip",
+            "size": 1066675517,
+            "count": 1
           },
           {
-            "name": "CorpsInterieurVR.exe",
-            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-62d5dcb/CorpsInterieurVR.exe",
-            "size": 246392512,
-            "count": 0
+            "name": "planetatium_pc_vr_v5.zip",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v5.0/planetatium_pc_vr_v5.zip",
+            "size": 227711342,
+            "count": 1
+          },
+          {
+            "name": "Planetatium_Quest3.apk",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v5.0/Planetatium_Quest3.apk",
+            "size": 193901719,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "ile-manga",
+      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
+      "url": "https://github.com/janintibo-art/ile-manga",
+      "homepage": "https://janintibo-art.github.io/ile-manga/",
+      "language": "GDScript",
+      "topics": [
+        "aventure",
+        "godot",
+        "jeu",
+        "quest3",
+        "vr"
+      ],
+      "fork": false,
+      "stars": 1,
+      "updated": "2026-12-26T16:20:02Z",
+      "downloads": 871,
+      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v283",
+        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v283",
+        "date": "2026-12-26T16:20:03Z",
+        "assets": [
+          {
+            "name": "Les_Mondes_de_Travers_Installation_v283.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v283/Les_Mondes_de_Travers_Installation_v283.exe",
+            "size": 1356362888,
+            "count": 1
+          },
+          {
+            "name": "Les_Mondes_de_Travers_PC_v283.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v283/Les_Mondes_de_Travers_PC_v283.exe",
+            "size": 1944229736,
+            "count": 1
+          },
+          {
+            "name": "Les_Mondes_de_Travers_VR_Installation_v283.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v283/Les_Mondes_de_Travers_VR_Installation_v283.exe",
+            "size": 1356362810,
+            "count": 1
+          },
+          {
+            "name": "Les_Mondes_de_Travers_VR_v283.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v283/Les_Mondes_de_Travers_VR_v283.exe",
+            "size": 1944229784,
+            "count": 1
           }
         ]
       }
@@ -107,31 +181,57 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-26T12:27:42Z",
-      "downloads": 200,
+      "updated": "2026-12-26T14:03:39Z",
+      "downloads": 206,
       "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.26-f0d0eb6",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.26-f0d0eb6",
-        "date": "2026-12-26T12:27:43Z",
+        "tag": "v2026.12.26-fcd4751",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.26-fcd4751",
+        "date": "2026-12-26T14:03:40Z",
         "assets": [
           {
             "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-f0d0eb6/ASILE_Quest.apk",
-            "size": 127531614,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-fcd4751/ASILE_Quest.apk",
+            "size": 130299455,
             "count": 1
           },
           {
             "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-f0d0eb6/Installer_ASILE_PC_Ecran.exe",
-            "size": 73472662,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-fcd4751/Installer_ASILE_PC_Ecran.exe",
+            "size": 76132091,
             "count": 1
           },
           {
             "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-f0d0eb6/Installer_ASILE_PC_VR.exe",
-            "size": 73474674,
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-fcd4751/Installer_ASILE_PC_VR.exe",
+            "size": 76128573,
             "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "liberte",
+      "description": "",
+      "url": "https://github.com/janintibo-art/liberte",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-26T13:42:52Z",
+      "downloads": 6,
+      "zip": "https://github.com/janintibo-art/liberte/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v1.0.5",
+        "url": "https://github.com/janintibo-art/liberte/releases/tag/v1.0.5",
+        "date": "2026-12-26T13:42:52Z",
+        "assets": [
+          {
+            "name": "liberte.exe",
+            "url": "https://github.com/janintibo-art/liberte/releases/download/v1.0.5/liberte.exe",
+            "size": 38832593,
+            "count": 0
           }
         ]
       }
@@ -219,56 +319,6 @@
       "downloads": 0,
       "zip": "https://github.com/janintibo-art/veilleurs-obsidienne/archive/refs/heads/main.zip",
       "release": null
-    },
-    {
-      "name": "ile-manga",
-      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
-      "url": "https://github.com/janintibo-art/ile-manga",
-      "homepage": "https://janintibo-art.github.io/ile-manga/",
-      "language": "GDScript",
-      "topics": [
-        "aventure",
-        "godot",
-        "jeu",
-        "quest3",
-        "vr"
-      ],
-      "fork": false,
-      "stars": 1,
-      "updated": "2026-12-26T10:56:17Z",
-      "downloads": 867,
-      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v282",
-        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v282",
-        "date": "2026-12-26T10:56:18Z",
-        "assets": [
-          {
-            "name": "Les_Mondes_de_Travers_Installation_v282.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v282/Les_Mondes_de_Travers_Installation_v282.exe",
-            "size": 1356296535,
-            "count": 1
-          },
-          {
-            "name": "Les_Mondes_de_Travers_PC_v282.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v282/Les_Mondes_de_Travers_PC_v282.exe",
-            "size": 1944119360,
-            "count": 2
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_Installation_v282.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v282/Les_Mondes_de_Travers_VR_Installation_v282.exe",
-            "size": 1356296790,
-            "count": 1
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_v282.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v282/Les_Mondes_de_Travers_VR_v282.exe",
-            "size": 1944119408,
-            "count": 1
-          }
-        ]
-      }
     },
     {
       "name": "turbo-toupie",
@@ -594,7 +644,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-11T07:34:25Z",
-      "downloads": 10,
+      "downloads": 11,
       "zip": "https://github.com/janintibo-art/ile-farfelu/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
@@ -611,7 +661,7 @@
             "name": "IleFarfelue_PC.zip",
             "url": "https://github.com/janintibo-art/ile-farfelu/releases/download/derniere-version/IleFarfelue_PC.zip",
             "size": 32267112,
-            "count": 5
+            "count": 6
           },
           {
             "name": "IleFarfelue_Telephone.apk",
