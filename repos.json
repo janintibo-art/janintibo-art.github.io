@@ -1,7 +1,83 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-27T13:29:02.475Z",
+  "generated": "2026-12-27T22:23:45.700Z",
   "repos": [
+    {
+      "name": "balade-feerique-vr",
+      "description": "Quatre balades féeriques en réalité virtuelle : kayak, canoë, rafting et canyoning (PC VR, Quest 2 et Quest 3)",
+      "url": "https://github.com/janintibo-art/balade-feerique-vr",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-27T22:11:19Z",
+      "downloads": 27,
+      "zip": "https://github.com/janintibo-art/balade-feerique-vr/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v0.2.8",
+        "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/tag/v0.2.8",
+        "date": "2026-12-27T22:11:20Z",
+        "assets": [
+          {
+            "name": "BaladeFeerique_PCVR.exe",
+            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.8/BaladeFeerique_PCVR.exe",
+            "size": 165140696,
+            "count": 0
+          },
+          {
+            "name": "BaladeFeerique_Quest.apk",
+            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.8/BaladeFeerique_Quest.apk",
+            "size": 137452422,
+            "count": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "angers-anime",
+      "description": "",
+      "url": "https://github.com/janintibo-art/angers-anime",
+      "homepage": "https://janintibo-art.github.io/angers-anime/",
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-27T16:51:53Z",
+      "downloads": 4,
+      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
+        "date": "2026-12-27T16:51:54Z",
+        "assets": [
+          {
+            "name": "AngersAnime.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
+            "size": 688592802,
+            "count": 1
+          },
+          {
+            "name": "AngersAnime.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
+            "size": 821369752,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeQuest.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
+            "size": 703234410,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeVR.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
+            "size": 821369800,
+            "count": 1
+          }
+        ]
+      }
+    },
     {
       "name": "planetatium",
       "description": "Planétarium interactif et éducatif en français",
@@ -12,7 +88,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-27T13:21:08Z",
-      "downloads": 31,
+      "downloads": 35,
       "zip": "https://github.com/janintibo-art/planetatium/archive/refs/heads/main.zip",
       "release": {
         "tag": "v7.0",
@@ -29,25 +105,25 @@
             "name": "Planetatium_Android.apk",
             "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/Planetatium_Android.apk",
             "size": 220619959,
-            "count": 2
+            "count": 3
           },
           {
             "name": "planetatium_pc_v7.zip",
             "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/planetatium_pc_v7.zip",
             "size": 873022550,
-            "count": 0
+            "count": 1
           },
           {
             "name": "planetatium_pc_vr_v7.zip",
             "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/planetatium_pc_vr_v7.zip",
             "size": 211502272,
-            "count": 0
+            "count": 1
           },
           {
             "name": "Planetatium_Quest3.apk",
             "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/Planetatium_Quest3.apk",
             "size": 212287854,
-            "count": 0
+            "count": 1
           }
         ]
       }
@@ -123,50 +199,6 @@
       }
     },
     {
-      "name": "angers-anime",
-      "description": "",
-      "url": "https://github.com/janintibo-art/angers-anime",
-      "homepage": "https://janintibo-art.github.io/angers-anime/",
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-27T09:04:07Z",
-      "downloads": 4,
-      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "derniere-version",
-        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
-        "date": "2026-12-27T09:04:07Z",
-        "assets": [
-          {
-            "name": "AngersAnime.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
-            "size": 658561078,
-            "count": 1
-          },
-          {
-            "name": "AngersAnime.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
-            "size": 790863952,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeQuest.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
-            "size": 688311998,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeVR.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
-            "size": 790864000,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
       "name": "ile-manga",
       "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
       "url": "https://github.com/janintibo-art/ile-manga",
@@ -182,7 +214,7 @@
       "fork": false,
       "stars": 1,
       "updated": "2026-12-26T16:20:02Z",
-      "downloads": 871,
+      "downloads": 872,
       "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
       "release": {
         "tag": "v283",
@@ -199,7 +231,7 @@
             "name": "Les_Mondes_de_Travers_PC_v283.exe",
             "url": "https://github.com/janintibo-art/ile-manga/releases/download/v283/Les_Mondes_de_Travers_PC_v283.exe",
             "size": 1944229736,
-            "count": 1
+            "count": 2
           },
           {
             "name": "Les_Mondes_de_Travers_VR_Installation_v283.exe",
