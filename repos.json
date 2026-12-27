@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-26T21:57:30.677Z",
+  "generated": "2026-12-27T05:53:36.177Z",
   "repos": [
     {
       "name": "corps-interieur",
@@ -12,7 +12,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-26T21:13:56Z",
-      "downloads": 103,
+      "downloads": 105,
       "zip": "https://github.com/janintibo-art/corps-interieur/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.26-f3cb5da",
@@ -330,7 +330,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-26T08:11:21Z",
-      "downloads": 5,
+      "downloads": 6,
       "zip": "https://github.com/janintibo-art/turbo-toupie/archive/refs/heads/main.zip",
       "release": {
         "tag": "dernier",
@@ -353,7 +353,7 @@
             "name": "TurboToupie_Quest3.apk",
             "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_Quest3.apk",
             "size": 114829092,
-            "count": 3
+            "count": 4
           }
         ]
       }
@@ -586,7 +586,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-11T15:35:27Z",
-      "downloads": 5,
+      "downloads": 6,
       "zip": "https://github.com/janintibo-art/aether/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.11-1dfd4f1",
@@ -597,7 +597,7 @@
             "name": "AETHER_Quest3.apk",
             "url": "https://github.com/janintibo-art/aether/releases/download/v2026.12.11-1dfd4f1/AETHER_Quest3.apk",
             "size": 89968435,
-            "count": 4
+            "count": 5
           },
           {
             "name": "AETHER_Setup.exe",
@@ -1740,7 +1740,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:02:43Z",
-      "downloads": 4,
+      "downloads": 5,
       "zip": "https://github.com/janintibo-art/emulateur-quest-3/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-aafaeb8",
@@ -1751,7 +1751,7 @@
             "name": "emulateur_quest_3_v3.apk",
             "url": "https://github.com/janintibo-art/emulateur-quest-3/releases/download/v2026.12.08-aafaeb8/emulateur_quest_3_v3.apk",
             "size": 28267377,
-            "count": 4
+            "count": 5
           }
         ]
       }
