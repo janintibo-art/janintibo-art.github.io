@@ -1,7 +1,57 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-27T05:53:36.177Z",
+  "generated": "2026-12-27T13:29:02.475Z",
   "repos": [
+    {
+      "name": "planetatium",
+      "description": "Planétarium interactif et éducatif en français",
+      "url": "https://github.com/janintibo-art/planetatium",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-27T13:21:08Z",
+      "downloads": 31,
+      "zip": "https://github.com/janintibo-art/planetatium/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v7.0",
+        "url": "https://github.com/janintibo-art/planetatium/releases/tag/v7.0",
+        "date": "2026-12-27T13:07:43Z",
+        "assets": [
+          {
+            "name": "LICENCES.md",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/LICENCES.md",
+            "size": 2981,
+            "count": 1
+          },
+          {
+            "name": "Planetatium_Android.apk",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/Planetatium_Android.apk",
+            "size": 220619959,
+            "count": 2
+          },
+          {
+            "name": "planetatium_pc_v7.zip",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/planetatium_pc_v7.zip",
+            "size": 873022550,
+            "count": 0
+          },
+          {
+            "name": "planetatium_pc_vr_v7.zip",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/planetatium_pc_vr_v7.zip",
+            "size": 211502272,
+            "count": 0
+          },
+          {
+            "name": "Planetatium_Quest3.apk",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/Planetatium_Quest3.apk",
+            "size": 212287854,
+            "count": 0
+          }
+        ]
+      }
+    },
     {
       "name": "corps-interieur",
       "description": "",
@@ -11,36 +61,36 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-26T21:13:56Z",
-      "downloads": 105,
+      "updated": "2026-12-27T12:54:15Z",
+      "downloads": 130,
       "zip": "https://github.com/janintibo-art/corps-interieur/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.26-f3cb5da",
-        "url": "https://github.com/janintibo-art/corps-interieur/releases/tag/v2026.12.26-f3cb5da",
-        "date": "2026-12-26T21:13:57Z",
+        "tag": "v2026.12.27-65fe12c",
+        "url": "https://github.com/janintibo-art/corps-interieur/releases/tag/v2026.12.27-65fe12c",
+        "date": "2026-12-27T12:54:15Z",
         "assets": [
           {
             "name": "CorpsInterieur.apk",
-            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-f3cb5da/CorpsInterieur.apk",
-            "size": 190991389,
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.27-65fe12c/CorpsInterieur.apk",
+            "size": 192056806,
             "count": 1
           },
           {
             "name": "CorpsInterieur.exe",
-            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-f3cb5da/CorpsInterieur.exe",
-            "size": 514586304,
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.27-65fe12c/CorpsInterieur.exe",
+            "size": 514716128,
             "count": 1
           },
           {
             "name": "CorpsInterieurVR.apk",
-            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-f3cb5da/CorpsInterieurVR.apk",
-            "size": 246463193,
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.27-65fe12c/CorpsInterieurVR.apk",
+            "size": 247541986,
             "count": 1
           },
           {
             "name": "CorpsInterieurVR.exe",
-            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.26-f3cb5da/CorpsInterieurVR.exe",
-            "size": 278551856,
+            "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.27-65fe12c/CorpsInterieurVR.exe",
+            "size": 279855712,
             "count": 1
           }
         ]
@@ -55,7 +105,7 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-26T20:31:36Z",
+      "updated": "2026-12-27T10:10:12Z",
       "downloads": 5,
       "zip": "https://github.com/janintibo-art/boucherie-foraine/archive/refs/heads/main.zip",
       "release": {
@@ -73,50 +123,44 @@
       }
     },
     {
-      "name": "planetatium",
-      "description": "Planétarium interactif et éducatif en français",
-      "url": "https://github.com/janintibo-art/planetatium",
-      "homepage": null,
-      "language": "GDScript",
+      "name": "angers-anime",
+      "description": "",
+      "url": "https://github.com/janintibo-art/angers-anime",
+      "homepage": "https://janintibo-art.github.io/angers-anime/",
+      "language": "Python",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-26T20:23:28Z",
-      "downloads": 7,
-      "zip": "https://github.com/janintibo-art/planetatium/archive/refs/heads/main.zip",
+      "updated": "2026-12-27T09:04:07Z",
+      "downloads": 4,
+      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v5.0",
-        "url": "https://github.com/janintibo-art/planetatium/releases/tag/v5.0",
-        "date": "2026-12-26T20:06:32Z",
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
+        "date": "2026-12-27T09:04:07Z",
         "assets": [
           {
-            "name": "LICENCES.md",
-            "url": "https://github.com/janintibo-art/planetatium/releases/download/v5.0/LICENCES.md",
-            "size": 2545,
-            "count": 0
-          },
-          {
-            "name": "Planetatium_Android.apk",
-            "url": "https://github.com/janintibo-art/planetatium/releases/download/v5.0/Planetatium_Android.apk",
-            "size": 195376500,
-            "count": 4
-          },
-          {
-            "name": "planetatium_pc_v5.zip",
-            "url": "https://github.com/janintibo-art/planetatium/releases/download/v5.0/planetatium_pc_v5.zip",
-            "size": 1066675517,
+            "name": "AngersAnime.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
+            "size": 658561078,
             "count": 1
           },
           {
-            "name": "planetatium_pc_vr_v5.zip",
-            "url": "https://github.com/janintibo-art/planetatium/releases/download/v5.0/planetatium_pc_vr_v5.zip",
-            "size": 227711342,
+            "name": "AngersAnime.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
+            "size": 790863952,
             "count": 1
           },
           {
-            "name": "Planetatium_Quest3.apk",
-            "url": "https://github.com/janintibo-art/planetatium/releases/download/v5.0/Planetatium_Quest3.apk",
-            "size": 193901719,
+            "name": "AngersAnimeQuest.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
+            "size": 688311998,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeVR.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
+            "size": 790864000,
             "count": 1
           }
         ]
@@ -257,50 +301,6 @@
             "name": "operation_ni_vu_ni_connu.exe",
             "url": "https://github.com/janintibo-art/operation-ni-vu-ni-connu/releases/download/v2026.12.26-1b77593/operation_ni_vu_ni_connu.exe",
             "size": 439066568,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "angers-anime",
-      "description": "",
-      "url": "https://github.com/janintibo-art/angers-anime",
-      "homepage": "https://janintibo-art.github.io/angers-anime/",
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-26T11:54:11Z",
-      "downloads": 4,
-      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "derniere-version",
-        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
-        "date": "2026-12-26T11:54:11Z",
-        "assets": [
-          {
-            "name": "AngersAnime.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
-            "size": 607642386,
-            "count": 1
-          },
-          {
-            "name": "AngersAnime.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
-            "size": 738343336,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeQuest.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
-            "size": 645889534,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeVR.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
-            "size": 738343384,
             "count": 1
           }
         ]
