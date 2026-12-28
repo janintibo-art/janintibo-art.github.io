@@ -1,35 +1,122 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-28T06:48:15.675Z",
+  "generated": "2026-12-28T11:41:49.663Z",
   "repos": [
     {
-      "name": "balade-feerique-vr",
-      "description": "Quatre balades féeriques en réalité virtuelle : kayak, canoë, rafting et canyoning (PC VR, Quest 2 et Quest 3)",
-      "url": "https://github.com/janintibo-art/balade-feerique-vr",
+      "name": "ougo-la-main-docre",
+      "description": "Jeu d'aventure et d'énigmes préhistorique pour PC et PC VR (Godot)",
+      "url": "https://github.com/janintibo-art/ougo-la-main-docre",
       "homepage": null,
       "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-28T05:38:21Z",
-      "downloads": 37,
+      "updated": "2026-12-28T11:24:22Z",
+      "downloads": 12,
+      "zip": "https://github.com/janintibo-art/ougo-la-main-docre/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v0.1.1",
+        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v0.1.1",
+        "date": "2026-12-28T11:24:23Z",
+        "assets": [
+          {
+            "name": "LICENCES.txt",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.1.1/LICENCES.txt",
+            "size": 89560,
+            "count": 1
+          },
+          {
+            "name": "OUGO-PC.exe",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.1.1/OUGO-PC.exe",
+            "size": 115616696,
+            "count": 3
+          },
+          {
+            "name": "OUGO-VR.exe",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.1.1/OUGO-VR.exe",
+            "size": 115616728,
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "asile-chambre17",
+      "description": "",
+      "url": "https://github.com/janintibo-art/asile-chambre17",
+      "homepage": "https://janintibo-art.github.io/asile-chambre17/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-28T11:22:45Z",
+      "downloads": 206,
+      "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v2026.12.26-fcd4751",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.26-fcd4751",
+        "date": "2026-12-26T14:03:40Z",
+        "assets": [
+          {
+            "name": "ASILE_Quest.apk",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-fcd4751/ASILE_Quest.apk",
+            "size": 130299455,
+            "count": 1
+          },
+          {
+            "name": "Installer_ASILE_PC_Ecran.exe",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-fcd4751/Installer_ASILE_PC_Ecran.exe",
+            "size": 76132091,
+            "count": 1
+          },
+          {
+            "name": "Installer_ASILE_PC_VR.exe",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-fcd4751/Installer_ASILE_PC_VR.exe",
+            "size": 76128573,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "balade-feerique-vr",
+      "description": "Kayak, canoë, rafting et canyoning féeriques en réalité virtuelle : quatre balades et quatre parcours extrêmes (PC VR, Quest 2 et 3)",
+      "url": "https://github.com/janintibo-art/balade-feerique-vr",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [
+        "godot",
+        "meta-quest",
+        "openxr",
+        "vr"
+      ],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-28T11:09:36Z",
+      "downloads": 44,
       "zip": "https://github.com/janintibo-art/balade-feerique-vr/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v0.2.8",
-        "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/tag/v0.2.8",
-        "date": "2026-12-27T22:11:20Z",
+        "tag": "v0.2.10",
+        "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/tag/v0.2.10",
+        "date": "2026-12-28T11:08:38Z",
         "assets": [
           {
             "name": "BaladeFeerique_PCVR.exe",
-            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.8/BaladeFeerique_PCVR.exe",
-            "size": 165140696,
-            "count": 4
+            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.10/BaladeFeerique_PCVR.exe",
+            "size": 167885568,
+            "count": 3
           },
           {
             "name": "BaladeFeerique_Quest.apk",
-            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.8/BaladeFeerique_Quest.apk",
-            "size": 137452422,
-            "count": 6
+            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.10/BaladeFeerique_Quest.apk",
+            "size": 140190169,
+            "count": 3
+          },
+          {
+            "name": "licences.txt",
+            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.10/licences.txt",
+            "size": 93746,
+            "count": 1
           }
         ]
       }
@@ -138,7 +225,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-27T12:54:15Z",
-      "downloads": 130,
+      "downloads": 132,
       "zip": "https://github.com/janintibo-art/corps-interieur/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.27-65fe12c",
@@ -243,44 +330,6 @@
             "name": "Les_Mondes_de_Travers_VR_v283.exe",
             "url": "https://github.com/janintibo-art/ile-manga/releases/download/v283/Les_Mondes_de_Travers_VR_v283.exe",
             "size": 1944229784,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "asile-chambre17",
-      "description": "",
-      "url": "https://github.com/janintibo-art/asile-chambre17",
-      "homepage": "https://janintibo-art.github.io/asile-chambre17/",
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-26T14:03:39Z",
-      "downloads": 206,
-      "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v2026.12.26-fcd4751",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.26-fcd4751",
-        "date": "2026-12-26T14:03:40Z",
-        "assets": [
-          {
-            "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-fcd4751/ASILE_Quest.apk",
-            "size": 130299455,
-            "count": 1
-          },
-          {
-            "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-fcd4751/Installer_ASILE_PC_Ecran.exe",
-            "size": 76132091,
-            "count": 1
-          },
-          {
-            "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-fcd4751/Installer_ASILE_PC_VR.exe",
-            "size": 76128573,
             "count": 1
           }
         ]
