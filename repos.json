@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-28T11:48:53.408Z",
+  "generated": "2026-12-28T22:35:28.210Z",
   "repos": [
     {
       "name": "ougo-la-main-docre",
@@ -11,69 +11,245 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-28T11:46:43Z",
-      "downloads": 14,
+      "updated": "2026-12-28T19:59:45Z",
+      "downloads": 48,
       "zip": "https://github.com/janintibo-art/ougo-la-main-docre/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v0.1.1",
-        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v0.1.1",
-        "date": "2026-12-28T11:24:23Z",
+        "tag": "v0.5.0",
+        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v0.5.0",
+        "date": "2026-12-28T19:55:35Z",
         "assets": [
           {
             "name": "LICENCES.txt",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.1.1/LICENCES.txt",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.5.0/LICENCES.txt",
             "size": 89560,
             "count": 1
           },
           {
             "name": "OUGO-PC.exe",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.1.1/OUGO-PC.exe",
-            "size": 115616696,
-            "count": 4
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.5.0/OUGO-PC.exe",
+            "size": 164684072,
+            "count": 3
+          },
+          {
+            "name": "OUGO-Quest.apk",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.5.0/OUGO-Quest.apk",
+            "size": 137751333,
+            "count": 3
           },
           {
             "name": "OUGO-VR.exe",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.1.1/OUGO-VR.exe",
-            "size": 115616728,
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.5.0/OUGO-VR.exe",
+            "size": 164684104,
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "nova-strike",
+      "description": "",
+      "url": "https://github.com/janintibo-art/nova-strike",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-28T19:05:59Z",
+      "downloads": 3,
+      "zip": "https://github.com/janintibo-art/nova-strike/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "dernier",
+        "url": "https://github.com/janintibo-art/nova-strike/releases/tag/dernier",
+        "date": "2026-12-28T19:06:00Z",
+        "assets": [
+          {
+            "name": "NovaStrike.apk",
+            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike.apk",
+            "size": 77896520,
+            "count": 1
+          },
+          {
+            "name": "NovaStrike_Quest.apk",
+            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Quest.apk",
+            "size": 132338826,
+            "count": 1
+          },
+          {
+            "name": "NovaStrike_Windows.zip",
+            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Windows.zip",
+            "size": 87544150,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "ile-manga",
+      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
+      "url": "https://github.com/janintibo-art/ile-manga",
+      "homepage": "https://janintibo-art.github.io/ile-manga/",
+      "language": "GDScript",
+      "topics": [
+        "aventure",
+        "godot",
+        "jeu",
+        "quest3",
+        "vr"
+      ],
+      "fork": false,
+      "stars": 1,
+      "updated": "2026-12-28T18:19:08Z",
+      "downloads": 878,
+      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v285",
+        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v285",
+        "date": "2026-12-28T18:19:08Z",
+        "assets": [
+          {
+            "name": "Les_Mondes_de_Travers_Installation_v285.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v285/Les_Mondes_de_Travers_Installation_v285.exe",
+            "size": 1356600693,
+            "count": 0
+          },
+          {
+            "name": "Les_Mondes_de_Travers_PC_v285.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v285/Les_Mondes_de_Travers_PC_v285.exe",
+            "size": 1944716856,
+            "count": 1
+          },
+          {
+            "name": "Les_Mondes_de_Travers_VR_Installation_v285.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v285/Les_Mondes_de_Travers_VR_Installation_v285.exe",
+            "size": 1356600820,
+            "count": 0
+          },
+          {
+            "name": "Les_Mondes_de_Travers_VR_v285.exe",
+            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v285/Les_Mondes_de_Travers_VR_v285.exe",
+            "size": 1944716904,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "turbo-toupie",
+      "description": "Turbo Toupie : un jeu de karts en jouets, pour PC, PC VR et Meta Quest 3",
+      "url": "https://github.com/janintibo-art/turbo-toupie",
+      "homepage": null,
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-28T18:13:32Z",
+      "downloads": 6,
+      "zip": "https://github.com/janintibo-art/turbo-toupie/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "dernier",
+        "url": "https://github.com/janintibo-art/turbo-toupie/releases/tag/dernier",
+        "date": "2026-12-28T15:02:41Z",
+        "assets": [
+          {
+            "name": "TurboToupie_PC.zip",
+            "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_PC.zip",
+            "size": 69968556,
+            "count": 1
+          },
+          {
+            "name": "TurboToupie_PC_VR.zip",
+            "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_PC_VR.zip",
+            "size": 69968590,
+            "count": 1
+          },
+          {
+            "name": "TurboToupie_Quest3.apk",
+            "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_Quest3.apk",
+            "size": 114833343,
             "count": 4
           }
         ]
       }
     },
     {
-      "name": "asile-chambre17",
+      "name": "angers-anime",
       "description": "",
-      "url": "https://github.com/janintibo-art/asile-chambre17",
-      "homepage": "https://janintibo-art.github.io/asile-chambre17/",
+      "url": "https://github.com/janintibo-art/angers-anime",
+      "homepage": "https://janintibo-art.github.io/angers-anime/",
+      "language": "Python",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-28T15:19:26Z",
+      "downloads": 4,
+      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "derniere-version",
+        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
+        "date": "2026-12-28T15:19:27Z",
+        "assets": [
+          {
+            "name": "AngersAnime.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
+            "size": 699003270,
+            "count": 1
+          },
+          {
+            "name": "AngersAnime.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
+            "size": 834010416,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeQuest.apk",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
+            "size": 699931105,
+            "count": 1
+          },
+          {
+            "name": "AngersAnimeVR.exe",
+            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
+            "size": 834010464,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "planetatium",
+      "description": "Planétarium interactif et éducatif en français",
+      "url": "https://github.com/janintibo-art/planetatium",
+      "homepage": null,
       "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-28T11:44:42Z",
-      "downloads": 206,
-      "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
+      "updated": "2026-12-28T14:22:01Z",
+      "downloads": 49,
+      "zip": "https://github.com/janintibo-art/planetatium/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.28-a785ec4",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.28-a785ec4",
-        "date": "2026-12-28T11:44:43Z",
+        "tag": "v7.1",
+        "url": "https://github.com/janintibo-art/planetatium/releases/tag/v7.1",
+        "date": "2026-12-28T14:22:01Z",
         "assets": [
           {
-            "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.28-a785ec4/ASILE_Quest.apk",
-            "size": 130327857,
+            "name": "LICENCES.md",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.1/LICENCES.md",
+            "size": 2981,
             "count": 0
           },
           {
-            "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.28-a785ec4/Installer_ASILE_PC_Ecran.exe",
-            "size": 76161843,
-            "count": 0
+            "name": "planetatium_pc_vr_v7_1.zip",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.1/planetatium_pc_vr_v7_1.zip",
+            "size": 182570153,
+            "count": 2
           },
           {
-            "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.28-a785ec4/Installer_ASILE_PC_VR.exe",
-            "size": 76159089,
-            "count": 0
+            "name": "Planetatium_Quest3.apk",
+            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.1/Planetatium_Quest3.apk",
+            "size": 212294274,
+            "count": 3
           }
         ]
       }
@@ -92,124 +268,68 @@
       ],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-28T11:43:46Z",
-      "downloads": 44,
+      "updated": "2026-12-28T14:12:20Z",
+      "downloads": 51,
       "zip": "https://github.com/janintibo-art/balade-feerique-vr/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v0.2.10",
-        "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/tag/v0.2.10",
-        "date": "2026-12-28T11:08:38Z",
+        "tag": "v0.2.11",
+        "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/tag/v0.2.11",
+        "date": "2026-12-28T14:12:21Z",
         "assets": [
           {
             "name": "BaladeFeerique_PCVR.exe",
-            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.10/BaladeFeerique_PCVR.exe",
-            "size": 167885568,
-            "count": 3
+            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.11/BaladeFeerique_PCVR.exe",
+            "size": 167887888,
+            "count": 1
           },
           {
             "name": "BaladeFeerique_Quest.apk",
-            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.10/BaladeFeerique_Quest.apk",
-            "size": 140190169,
-            "count": 3
+            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.11/BaladeFeerique_Quest.apk",
+            "size": 140192453,
+            "count": 2
           },
           {
             "name": "licences.txt",
-            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.10/licences.txt",
+            "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.11/licences.txt",
             "size": 93746,
-            "count": 1
+            "count": 0
           }
         ]
       }
     },
     {
-      "name": "angers-anime",
+      "name": "asile-chambre17",
       "description": "",
-      "url": "https://github.com/janintibo-art/angers-anime",
-      "homepage": "https://janintibo-art.github.io/angers-anime/",
-      "language": "Python",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-27T16:51:53Z",
-      "downloads": 4,
-      "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "derniere-version",
-        "url": "https://github.com/janintibo-art/angers-anime/releases/tag/derniere-version",
-        "date": "2026-12-27T16:51:54Z",
-        "assets": [
-          {
-            "name": "AngersAnime.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.apk",
-            "size": 688592802,
-            "count": 1
-          },
-          {
-            "name": "AngersAnime.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
-            "size": 821369752,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeQuest.apk",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeQuest.apk",
-            "size": 703234410,
-            "count": 1
-          },
-          {
-            "name": "AngersAnimeVR.exe",
-            "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnimeVR.exe",
-            "size": 821369800,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "planetatium",
-      "description": "Planétarium interactif et éducatif en français",
-      "url": "https://github.com/janintibo-art/planetatium",
-      "homepage": null,
+      "url": "https://github.com/janintibo-art/asile-chambre17",
+      "homepage": "https://janintibo-art.github.io/asile-chambre17/",
       "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-27T13:21:08Z",
-      "downloads": 37,
-      "zip": "https://github.com/janintibo-art/planetatium/archive/refs/heads/main.zip",
+      "updated": "2026-12-28T11:44:42Z",
+      "downloads": 209,
+      "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v7.0",
-        "url": "https://github.com/janintibo-art/planetatium/releases/tag/v7.0",
-        "date": "2026-12-27T13:07:43Z",
+        "tag": "v2026.12.28-a785ec4",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.28-a785ec4",
+        "date": "2026-12-28T11:44:43Z",
         "assets": [
           {
-            "name": "LICENCES.md",
-            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/LICENCES.md",
-            "size": 2981,
+            "name": "ASILE_Quest.apk",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.28-a785ec4/ASILE_Quest.apk",
+            "size": 130327857,
             "count": 1
           },
           {
-            "name": "Planetatium_Android.apk",
-            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/Planetatium_Android.apk",
-            "size": 220619959,
-            "count": 3
-          },
-          {
-            "name": "planetatium_pc_v7.zip",
-            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/planetatium_pc_v7.zip",
-            "size": 873022550,
+            "name": "Installer_ASILE_PC_Ecran.exe",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.28-a785ec4/Installer_ASILE_PC_Ecran.exe",
+            "size": 76161843,
             "count": 1
           },
           {
-            "name": "planetatium_pc_vr_v7.zip",
-            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/planetatium_pc_vr_v7.zip",
-            "size": 211502272,
-            "count": 1
-          },
-          {
-            "name": "Planetatium_Quest3.apk",
-            "url": "https://github.com/janintibo-art/planetatium/releases/download/v7.0/Planetatium_Quest3.apk",
-            "size": 212287854,
+            "name": "Installer_ASILE_PC_VR.exe",
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.28-a785ec4/Installer_ASILE_PC_VR.exe",
+            "size": 76159089,
             "count": 1
           }
         ]
@@ -286,56 +406,6 @@
       }
     },
     {
-      "name": "ile-manga",
-      "description": "Les Mondes de Travers : jeu d'aventure fantastique gratuit en monde ouvert, pour PC Windows et VR (Quest 3), fait avec Godot",
-      "url": "https://github.com/janintibo-art/ile-manga",
-      "homepage": "https://janintibo-art.github.io/ile-manga/",
-      "language": "GDScript",
-      "topics": [
-        "aventure",
-        "godot",
-        "jeu",
-        "quest3",
-        "vr"
-      ],
-      "fork": false,
-      "stars": 1,
-      "updated": "2026-12-26T16:20:02Z",
-      "downloads": 872,
-      "zip": "https://github.com/janintibo-art/ile-manga/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v283",
-        "url": "https://github.com/janintibo-art/ile-manga/releases/tag/v283",
-        "date": "2026-12-26T16:20:03Z",
-        "assets": [
-          {
-            "name": "Les_Mondes_de_Travers_Installation_v283.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v283/Les_Mondes_de_Travers_Installation_v283.exe",
-            "size": 1356362888,
-            "count": 1
-          },
-          {
-            "name": "Les_Mondes_de_Travers_PC_v283.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v283/Les_Mondes_de_Travers_PC_v283.exe",
-            "size": 1944229736,
-            "count": 2
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_Installation_v283.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v283/Les_Mondes_de_Travers_VR_Installation_v283.exe",
-            "size": 1356362810,
-            "count": 1
-          },
-          {
-            "name": "Les_Mondes_de_Travers_VR_v283.exe",
-            "url": "https://github.com/janintibo-art/ile-manga/releases/download/v283/Les_Mondes_de_Travers_VR_v283.exe",
-            "size": 1944229784,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
       "name": "liberte",
       "description": "",
       "url": "https://github.com/janintibo-art/liberte",
@@ -402,44 +472,6 @@
       "release": null
     },
     {
-      "name": "turbo-toupie",
-      "description": "Turbo Toupie : un jeu de karts en jouets, pour PC, PC VR et Meta Quest 3",
-      "url": "https://github.com/janintibo-art/turbo-toupie",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-26T08:11:21Z",
-      "downloads": 6,
-      "zip": "https://github.com/janintibo-art/turbo-toupie/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "dernier",
-        "url": "https://github.com/janintibo-art/turbo-toupie/releases/tag/dernier",
-        "date": "2026-12-26T08:11:21Z",
-        "assets": [
-          {
-            "name": "TurboToupie_PC.zip",
-            "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_PC.zip",
-            "size": 69966133,
-            "count": 1
-          },
-          {
-            "name": "TurboToupie_PC_VR.zip",
-            "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_PC_VR.zip",
-            "size": 69966153,
-            "count": 1
-          },
-          {
-            "name": "TurboToupie_Quest3.apk",
-            "url": "https://github.com/janintibo-art/turbo-toupie/releases/download/dernier/TurboToupie_Quest3.apk",
-            "size": 114829092,
-            "count": 4
-          }
-        ]
-      }
-    },
-    {
       "name": "mandala-vr",
       "description": "",
       "url": "https://github.com/janintibo-art/mandala-vr",
@@ -449,7 +481,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-26T08:08:43Z",
-      "downloads": 5,
+      "downloads": 6,
       "zip": "https://github.com/janintibo-art/mandala-vr/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
@@ -460,7 +492,7 @@
             "name": "mandala_vr.apk",
             "url": "https://github.com/janintibo-art/mandala-vr/releases/download/derniere-version/mandala_vr.apk",
             "size": 79006470,
-            "count": 5
+            "count": 6
           }
         ]
       }
@@ -524,44 +556,6 @@
             "name": "ia_manager.exe",
             "url": "https://github.com/janintibo-art/ia-manager/releases/download/v1.0.196/ia_manager.exe",
             "size": 44635617,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "nova-strike",
-      "description": "",
-      "url": "https://github.com/janintibo-art/nova-strike",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-24T16:32:01Z",
-      "downloads": 5,
-      "zip": "https://github.com/janintibo-art/nova-strike/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "dernier",
-        "url": "https://github.com/janintibo-art/nova-strike/releases/tag/dernier",
-        "date": "2026-12-24T16:32:01Z",
-        "assets": [
-          {
-            "name": "NovaStrike.apk",
-            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike.apk",
-            "size": 77892269,
-            "count": 1
-          },
-          {
-            "name": "NovaStrike_Quest.apk",
-            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Quest.apk",
-            "size": 132334951,
-            "count": 3
-          },
-          {
-            "name": "NovaStrike_Windows.zip",
-            "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Windows.zip",
-            "size": 87540260,
             "count": 1
           }
         ]
