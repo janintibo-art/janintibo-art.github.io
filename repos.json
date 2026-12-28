@@ -1,18 +1,18 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-28T11:41:49.663Z",
+  "generated": "2026-12-28T11:48:53.408Z",
   "repos": [
     {
       "name": "ougo-la-main-docre",
       "description": "Jeu d'aventure et d'énigmes préhistorique pour PC et PC VR (Godot)",
       "url": "https://github.com/janintibo-art/ougo-la-main-docre",
-      "homepage": null,
+      "homepage": "https://janintibo-art.github.io/ougo-la-main-docre/",
       "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-28T11:24:22Z",
-      "downloads": 12,
+      "updated": "2026-12-28T11:46:43Z",
+      "downloads": 14,
       "zip": "https://github.com/janintibo-art/ougo-la-main-docre/archive/refs/heads/main.zip",
       "release": {
         "tag": "v0.1.1",
@@ -29,13 +29,13 @@
             "name": "OUGO-PC.exe",
             "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.1.1/OUGO-PC.exe",
             "size": 115616696,
-            "count": 3
+            "count": 4
           },
           {
             "name": "OUGO-VR.exe",
             "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.1.1/OUGO-VR.exe",
             "size": 115616728,
-            "count": 3
+            "count": 4
           }
         ]
       }
@@ -49,31 +49,31 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-28T11:22:45Z",
+      "updated": "2026-12-28T11:44:42Z",
       "downloads": 206,
       "zip": "https://github.com/janintibo-art/asile-chambre17/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v2026.12.26-fcd4751",
-        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.26-fcd4751",
-        "date": "2026-12-26T14:03:40Z",
+        "tag": "v2026.12.28-a785ec4",
+        "url": "https://github.com/janintibo-art/asile-chambre17/releases/tag/v2026.12.28-a785ec4",
+        "date": "2026-12-28T11:44:43Z",
         "assets": [
           {
             "name": "ASILE_Quest.apk",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-fcd4751/ASILE_Quest.apk",
-            "size": 130299455,
-            "count": 1
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.28-a785ec4/ASILE_Quest.apk",
+            "size": 130327857,
+            "count": 0
           },
           {
             "name": "Installer_ASILE_PC_Ecran.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-fcd4751/Installer_ASILE_PC_Ecran.exe",
-            "size": 76132091,
-            "count": 1
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.28-a785ec4/Installer_ASILE_PC_Ecran.exe",
+            "size": 76161843,
+            "count": 0
           },
           {
             "name": "Installer_ASILE_PC_VR.exe",
-            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.26-fcd4751/Installer_ASILE_PC_VR.exe",
-            "size": 76128573,
-            "count": 1
+            "url": "https://github.com/janintibo-art/asile-chambre17/releases/download/v2026.12.28-a785ec4/Installer_ASILE_PC_VR.exe",
+            "size": 76159089,
+            "count": 0
           }
         ]
       }
@@ -82,7 +82,7 @@
       "name": "balade-feerique-vr",
       "description": "Kayak, canoë, rafting et canyoning féeriques en réalité virtuelle : quatre balades et quatre parcours extrêmes (PC VR, Quest 2 et 3)",
       "url": "https://github.com/janintibo-art/balade-feerique-vr",
-      "homepage": null,
+      "homepage": "https://janintibo-art.github.io/balade-feerique-vr/",
       "language": "GDScript",
       "topics": [
         "godot",
@@ -92,7 +92,7 @@
       ],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-28T11:09:36Z",
+      "updated": "2026-12-28T11:43:46Z",
       "downloads": 44,
       "zip": "https://github.com/janintibo-art/balade-feerique-vr/archive/refs/heads/main.zip",
       "release": {
