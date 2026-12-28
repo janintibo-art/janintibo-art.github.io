@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-27T22:23:45.700Z",
+  "generated": "2026-12-28T06:48:15.675Z",
   "repos": [
     {
       "name": "balade-feerique-vr",
@@ -11,8 +11,8 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-27T22:11:19Z",
-      "downloads": 27,
+      "updated": "2026-12-28T05:38:21Z",
+      "downloads": 37,
       "zip": "https://github.com/janintibo-art/balade-feerique-vr/archive/refs/heads/main.zip",
       "release": {
         "tag": "v0.2.8",
@@ -23,13 +23,13 @@
             "name": "BaladeFeerique_PCVR.exe",
             "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.8/BaladeFeerique_PCVR.exe",
             "size": 165140696,
-            "count": 0
+            "count": 4
           },
           {
             "name": "BaladeFeerique_Quest.apk",
             "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.8/BaladeFeerique_Quest.apk",
             "size": 137452422,
-            "count": 0
+            "count": 6
           }
         ]
       }
@@ -88,7 +88,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-27T13:21:08Z",
-      "downloads": 35,
+      "downloads": 37,
       "zip": "https://github.com/janintibo-art/planetatium/archive/refs/heads/main.zip",
       "release": {
         "tag": "v7.0",
@@ -426,7 +426,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-26T04:50:16Z",
-      "downloads": 5,
+      "downloads": 6,
       "zip": "https://github.com/janintibo-art/jeu-vr-tir/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
@@ -449,7 +449,7 @@
             "name": "jeu_vr_tir_quest3.apk",
             "url": "https://github.com/janintibo-art/jeu-vr-tir/releases/download/derniere-version/jeu_vr_tir_quest3.apk",
             "size": 167749768,
-            "count": 3
+            "count": 4
           }
         ]
       }
