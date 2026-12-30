@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-29T20:03:25.909Z",
+  "generated": "2026-12-30T06:40:03.401Z",
   "repos": [
     {
       "name": "aurelune-royaume-des-essences",
@@ -11,31 +11,31 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-29T19:54:10Z",
-      "downloads": 26,
+      "updated": "2026-12-30T06:33:01Z",
+      "downloads": 34,
       "zip": "https://github.com/janintibo-art/aurelune-royaume-des-essences/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v0.7.0",
-        "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/tag/v0.7.0",
-        "date": "2026-12-29T16:24:12Z",
+        "tag": "v0.9.0",
+        "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/tag/v0.9.0",
+        "date": "2026-12-30T04:41:40Z",
         "assets": [
           {
             "name": "Aurelune-Quest.apk",
-            "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.7.0/Aurelune-Quest.apk",
-            "size": 141000436,
+            "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.9.0/Aurelune-Quest.apk",
+            "size": 152272867,
             "count": 2
           },
           {
             "name": "Aurelune.exe",
-            "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.7.0/Aurelune.exe",
-            "size": 168500448,
+            "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.9.0/Aurelune.exe",
+            "size": 179903424,
             "count": 2
           },
           {
             "name": "LICENCES.txt",
-            "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.7.0/LICENCES.txt",
+            "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.9.0/LICENCES.txt",
             "size": 89573,
-            "count": 1
+            "count": 0
           }
         ]
       }
@@ -49,37 +49,37 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-29T18:11:24Z",
-      "downloads": 71,
+      "updated": "2026-12-29T20:19:42Z",
+      "downloads": 77,
       "zip": "https://github.com/janintibo-art/ougo-la-main-docre/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v0.8.0",
-        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v0.8.0",
-        "date": "2026-12-29T18:11:24Z",
+        "tag": "v1.0.0",
+        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v1.0.0",
+        "date": "2026-12-29T20:19:42Z",
         "assets": [
           {
             "name": "LICENCES.txt",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.8.0/LICENCES.txt",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.0.0/LICENCES.txt",
             "size": 89560,
             "count": 0
           },
           {
             "name": "OUGO-PC.exe",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.8.0/OUGO-PC.exe",
-            "size": 210226064,
-            "count": 1
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.0.0/OUGO-PC.exe",
+            "size": 230779880,
+            "count": 2
           },
           {
             "name": "OUGO-Quest.apk",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.8.0/OUGO-Quest.apk",
-            "size": 182368026,
-            "count": 1
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.0.0/OUGO-Quest.apk",
+            "size": 202281976,
+            "count": 2
           },
           {
             "name": "OUGO-VR.exe",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v0.8.0/OUGO-VR.exe",
-            "size": 210226096,
-            "count": 1
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.0.0/OUGO-VR.exe",
+            "size": 230779912,
+            "count": 2
           }
         ]
       }
