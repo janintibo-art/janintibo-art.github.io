@@ -1992,6 +1992,140 @@
     "captures/ougo-la-main-docre-7.webp",
     "captures/ougo-la-main-docre-8.webp"
    ]
+  },
+  "planetatium": {
+   "t": "Planetatium",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Meta Quest 3",
+    "Windows",
+    "Android"
+   ],
+   "tag": "Le planétarium à visiter en VR, sur PC ou sur téléphone : 509 destinations, en français.",
+   "desc": "Pars de la Terre et va où tu veux : autour de Saturne, au bord d'un trou noir, dans une nébuleuse ou jusqu'à la galaxie d'Andromède. Pose-toi sur Mars pour voir un coucher de Soleil bleu, ou sur Encelade avec Saturne au-dessus de la tête. Revis de vraies éclipses et retrouve le ciel de ce soir. Chaque astre a sa fiche, simple à lire et à écouter, avec des visites guidées, un quiz et des médailles à gagner. Sur téléphone, le mode GPS montre les étoiles qui sont en face de toi. Les positions des planètes et des étoiles sont calculées avec de vraies données scientifiques ; les nébuleuses, les trous noirs et les paysages au sol sont des vues d'artiste. Déjà essayé sur Quest 3, sur PC et sur téléphone. La version PC VR attend encore son premier essai avec un casque relié au PC : dis-moi comment ça se passe chez toi.",
+   "feat": [
+    "509 destinations : planètes, lunes, étoiles, galaxies, sondes",
+    "12 mondes où se poser pour regarder le ciel",
+    "13 vraies éclipses, vues du sol ou de l'espace",
+    "14 visites guidées, un quiz et des médailles",
+    "Mode GPS sur téléphone : pointe le ciel, il te dit quoi",
+    "Quest 3, PC VR, PC ultra HD et Android"
+   ],
+   "img": [
+    "captures/planetatium-1.webp",
+    "captures/planetatium-2.webp",
+    "captures/planetatium-3.webp",
+    "captures/planetatium-4.webp",
+    "captures/planetatium-5.webp",
+    "captures/planetatium-6.webp",
+    "captures/planetatium-7.webp",
+    "captures/planetatium-8.webp",
+    "captures/planetatium-9.webp",
+    "captures/planetatium-10.webp",
+    "captures/planetatium-11.webp",
+    "captures/planetatium-12.webp"
+   ],
+   "leg": [
+    "Saturne et ses anneaux",
+    "Sagittarius A*, le trou noir au centre de notre galaxie",
+    "Posé sur Encelade, avec Saturne dans le ciel",
+    "La Terre et ses lieux à voir de près",
+    "Coucher de Soleil bleu sur Mars",
+    "Une éclipse totale de Soleil",
+    "La nébuleuse de l'Aigle",
+    "Jupiter et sa Grande Tache rouge",
+    "Les planètes à la même échelle",
+    "La constellation d'Orion et ses voisines",
+    "Le menu, les fiches et le cortège de Saturne",
+    "Le mode GPS, sur téléphone"
+   ],
+   "complement": true
+  },
+  "boucherie-foraine": {
+   "t": "Boucherie Foraine",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Windows",
+    "Meta Quest 3"
+   ],
+   "tag": "Course et carnage dans une fête foraine maudite, sur PC et en PC VR. Pour adultes.",
+   "desc": "Une seule règle : être le dernier qui roule. Tes adversaires te foncent dessus, la tôle se plie, les roues s'arrachent et les épaves finissent coupées en deux. Répare en roulant, choisis tes évolutions et va décrocher le championnat, avec trois boss dont tu gagnes le véhicule. Deux circuits t'attendent : la fête foraine, avec son chapiteau et sa bouche de clown géante, et Néo-Boucherie, une ville sous la pluie où un robot boucher abat son couperet sur la route. En VR, tu es assis au volant et tu l'attrapes avec les mains. Le même téléchargement contient la version écran et la version PC VR (casque relié au PC, par exemple un Quest avec Quest Link). Un troisième circuit, la Cuisine géante, arrive dans la prochaine version. Sang et violence de dessin animé : jeu réservé aux adultes.",
+   "feat": [
+    "Le dernier qui roule gagne : pas de tours, pas de chrono",
+    "2 circuits : la fête foraine et la ville cyberpunk",
+    "Championnat de 9 courses, avec 3 boss",
+    "9 véhicules, chacun avec ses évolutions",
+    "De la vraie casse : tôle, pneus, moteur, direction",
+    "PC (clavier ou manette) et PC VR, volant en main"
+   ],
+   "img": [
+    "captures/boucherie-foraine-1.webp",
+    "captures/boucherie-foraine-2.webp",
+    "captures/boucherie-foraine-3.webp",
+    "captures/boucherie-foraine-4.webp",
+    "captures/boucherie-foraine-5.webp",
+    "captures/boucherie-foraine-6.webp",
+    "captures/boucherie-foraine-7.webp",
+    "captures/boucherie-foraine-8.webp",
+    "captures/boucherie-foraine-9.webp",
+    "captures/boucherie-foraine-10.webp",
+    "captures/boucherie-foraine-11.webp"
+   ],
+   "leg": [
+    "Le Bus de ramassage, premier boss, charge devant la bouche du clown",
+    "Néo-Boucherie : dans le tube, la tête en bas",
+    "Choc de plein fouet",
+    "L'Éboueur et ses sacs piégés, sous la pluie acide",
+    "Épave coupée en deux",
+    "Sous le chapiteau",
+    "Le robot boucher vient de frapper",
+    "Accroché par le câble du Dépanneur",
+    "Le garage et les évolutions",
+    "En VR, les mains sur le volant",
+    "Bientôt : la Cuisine géante et son chef cochon"
+   ]
+  },
+  "aurelune-royaume-des-essences": {
+   "t": "Aurelune, le Royaume des Essences",
+   "cat": "Réalité virtuelle",
+   "plat": [
+    "Windows",
+    "Meta Quest 3"
+   ],
+   "tag": "Aventure, énigmes et combats dans un monde anime, sur PC, en PC VR et sur Quest.",
+   "desc": "Haru, 16 ans, répare de vieux livres avec son grand-père. Un soir de pluie, un livre l'avale et il se réveille en Aurelune, un royaume d'elfes, de nains et de gobelins, sous une lune fêlée. Lui seul sait lire l'Essence des choses et la poser ailleurs : rendre une caisse légère, geler la mer, tendre un fil entre deux îles. Neuf chapitres à vivre, un village à rebâtir, des donjons, des gardiens et des petits compagnons à trouver. Le même jeu se joue sur l'écran du PC, avec un casque relié au PC, ou directement sur Quest 2 et Quest 3. Il a déjà été essayé avec un casque relié au PC, pas encore sur un Quest seul : dis-moi comment ça se passe chez toi.",
+   "feat": [
+    "9 chapitres, de la vallée d'Aubeclaire aux Pages Blanches",
+    "8 Essences pour les énigmes et les combats",
+    "33 quêtes, 52 coffres et un village à rebâtir",
+    "24 compagnons Lumignons à trouver",
+    "2 vues en VR : en maquette ou par les yeux de Haru",
+    "PC, PC VR, Quest 2 et Quest 3"
+   ],
+   "img": [
+    "captures/aurelune-royaume-des-essences-1.webp",
+    "captures/aurelune-royaume-des-essences-2.webp",
+    "captures/aurelune-royaume-des-essences-3.webp",
+    "captures/aurelune-royaume-des-essences-4.webp",
+    "captures/aurelune-royaume-des-essences-5.webp",
+    "captures/aurelune-royaume-des-essences-6.webp",
+    "captures/aurelune-royaume-des-essences-7.webp",
+    "captures/aurelune-royaume-des-essences-8.webp",
+    "captures/aurelune-royaume-des-essences-9.webp",
+    "captures/aurelune-royaume-des-essences-10.webp"
+   ],
+   "leg": [
+    "Ourlebrume, le village des oiseaux couturiers",
+    "Sylverine, le village des elfes",
+    "La Côte des Brumes et son phare",
+    "La Bibliothèque de la Fêlure",
+    "L'attaque à deux, avec Nilwen",
+    "Sur le dos de la Vieille Marée",
+    "Le lac de cristal",
+    "Le bazar des gobelins",
+    "Raturville, le village à moitié dessiné",
+    "Et le livre l'avale"
+   ]
   }
  }
 }

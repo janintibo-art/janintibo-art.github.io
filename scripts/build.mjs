@@ -22,6 +22,24 @@ async function gh(path, { optional = false } = {}) {
   }
 }
 
+let meta = {};
+try { meta = JSON.parse(await readFile("apps.json", "utf8")); } catch {}
+
+// Certaines applis ne republient pas tous leurs fichiers à chaque version ("complement": true dans apps.json).
+// Un fichier absent de la dernière version est alors repris de la version précédente la plus récente qui l'a.
+const base = (n) => n.toLowerCase().replace(/_v\d[\d_.]*(?=\.\w+$)/, "");
+function completer(rel, versions) {
+  const vus = new Set(rel.assets.map((a) => base(a.name)));
+  for (const v of versions) {
+    if (v.prerelease || v.draft || v.tag_name === rel.tag) continue;
+    for (const a of v.assets || []) {
+      if (vus.has(base(a.name))) continue;
+      vus.add(base(a.name));
+      rel.assets.push({ name: a.name, url: a.browser_download_url, size: a.size, count: a.download_count, tag: v.tag_name });
+    }
+  }
+}
+
 const repos = [];
 for (let page = 1; ; page++) {
   const batch = await gh(`/users/${USER}/repos?per_page=100&page=${page}&type=owner`);
@@ -38,9 +56,11 @@ for (const r of repos) {
   const rel = await gh(`/repos/${USER}/${r.name}/releases/latest`, { optional: true });
   // Total des téléchargements, toutes versions confondues (statistiques GitHub)
   let downloads = 0;
+  const versions = [];
   for (let page = 1; ; page++) {
     const list = await gh(`/repos/${USER}/${r.name}/releases?per_page=100&page=${page}`, { optional: true });
     if (!list || list.length === 0) break;
+    versions.push(...list);
     for (const x of list) for (const as of x.assets || []) downloads += as.download_count || 0;
     if (list.length < 100) break;
   }
@@ -71,6 +91,7 @@ for (const r of repos) {
         }
       : null,
   });
+  if (rel && meta.apps?.[r.name]?.complement) completer(out.at(-1).release, versions);
 }
 
 out.sort((a, b) => new Date(b.updated) - new Date(a.updated));
@@ -80,8 +101,6 @@ console.log(`${out.length} dépôts écrits dans repos.json`);
 // ---------- Référencement : liste statique, données structurées et plan du site ----------
 const SITE = `https://${USER.toLowerCase()}.github.io/`;
 const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-let meta = {};
-try { meta = JSON.parse(await readFile("apps.json", "utf8")); } catch {}
 const hidden = new Set(meta.hidden || []);
 const shown = out.filter((r) => !hidden.has(r.name));
 const info = (r) => meta.apps?.[r.name] || {};
