@@ -2048,41 +2048,49 @@
     "Windows",
     "Meta Quest 3"
    ],
-   "tag": "Course et carnage dans une fête foraine maudite, sur PC et en PC VR. Pour adultes.",
-   "desc": "Une seule règle : être le dernier qui roule. Tes adversaires te foncent dessus, la tôle se plie, les roues s'arrachent et les épaves finissent coupées en deux. Répare en roulant, choisis tes évolutions et va décrocher le championnat, avec trois boss dont tu gagnes le véhicule. Deux circuits t'attendent : la fête foraine, avec son chapiteau et sa bouche de clown géante, et Néo-Boucherie, une ville sous la pluie où un robot boucher abat son couperet sur la route. En VR, tu es assis au volant et tu l'attrapes avec les mains. Le même téléchargement contient la version écran et la version PC VR (casque relié au PC, par exemple un Quest avec Quest Link). Un troisième circuit, la Cuisine géante, arrive dans la prochaine version. Sang et violence de dessin animé : jeu réservé aux adultes.",
+   "tag": "Course et carnage, d'une fête foraine maudite à une cuisine géante, sur PC et en PC VR. Pour adultes.",
+   "desc": "Une seule règle : être le dernier qui roule. Tes adversaires te foncent dessus, la tôle se plie, les roues s'arrachent et les épaves finissent coupées en deux. Répare en roulant, choisis tes évolutions et va décrocher le championnat, avec quatre boss dont tu gagnes le véhicule. Trois circuits t'attendent : la fête foraine, avec son chapiteau et sa bouche de clown géante, Néo-Boucherie, une ville sous la pluie où un robot boucher abat son couperet sur la route, et la Cuisine géante, où les véhicules font la taille de jouets sur le plan de travail d'un chef cochon. En VR, tu es assis au volant et tu l'attrapes avec les mains. Le même téléchargement contient la version écran et la version PC VR (casque relié au PC, par exemple un Quest avec Quest Link). Sang et violence de dessin animé : jeu réservé aux adultes.",
    "feat": [
     "Le dernier qui roule gagne : pas de tours, pas de chrono",
-    "2 circuits : la fête foraine et la ville cyberpunk",
-    "Championnat de 9 courses, avec 3 boss",
-    "9 véhicules, chacun avec ses évolutions",
+    "3 circuits : la fête foraine, la ville cyberpunk et la cuisine géante",
+    "Championnat de 12 courses, avec 4 boss",
+    "10 véhicules, chacun avec ses évolutions",
     "De la vraie casse : tôle, pneus, moteur, direction",
     "PC (clavier ou manette) et PC VR, volant en main"
    ],
    "img": [
     "captures/boucherie-foraine-1.webp",
     "captures/boucherie-foraine-2.webp",
+    "captures/boucherie-foraine-11.webp",
+    "captures/boucherie-foraine-12.webp",
     "captures/boucherie-foraine-3.webp",
     "captures/boucherie-foraine-4.webp",
     "captures/boucherie-foraine-5.webp",
+    "captures/boucherie-foraine-13.webp",
     "captures/boucherie-foraine-6.webp",
     "captures/boucherie-foraine-7.webp",
     "captures/boucherie-foraine-8.webp",
+    "captures/boucherie-foraine-14.webp",
     "captures/boucherie-foraine-9.webp",
     "captures/boucherie-foraine-10.webp",
-    "captures/boucherie-foraine-11.webp"
+    "captures/boucherie-foraine-15.webp"
    ],
    "leg": [
     "Le Bus de ramassage, premier boss, charge devant la bouche du clown",
     "Néo-Boucherie : dans le tube, la tête en bas",
+    "La Cuisine géante et son chef cochon",
+    "Carnage sur la nappe",
     "Choc de plein fouet",
     "L'Éboueur et ses sacs piégés, sous la pluie acide",
     "Épave coupée en deux",
+    "La Friteuse, dernier boss, et son huile bouillante",
     "Sous le chapiteau",
     "Le robot boucher vient de frapper",
     "Accroché par le câble du Dépanneur",
+    "Dans le macaroni géant",
     "Le garage et les évolutions",
     "En VR, les mains sur le volant",
-    "Bientôt : la Cuisine géante et son chef cochon"
+    "Le chef vu du siège, en VR"
    ]
   },
   "aurelune-royaume-des-essences": {
