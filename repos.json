@@ -1,41 +1,67 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-31T10:24:54.790Z",
+  "generated": "2026-12-31T11:32:44.789Z",
   "repos": [
     {
-      "name": "aurelune-royaume-des-essences",
-      "description": "Jeu d'aventure, d'énigmes et de combat dans un style anime, pour PC Windows, PC VR, Quest 2 et Quest 3",
-      "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences",
+      "name": "boucherie-foraine",
+      "description": "Course et carnage dans une fête foraine maudite, la nuit. Jeu Windows, version PC et version PC VR.",
+      "url": "https://github.com/janintibo-art/boucherie-foraine",
       "homepage": null,
       "language": "GDScript",
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2026-12-31T10:04:58Z",
-      "downloads": 80,
+      "updated": "2026-12-31T11:28:40Z",
+      "downloads": 5,
+      "zip": "https://github.com/janintibo-art/boucherie-foraine/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v6",
+        "url": "https://github.com/janintibo-art/boucherie-foraine/releases/tag/v6",
+        "date": "2026-12-31T11:28:41Z",
+        "assets": [
+          {
+            "name": "boucherie_foraine_v6.zip",
+            "url": "https://github.com/janintibo-art/boucherie-foraine/releases/download/v6/boucherie_foraine_v6.zip",
+            "size": 248260232,
+            "count": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "aurelune-royaume-des-essences",
+      "description": "Jeu d'aventure, d'énigmes et de combat dans un style anime, pour PC Windows, PC VR, Quest 2 et Quest 3",
+      "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences",
+      "homepage": "https://janintibo-art.github.io/aurelune-royaume-des-essences/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2026-12-31T11:03:56Z",
+      "downloads": 91,
       "zip": "https://github.com/janintibo-art/aurelune-royaume-des-essences/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v0.16.0",
-        "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/tag/v0.16.0",
-        "date": "2026-12-31T07:26:12Z",
+        "tag": "v0.17.0",
+        "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/tag/v0.17.0",
+        "date": "2026-12-31T10:33:40Z",
         "assets": [
           {
             "name": "Aurelune-Quest.apk",
-            "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.16.0/Aurelune-Quest.apk",
-            "size": 213773801,
-            "count": 2
+            "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.17.0/Aurelune-Quest.apk",
+            "size": 218024328,
+            "count": 5
           },
           {
             "name": "Aurelune.exe",
-            "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.16.0/Aurelune.exe",
-            "size": 242214544,
-            "count": 2
+            "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.17.0/Aurelune.exe",
+            "size": 246522808,
+            "count": 3
           },
           {
             "name": "LICENCES.txt",
-            "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.16.0/LICENCES.txt",
+            "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.17.0/LICENCES.txt",
             "size": 89573,
-            "count": 1
+            "count": 3
           }
         ]
       }
@@ -321,7 +347,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-28T14:12:20Z",
-      "downloads": 51,
+      "downloads": 52,
       "zip": "https://github.com/janintibo-art/balade-feerique-vr/archive/refs/heads/main.zip",
       "release": {
         "tag": "v0.2.11",
@@ -338,7 +364,7 @@
             "name": "BaladeFeerique_Quest.apk",
             "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.11/BaladeFeerique_Quest.apk",
             "size": 140192453,
-            "count": 2
+            "count": 3
           },
           {
             "name": "licences.txt",
@@ -426,32 +452,6 @@
             "name": "CorpsInterieurVR.exe",
             "url": "https://github.com/janintibo-art/corps-interieur/releases/download/v2026.12.27-65fe12c/CorpsInterieurVR.exe",
             "size": 279855712,
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "name": "boucherie-foraine",
-      "description": "Course et carnage dans une fête foraine maudite, la nuit. Jeu Windows, version PC et version PC VR.",
-      "url": "https://github.com/janintibo-art/boucherie-foraine",
-      "homepage": null,
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-27T10:10:12Z",
-      "downloads": 5,
-      "zip": "https://github.com/janintibo-art/boucherie-foraine/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v5",
-        "url": "https://github.com/janintibo-art/boucherie-foraine/releases/tag/v5",
-        "date": "2026-12-26T20:31:37Z",
-        "assets": [
-          {
-            "name": "boucherie_foraine_v5.zip",
-            "url": "https://github.com/janintibo-art/boucherie-foraine/releases/download/v5/boucherie_foraine_v5.zip",
-            "size": 210132629,
             "count": 1
           }
         ]
