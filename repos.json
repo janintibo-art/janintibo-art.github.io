@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2027-01-01T07:03:57.416Z",
+  "generated": "2027-01-01T11:45:44.940Z",
   "repos": [
     {
       "name": "ougo-la-main-docre",
@@ -11,37 +11,37 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2027-01-01T00:16:42Z",
-      "downloads": 97,
+      "updated": "2027-01-01T11:44:29Z",
+      "downloads": 100,
       "zip": "https://github.com/janintibo-art/ougo-la-main-docre/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v1.1.3",
-        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v1.1.3",
-        "date": "2027-01-01T00:16:42Z",
+        "tag": "v1.1.5",
+        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v1.1.5",
+        "date": "2027-01-01T11:32:36Z",
         "assets": [
           {
             "name": "LICENCES.txt",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.3/LICENCES.txt",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.5/LICENCES.txt",
             "size": 89560,
             "count": 0
           },
           {
             "name": "OUGO-PC.exe",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.3/OUGO-PC.exe",
-            "size": 230788008,
-            "count": 1
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.5/OUGO-PC.exe",
+            "size": 265792240,
+            "count": 0
           },
           {
             "name": "OUGO-Quest.apk",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.3/OUGO-Quest.apk",
-            "size": 202289500,
-            "count": 1
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.5/OUGO-Quest.apk",
+            "size": 235556874,
+            "count": 0
           },
           {
             "name": "OUGO-VR.exe",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.3/OUGO-VR.exe",
-            "size": 230788040,
-            "count": 1
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.5/OUGO-VR.exe",
+            "size": 265792272,
+            "count": 0
           }
         ]
       }
