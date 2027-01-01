@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2027-01-01T11:45:44.940Z",
+  "generated": "2027-01-01T19:57:29.645Z",
   "repos": [
     {
       "name": "ougo-la-main-docre",
@@ -11,37 +11,37 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2027-01-01T11:44:29Z",
-      "downloads": 100,
+      "updated": "2027-01-01T19:56:00Z",
+      "downloads": 115,
       "zip": "https://github.com/janintibo-art/ougo-la-main-docre/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v1.1.5",
-        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v1.1.5",
-        "date": "2027-01-01T11:32:36Z",
+        "tag": "v1.1.9",
+        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v1.1.9",
+        "date": "2027-01-01T19:00:44Z",
         "assets": [
           {
             "name": "LICENCES.txt",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.5/LICENCES.txt",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.9/LICENCES.txt",
             "size": 89560,
             "count": 0
           },
           {
             "name": "OUGO-PC.exe",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.5/OUGO-PC.exe",
-            "size": 265792240,
-            "count": 0
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.9/OUGO-PC.exe",
+            "size": 291849992,
+            "count": 1
           },
           {
             "name": "OUGO-Quest.apk",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.5/OUGO-Quest.apk",
-            "size": 235556874,
-            "count": 0
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.9/OUGO-Quest.apk",
+            "size": 260086528,
+            "count": 1
           },
           {
             "name": "OUGO-VR.exe",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.5/OUGO-VR.exe",
-            "size": 265792272,
-            "count": 0
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.9/OUGO-VR.exe",
+            "size": 291850024,
+            "count": 1
           }
         ]
       }
@@ -82,7 +82,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-31T17:10:51Z",
-      "downloads": 100,
+      "downloads": 101,
       "zip": "https://github.com/janintibo-art/aurelune-royaume-des-essences/archive/refs/heads/main.zip",
       "release": {
         "tag": "v0.18.0",
@@ -99,7 +99,7 @@
             "name": "Aurelune.exe",
             "url": "https://github.com/janintibo-art/aurelune-royaume-des-essences/releases/download/v0.18.0/Aurelune.exe",
             "size": 256006824,
-            "count": 2
+            "count": 3
           },
           {
             "name": "LICENCES.txt",
@@ -120,7 +120,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-31T11:28:40Z",
-      "downloads": 9,
+      "downloads": 10,
       "zip": "https://github.com/janintibo-art/boucherie-foraine/archive/refs/heads/main.zip",
       "release": {
         "tag": "v6",
@@ -131,7 +131,7 @@
             "name": "boucherie_foraine_v6.zip",
             "url": "https://github.com/janintibo-art/boucherie-foraine/releases/download/v6/boucherie_foraine_v6.zip",
             "size": 248260232,
-            "count": 3
+            "count": 4
           }
         ]
       }
@@ -146,7 +146,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-28T19:05:59Z",
-      "downloads": 3,
+      "downloads": 5,
       "zip": "https://github.com/janintibo-art/nova-strike/archive/refs/heads/main.zip",
       "release": {
         "tag": "dernier",
@@ -157,13 +157,13 @@
             "name": "NovaStrike.apk",
             "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike.apk",
             "size": 77896520,
-            "count": 1
+            "count": 2
           },
           {
             "name": "NovaStrike_Quest.apk",
             "url": "https://github.com/janintibo-art/nova-strike/releases/download/dernier/NovaStrike_Quest.apk",
             "size": 132338826,
-            "count": 1
+            "count": 2
           },
           {
             "name": "NovaStrike_Windows.zip",
@@ -559,7 +559,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-26T08:08:43Z",
-      "downloads": 6,
+      "downloads": 7,
       "zip": "https://github.com/janintibo-art/mandala-vr/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
@@ -570,7 +570,7 @@
             "name": "mandala_vr.apk",
             "url": "https://github.com/janintibo-art/mandala-vr/releases/download/derniere-version/mandala_vr.apk",
             "size": 79006470,
-            "count": 6
+            "count": 7
           }
         ]
       }
