@@ -1973,14 +1973,16 @@
     "Windows",
     "Meta Quest 3"
    ],
-   "tag": "Aventure et énigmes préhistoriques, sur PC et en PC VR.",
-   "desc": "Ougo est un petit homme préhistorique. Sa main rouge se souvient de tout ce qu'elle touche, et il peut repeindre ces choses où il veut : un bloc pour grimper, un rondin pour traverser la rivière, un Raptounet pour chasser les Griffouilles. Il en a besoin, car le Blanc efface les couleurs du monde. Première terre jouable : la Vallée des Fougères, dix énigmes, puis la Grotte des Premières Mains et son gardien, l'Auroch Blanc. Sur l'écran du PC, ou en VR avec un casque relié au PC (Quest avec Quest Link). La VR n'a pas encore été essayée dans un vrai casque : dis-moi comment ça se passe chez toi.",
+   "tag": "Aventure et énigmes préhistoriques, sur PC, PC VR et Meta Quest.",
+   "desc": "Ougo est un petit homme préhistorique. Sa main rouge se souvient de tout ce qu'elle touche, et il peut repeindre ces choses où il veut : un bloc pour grimper, un rondin pour traverser la rivière, un Raptounet pour chasser les Griffouilles. Il en a besoin, car le Blanc efface les couleurs du monde. L'aventure est complète : dix terres, de la Vallée des Fougères au Cœur du Blanc, avec leurs villages, leurs énigmes et leurs gardiens à soigner. Sur l'écran du PC, en VR avec un casque relié au PC, ou directement sur Quest 2 et Quest 3. Nouveau dans la 1.1.5 : quatre parties sauvegardées côte à côte. Le jeu à télécharger est en français. Une version en anglais se prépare et devrait être disponible sur la boutique Meta Quest.",
    "feat": [
     "Une main qui mémorise et repeint les choses",
-    "8 empreintes, dont 3 créatures",
-    "10 énigmes, une grotte et son gardien",
+    "32 empreintes à découvrir",
+    "10 terres, avec leurs villages et leurs gardiens",
     "2 vues en VR : en maquette ou dans la peau d'Ougo",
-    "PC (clavier, souris, manette) et PC VR"
+    "4 parties sauvegardées côte à côte",
+    "PC (clavier, souris, manette), PC VR et Quest sans PC",
+    "Version anglaise à venir sur Meta Quest"
    ],
    "img": [
     "captures/ougo-la-main-docre-1.webp",
