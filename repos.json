@@ -1,7 +1,51 @@
 {
   "user": "janintibo-art",
-  "generated": "2026-12-31T19:56:20.377Z",
+  "generated": "2027-01-01T07:03:57.416Z",
   "repos": [
+    {
+      "name": "ougo-la-main-docre",
+      "description": "Jeu d'aventure et d'énigmes préhistorique pour PC et PC VR (Godot)",
+      "url": "https://github.com/janintibo-art/ougo-la-main-docre",
+      "homepage": "https://janintibo-art.github.io/ougo-la-main-docre/",
+      "language": "GDScript",
+      "topics": [],
+      "fork": false,
+      "stars": 0,
+      "updated": "2027-01-01T00:16:42Z",
+      "downloads": 97,
+      "zip": "https://github.com/janintibo-art/ougo-la-main-docre/archive/refs/heads/main.zip",
+      "release": {
+        "tag": "v1.1.3",
+        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v1.1.3",
+        "date": "2027-01-01T00:16:42Z",
+        "assets": [
+          {
+            "name": "LICENCES.txt",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.3/LICENCES.txt",
+            "size": 89560,
+            "count": 0
+          },
+          {
+            "name": "OUGO-PC.exe",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.3/OUGO-PC.exe",
+            "size": 230788008,
+            "count": 1
+          },
+          {
+            "name": "OUGO-Quest.apk",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.3/OUGO-Quest.apk",
+            "size": 202289500,
+            "count": 1
+          },
+          {
+            "name": "OUGO-VR.exe",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.3/OUGO-VR.exe",
+            "size": 230788040,
+            "count": 1
+          }
+        ]
+      }
+    },
     {
       "name": "jeux-de-glisse-vr",
       "description": "Snowboard en PC VR (Quest 3) dirigé avec la Balance Board de la Wii. Godot 4.8.",
@@ -88,50 +132,6 @@
             "url": "https://github.com/janintibo-art/boucherie-foraine/releases/download/v6/boucherie_foraine_v6.zip",
             "size": 248260232,
             "count": 3
-          }
-        ]
-      }
-    },
-    {
-      "name": "ougo-la-main-docre",
-      "description": "Jeu d'aventure et d'énigmes préhistorique pour PC et PC VR (Godot)",
-      "url": "https://github.com/janintibo-art/ougo-la-main-docre",
-      "homepage": "https://janintibo-art.github.io/ougo-la-main-docre/",
-      "language": "GDScript",
-      "topics": [],
-      "fork": false,
-      "stars": 0,
-      "updated": "2026-12-30T17:23:04Z",
-      "downloads": 87,
-      "zip": "https://github.com/janintibo-art/ougo-la-main-docre/archive/refs/heads/main.zip",
-      "release": {
-        "tag": "v1.1.0",
-        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v1.1.0",
-        "date": "2026-12-30T17:23:05Z",
-        "assets": [
-          {
-            "name": "LICENCES.txt",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.0/LICENCES.txt",
-            "size": 89560,
-            "count": 0
-          },
-          {
-            "name": "OUGO-PC.exe",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.0/OUGO-PC.exe",
-            "size": 230783624,
-            "count": 2
-          },
-          {
-            "name": "OUGO-Quest.apk",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.0/OUGO-Quest.apk",
-            "size": 202285852,
-            "count": 3
-          },
-          {
-            "name": "OUGO-VR.exe",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.0/OUGO-VR.exe",
-            "size": 230783656,
-            "count": 2
           }
         ]
       }
