@@ -1,6 +1,6 @@
 {
   "user": "janintibo-art",
-  "generated": "2027-01-01T19:57:29.645Z",
+  "generated": "2027-01-02T06:34:27.656Z",
   "repos": [
     {
       "name": "ougo-la-main-docre",
@@ -11,36 +11,36 @@
       "topics": [],
       "fork": false,
       "stars": 0,
-      "updated": "2027-01-01T19:56:00Z",
-      "downloads": 115,
+      "updated": "2027-01-01T22:27:18Z",
+      "downloads": 123,
       "zip": "https://github.com/janintibo-art/ougo-la-main-docre/archive/refs/heads/main.zip",
       "release": {
-        "tag": "v1.1.9",
-        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v1.1.9",
-        "date": "2027-01-01T19:00:44Z",
+        "tag": "v1.1.11",
+        "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/tag/v1.1.11",
+        "date": "2027-01-01T22:27:18Z",
         "assets": [
           {
             "name": "LICENCES.txt",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.9/LICENCES.txt",
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.11/LICENCES.txt",
             "size": 89560,
             "count": 0
           },
           {
             "name": "OUGO-PC.exe",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.9/OUGO-PC.exe",
-            "size": 291849992,
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.11/OUGO-PC.exe",
+            "size": 316824480,
             "count": 1
           },
           {
             "name": "OUGO-Quest.apk",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.9/OUGO-Quest.apk",
-            "size": 260086528,
-            "count": 1
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.11/OUGO-Quest.apk",
+            "size": 283514590,
+            "count": 3
           },
           {
             "name": "OUGO-VR.exe",
-            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.9/OUGO-VR.exe",
-            "size": 291850024,
+            "url": "https://github.com/janintibo-art/ougo-la-main-docre/releases/download/v1.1.11/OUGO-VR.exe",
+            "size": 316824512,
             "count": 1
           }
         ]
@@ -272,7 +272,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-28T15:19:26Z",
-      "downloads": 4,
+      "downloads": 5,
       "zip": "https://github.com/janintibo-art/angers-anime/archive/refs/heads/main.zip",
       "release": {
         "tag": "derniere-version",
@@ -289,7 +289,7 @@
             "name": "AngersAnime.exe",
             "url": "https://github.com/janintibo-art/angers-anime/releases/download/derniere-version/AngersAnime.exe",
             "size": 834010416,
-            "count": 1
+            "count": 2
           },
           {
             "name": "AngersAnimeQuest.apk",
@@ -373,7 +373,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-28T14:12:20Z",
-      "downloads": 52,
+      "downloads": 56,
       "zip": "https://github.com/janintibo-art/balade-feerique-vr/archive/refs/heads/main.zip",
       "release": {
         "tag": "v0.2.11",
@@ -390,7 +390,7 @@
             "name": "BaladeFeerique_Quest.apk",
             "url": "https://github.com/janintibo-art/balade-feerique-vr/releases/download/v0.2.11/BaladeFeerique_Quest.apk",
             "size": 140192453,
-            "count": 3
+            "count": 7
           },
           {
             "name": "licences.txt",
@@ -1681,7 +1681,7 @@
       "fork": false,
       "stars": 0,
       "updated": "2026-12-08T19:04:09Z",
-      "downloads": 4,
+      "downloads": 5,
       "zip": "https://github.com/janintibo-art/geckoview-browser/archive/refs/heads/main.zip",
       "release": {
         "tag": "v2026.12.08-ee78c53",
@@ -1692,7 +1692,7 @@
             "name": "app-debug.apk",
             "url": "https://github.com/janintibo-art/geckoview-browser/releases/download/v2026.12.08-ee78c53/app-debug.apk",
             "size": 524148133,
-            "count": 4
+            "count": 5
           }
         ]
       }
